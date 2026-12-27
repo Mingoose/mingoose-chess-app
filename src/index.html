@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mingoose Chess</title>
+<meta name="description" content="Mingoose Chess: a chess opening trainer. Practise your repertoire line by line, explore the lines with engine evaluations, and review your games.">
+<link rel="stylesheet" href="pieces.css?v=__pieces.css__">
+<link rel="stylesheet" href="style.css?v=__style.css__">
+<header id="top"><div class="logo"><em>♞</em>Mingoose<span> Chess</span></div>
+<nav><button class="nv" id="tl" aria-pressed="false">Repertoire</button><button class="nv" id="tp" aria-pressed="true">Practice</button><button class="nv" id="te" aria-pressed="false">Explore</button><button class="nv" id="br" aria-pressed="false">Game review</button></nav>
+<div class="tools"><button class="tb" id="flip" title="Flip the board">Flip</button><button class="tb" id="snd" aria-pressed="true" title="Move sounds">Sound</button><button class="tb" id="evb" aria-pressed="true" title="Show the evaluation of each position">Eval bar</button></div></header>
+<main><section id="bw" data-on="per"><div class="pl" id="pt"></div><div id="left"><div id="evc"><div id="ev" title="Evaluation from White's view, in pawns"></div><div id="bar" title="Engine evaluation"><div id="fill"></div></div></div><div id="board" class="cg-wrap" aria-label="Chessboard"></div></div><div class="pl" id="pb"></div></section>
+<aside id="side" data-on="per">
+<div class="card" data-on="e"><p class="eb">Opening</p><select id="op" aria-label="Opening" style="margin:0"></select></div>
+<div class="card"><div id="opn"></div><div id="msg" aria-live="polite"></div><div id="ctl"></div><div id="an"></div><p id="moves"></p></div>
+<div class="card nn" id="nt" data-on="pe" aria-live="polite"></div>
+<div class="card" id="rv" hidden><div class="povbar"><span>I played</span><div class="seg" id="pov"><button data-c="w">White</button><button data-c="b">Black</button></div></div><div id="rf"></div><div id="rrep"></div><div id="ro"></div></div>
+<div class="card" data-on="pe"><p class="eb">Progress</p><div id="stats"></div><div id="weak"></div><button id="sce" data-on="p" style="margin:10px 0 0">Edit selection</button></div>
+<details id="tree" class="card" data-on="e"><summary class="eb" style="margin:0">Repertoire</summary><div id="tr"></div></details>
+<div class="card opts" data-on="e"><span>Also practise punishing your opponent’s common mistakes</span><button id="mis" class="tb" aria-pressed="false">Mistakes</button></div>
+<small data-on="pe">Right-click to highlight, right-drag for arrows. In Explore, the left and right keys step through moves.</small>
+</aside>
+<section id="lst" data-on="l"><h2>Build your repertoire</h2><p class="sub">Tick every line you want to practise, from any opening. Practice mixes the selected lines in one session.</p>
+<div class="lbar"><label class="ma"><input type="checkbox" id="lma" class="tc" aria-label="Select the entire repertoire"> Entire repertoire</label><input id="lq" type="search" placeholder="Search moves, e.g. b4 or Bxf2+" aria-label="Search lines"><select id="lk" aria-label="Filter"><option value="all">All lines</option><option value="main">Main lines</option><option value="mist">Mistake lines</option></select><button id="lsa">Select shown</button><button id="lca">Clear shown</button><span id="lc"></span><button id="lgo" class="pri go">Practise selected →</button></div>
+<div class="lw"><div id="ll"></div><aside id="lp" aria-label="Position preview"><div id="lpb" class="cg-wrap"></div><div id="lpc"></div></aside></div></section></main>
+<!--DATA-->
+<script src="app.js?v=__app.js__"></script>

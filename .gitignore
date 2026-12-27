@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# dependencies and generated output (rebuild with npm install, python3 build.py)
+node_modules/
+dist/
+
+# scratch
+__pycache__/
+.DS_Store
+jobs/
+*.bak
+*.tmp
+
+# local tool settings
+.claude/settings.local.json

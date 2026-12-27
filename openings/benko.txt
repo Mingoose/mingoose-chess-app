@@ -1,0 +1,43 @@
+name: Benko Gambit
+base: d4 Nf6 c4 c5 d5
+side: black
+---
+b5 cxb5:10 a6 bxa6:10 Bxa6 Nc3:10 d6 e4:10 Bxf1 Kxf1:10 g6 g3:10 Bg7
+b5 cxb5:10 a6 bxa6:10 Bxa6 g3:10 d6 Bg2:10 g6 Nf3:10 Bg7 O-O:10 O-O
+b5 cxb5:10 a6 Nc3:10 axb5 Nxb5:10 Ba6 Nc3:10 d6 e4:10 Bxf1 Kxf1:10 g6
+b5 cxb5:10 a6 Nc3:10 axb5 Nxb5:10 Ba6 e3:3 Bxb5
+b5 cxb5:10 a6 Nc3:10 axb5 e4*:10 b4 Nb5:10 d6 Bc4:10 g6 e5:10 dxe5
+b5 cxb5:10 a6 Nc3:10 axb5 e4*:10 b4 Nb5:10 d6 Bc4:10 g6 Bf4:3 Bg7
+b5 cxb5:10 a6 Nc3:10 axb5 e4*:10 b4 Nb5:10 d6 Bc4:10 g6 Qe2:3 Bg7
+b5 cxb5:10 a6 Nc3:10 axb5 e4*:10 b4 Nb5:10 d6 Bf4*:10 g5 Bxg5:10 Nxe4
+b5 cxb5:10 a6 Nc3:10 axb5 e4*:10 b4 Nb5:10 d6 Bf4*:10 g5 e5:3 gxf4
+b5 cxb5:10 a6 Nc3:10 axb5 e4*:10 b4 Nb5:10 d6 Bf4*:10 g5 Bg3:3 Nxe4
+b5 cxb5:10 a6 Nc3:10 axb5 e4*:10 b4 e5:3 bxc3 exf6:10 cxb2 Bxb2:10 Qa5+
+b5 cxb5:10 a6 f3:3 axb5 e4:10 Qa5+ Bd2:10 b4 Na3:10 e6 Nc4:10 Qa7
+b5 Qc2:10 bxc4 e4:10 d6 Bxc4:10 g6 Nf3:10 Bg7 O-O:10 O-O Nc3:10 Nbd7
+b5 Qc2:10 bxc4 e4:10 d6 Bxc4:10 g6 b3:3 Nxe4 Bb2:10 Nf6 Nf3:10 Bg7
+b5 Qc2:10 bxc4 e4:10 d6 Nc3:10 g6 Bxc4:10 Bg7 Nf3:10 O-O O-O:10 Nbd7
+b5 Qc2:10 bxc4 e4:10 d6 Nc3:10 g6 h3:3 Ba6 Nf3:10 Bg7 Be2:10 Nbd7
+b5 Qc2:10 bxc4 e4:10 d6 Nd2:3 e6 Bxc4:10 exd5 exd5:10 g6 b3:10 Bg7
+b5 Qc2:10 bxc4 Nc3:10 d6 e4:10 g6 Bxc4:10 Bg7 Nf3:10 O-O O-O:10 Nbd7
+b5 Qc2:10 bxc4 Nc3:10 d6 e4:10 g6 h3:3 Ba6 Nf3:10 Bg7 Be2:10 Nbd7
+b5 Qc2:10 bxc4 Qxc4:3 Ba6 Qxc5:10 e6 d6:10 Ne4 Qc2:10 f5 Nc3:10 Nc6
+b5 Nc3:3 b4 Nb1:10 d6 b3:10 a5 Bb2:10 e6 Nf3:10 exd5 cxd5:10 Be7
+e6 Nc3:10 exd5 cxd5:10 d6 e4:10 g6 f4:10 Bg7 Nf3:10 O-O Bd3:10 b5
+e6 Nc3:10 exd5 cxd5:10 d6 e4:10 g6 f4:10 Bg7 Nf3:10 O-O Bc4:3 Nxe4
+e6 Nc3:10 exd5 cxd5:10 d6 e4:10 g6 f4:10 Bg7 Nf3:10 O-O h3:3 Re8
+e6 Nc3:10 exd5 cxd5:10 d6 e4:10 g6 f4:10 Bg7 e5:3 Nfd7 Ne4:10 dxe5
+e6 Nc3:10 exd5 cxd5:10 d6 e4:10 g6 f4:10 Bg7 Bd3:3 O-O Nf3:10 b5
+e6 Nc3:10 exd5 cxd5:10 d6 e4:10 g6 f3:3 Bg7 Be3:10 O-O Qd2:10 a6
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 e4:10 Bg7 h3:10 O-O Bd3:10 b5
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 e4:10 Bg7 Bd3*:10 O-O O-O:10 Bg4
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 e4:10 Bg7 Be2*:10 O-O O-O:10 Bg4
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 e4:10 Bg7 Be2*:10 O-O Bf4:3 b5
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 e4:10 Bg7 Be2*:10 O-O Bg5:3 h6
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 e4:10 Bg7 Bb5+:3 Bd7 Bxd7+:10 Nbxd7
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 e4:10 Bg7 Bg5:3 h6 Bh4:10 a6
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 e4:10 Bg7 Bc4:3 a6 a4:10 Bg4
+e6 Nc3:10 exd5 cxd5:10 d6 Nf3:10 g6 Bg5:3 h6 Bh4:10 g5 Bg3:10 Nh5
+e6 Nc3:10 exd5 Nxd5:3 Nxd5 Qxd5:10 d6 Nf3:10 Be7 Bf4:10 Nc6 e3:10 Qa5+
+e6 dxe6:3 fxe6 Nc3:10 d5 cxd5:10 exd5 e4:10 d4 Bb5+:10 Nc6 Nd5:10 Bd6
+e6 Bg5:3 d6 Nc3:10 Be7 Nf3:10 O-O e4:10 Nxd5 Bxe7:10 Nxe7 Qd3:10 Nbc6

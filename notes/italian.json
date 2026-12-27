@@ -1,0 +1,1195 @@
+{
+ "r1bqk2r/1pp2ppp/p1np1n2/2b1p3/P1B1P3/2PP1N2/1P3PPP/RNBQ1RK1 b kq -": {
+  "line": "Bc5 c3 Nf6 d3 a6 O-O d6 a4",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "eval": 0.22,
+  "headline": "The position is roughly balanced and calm, with White perhaps slightly more comfortable thanks to a castled king and a solid c3-d3-e4 pawn chain.",
+  "plan": [
+   "Finish developing: play Re1 to support e4, then Nbd2, planning Nf1 and Ng3 to bring that knight towards the kingside.",
+   "Gain queenside space with b4 once your pieces are ready, and keep the central break d4 in mind when e4 is well protected."
+  ],
+  "watch": [
+   "Black may pin your f3 knight with Bg4; a timely h3 takes that square away before the pin becomes annoying.",
+   "Black's c5 bishop points at f2, your king's sensitive square, so check tactics there before moving the f1 rook or opening the centre."
+  ],
+  "tip": "In the slow Italian, improve your pieces first and open the centre with d4 only when e4 is secure.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "O-O",
+    "h3",
+    "Ba7",
+    "Re1",
+    "h6",
+    "Nbd2",
+    "Be6",
+    "Bxe6",
+    "fxe6",
+    "b4"
+   ],
+   "second_best": {
+    "move": "h6",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nbd2",
+    "O-O",
+    "Re1",
+    "Ba7",
+    "Nf1",
+    "Be6",
+    "Bxe6",
+    "fxe6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 1.7,
+   "explorer": 0.0,
+   "writeup": 4.7
+  },
+  "cost_usd": 0.0258944,
+  "model": "opus"
+ },
+ "r1bq1rk1/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQR1K1 b - -": {
+  "line": "Bc5 c3 Nf6 d3 d6 O-O O-O Re1",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "eval": 0.21,
+  "headline": "The position is balanced and slow, with a tiny pull for White thanks to solid central pawns and easy, natural developing moves.",
+  "plan": [
+   "Finish developing by bringing the b1-knight to d2 and then f1, where it can head for g3 and support a kingside build-up.",
+   "Gain queenside space with a4, or b4 to hit the c5-bishop, then prepare the d3-d4 break once your pieces support it."
+  ],
+  "watch": [
+   "Expect ...Bg4, pinning your f3-knight to the d1-queen; answer calmly with h3 or Nbd2 rather than rushing d4.",
+   "Black's c5-bishop points at f2, which your rook no longer guards from f1, so watch for ...Ng4 adding a second attacker."
+  ],
+  "tip": "In the slow Italian, improve your pieces and gain queenside space first, and play d4 only when it is well prepared.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "a6",
+    "Nbd2",
+    "Ba7",
+    "a4",
+    "h6",
+    "Nf1",
+    "Re8",
+    "a5",
+    "Be6",
+    "Bxe6"
+   ],
+   "second_best": {
+    "move": "a5",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "b4",
+    "Bb6",
+    "a4",
+    "a6",
+    "Nbd2",
+    "Ba7",
+    "h3",
+    "Be6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.3,
+   "explorer": 0.0,
+   "writeup": 6.6
+  },
+  "cost_usd": 0.0298344,
+  "model": "opus"
+ },
+ "r1bqk1nr/ppp2ppp/1bnp4/8/2BPP3/2N2N2/PP3PPP/R1BQK2R b KQkq -": {
+  "line": "Bc5 c3 d6 d4 exd4 cxd4 Bb6 Nc3",
+  "name": "Italian Game: Classical Variation, La Bourdonnais Variation",
+  "eval": 0.36,
+  "headline": "White is slightly more comfortable thanks to the proud pawn centre on d4 and e4, but Black is solid and will attack that centre with pieces.",
+  "plan": [
+   "Castle kingside soon, then develop the c1-bishop to g5, so your king is safe and all your minor pieces support the centre.",
+   "Look for a well-timed d4-d5, gaining space and kicking the c6-knight; the c3-knight can also jump to d5 if that square stays free."
+  ],
+  "watch": [
+   "Expect ...Bg4, pinning your f3-knight to the queen and weakening the defence of d4, which the b6-bishop and c6-knight already attack.",
+   "After ...Nf6 the e4-pawn is attacked, and Black can castle and add ...Re8 on the half-open e-file, so keep e4 firmly protected."
+  ],
+  "tip": "With pawns side by side on d4 and e4, castle and develop first, then push d5 when it gains time on the c6-knight.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nf6",
+    "Qd3",
+    "Bg4",
+    "d5",
+    "Nb4",
+    "Qe2",
+    "O-O",
+    "O-O",
+    "Re8",
+    "Bg5"
+   ],
+   "second_best": {
+    "move": "Bg4",
+    "worse_by_pawns": 0.5
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "O-O",
+    "Bg4",
+    "Bb5",
+    "Bd7",
+    "Bg5",
+    "Nge7",
+    "Nd5",
+    "h6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.2,
+   "explorer": 0.0,
+   "writeup": 5.4
+  },
+  "cost_usd": 0.0302224,
+  "model": "opus"
+ },
+ "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQ1RK1 b kq -": {
+  "line": "Nf6 d3 Bc5 c3 d6 O-O",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "eval": 0.23,
+  "headline": "The game is roughly balanced, but White is a touch more comfortable with a castled king, a solid centre and easy moves to come.",
+  "plan": [
+   "Finish developing calmly: play Re1 to support e4, then Nbd2 and Nf1, bringing the b1-knight towards the kingside.",
+   "Gain queenside space with b4, hitting the c5-bishop, and follow with a4 to keep pushing Black's pieces back."
+  ],
+  "watch": [
+   "Expect Bg4, pinning your f3-knight to the queen on d1; h3 prevents it or asks the bishop to decide.",
+   "Black's c5-bishop points at f2, which only your king and f1-rook protect, so think twice before moving that rook to e1."
+  ],
+  "tip": "In the slow Italian, improve your pieces and gain space first, and open the centre only when your development is complete.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "O-O",
+    "h3",
+    "a5",
+    "Re1",
+    "h6",
+    "Nbd2",
+    "Be6",
+    "Bb5",
+    "Nd7",
+    "Nf1"
+   ],
+   "second_best": {
+    "move": "a5",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "b4",
+    "Bb6",
+    "a4",
+    "a6",
+    "Re1",
+    "O-O",
+    "Nbd2",
+    "h6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 1.1,
+   "explorer": 0.0,
+   "writeup": 4.8
+  },
+  "cost_usd": 0.0259184,
+  "model": "opus"
+ },
+ "r1b1k1nr/ppppqppp/1bn5/4p3/2BPP3/2P2N2/PP3PPP/RNBQ1RK1 b kq -": {
+  "line": "Bc5 c3 Qe7 d4 Bb6 O-O",
+  "name": "Italian Game: Classical Variation, Center Holding Variation",
+  "eval": 1.09,
+  "headline": "White is comfortably better: the broad e4 and d4 pawn centre takes space, the king is safe, and Black's king is still on e8.",
+  "plan": [
+   "Gain queenside space with b4 and a4, then push a5 to chase the b6 bishop and cramp Black's pieces.",
+   "Keep the centre strong: support e4 with Re1, and look for a well-timed d5 to kick the c6 knight."
+  ],
+  "watch": [
+   "Expect Nf6, hitting your e4 pawn, which no white piece or pawn currently protects; always check whether Black can safely take it.",
+   "Black's b6 bishop, c6 knight and e5 pawn all press on d4; if that pawn moves, the bishop's diagonal opens towards f2 and g1."
+  ],
+  "tip": "Hold the centre first, gain space with b4 and a4, and play d5 only when it wins time against the knight.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nf6",
+    "b4",
+    "a6",
+    "a4",
+    "d6",
+    "a5",
+    "Ba7",
+    "d5",
+    "Nb8",
+    "Re1"
+   ],
+   "second_best": {
+    "move": "d6",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "a4",
+    "a6",
+    "Nxe5",
+    "Nxe5",
+    "dxe5",
+    "Qxe5",
+    "Nd2",
+    "Ne7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.5,
+   "explorer": 0.0,
+   "writeup": 8.9
+  },
+  "cost_usd": 0.0359864,
+  "model": "opus"
+ },
+ "r1bq1rk1/ppp1bppp/2np1n2/4p3/2B1P3/2PP1N2/PP3PPP/RNBQR1K1 b - -": {
+  "line": "Nf6 d3 Be7 O-O O-O Re1 d6 c3",
+  "name": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
+  "eval": 0.04,
+  "headline": "The game is roughly balanced: both kings are castled and pawns are level, but White's c3-pawn prepares a slow, useful build-up in the centre.",
+  "plan": [
+   "Prepare the d3-d4 break, supported by the c3-pawn; it challenges Black's e5-pawn and gives your pieces more space.",
+   "Keep your strong c4-bishop: tuck it back on b3 when useful, and finish developing the b1-knight and c1-bishop."
+  ],
+  "watch": [
+   "Black's most testing idea is Na5, hitting your c4-bishop; answer Bb5, and if a6 follows, drop back to a4 to keep it.",
+   "Expect Bg4, pinning your f3-knight to the d1-queen; it weakens your control of d4, so consider h3 before pushing the d-pawn."
+  ],
+  "tip": "In these slow Italian positions, keep the light-squared bishop safe first, then play d4 when your pieces are ready to support it.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Na5",
+    "Bb5",
+    "a6",
+    "Ba4",
+    "c5",
+    "d4",
+    "cxd4",
+    "cxd4",
+    "Bg4",
+    "dxe5"
+   ],
+   "second_best": {
+    "move": "h6",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bb3",
+    "h6",
+    "h3",
+    "Re8",
+    "d4",
+    "Bf8",
+    "d5",
+    "Na5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 1.8,
+   "explorer": 0.0,
+   "writeup": 4.9
+  },
+  "cost_usd": 0.0271704,
+  "model": "opus"
+ },
+ "r1bqk1nr/ppp1bppp/2np4/3Pp3/2B1P3/5N2/PPP2PPP/RNBQK2R b KQkq -": {
+  "line": "Be7 d4 d6 d5",
+  "name": "Italian Game: Hungarian Defense",
+  "eval": 0.45,
+  "headline": "White is slightly more comfortable: the d5 pawn gains space and attacks the c6 knight, while Black's pieces are a little cramped.",
+  "plan": [
+   "Develop with Nc3 to support e4 and d5, then castle kingside and place the queen on e2 behind your centre.",
+   "Play a4 to gain queenside space, and if Black exchanges pawns on d5, consider recapturing with the knight to use that strong central square."
+  ],
+  "watch": [
+   "Expect Black to challenge your centre with ...c6, often after ...Nf6 hits e4; have Nc3 ready so both e4 and d5 stay protected.",
+   "The c6 knight can jump to a5 and attack your c4 bishop; notice it at once and keep the bishop, for example with Bd3."
+  ],
+  "tip": "When your pawn on d5 gives you more space, finish developing, support the centre, and be ready for Black's ...c6 break.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nb8",
+    "Nc3",
+    "Nf6",
+    "a4",
+    "c6",
+    "O-O",
+    "O-O",
+    "Qe2",
+    "cxd5",
+    "Nxd5"
+   ],
+   "second_best": {
+    "move": "Nb4",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "dxc6",
+    "Nf6",
+    "O-O",
+    "bxc6",
+    "Bd3",
+    "O-O",
+    "Nc3",
+    "a5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.2,
+   "explorer": 0.0,
+   "writeup": 6.7
+  },
+  "cost_usd": 0.030942400000000002,
+  "model": "opus"
+ },
+ "r1bqkbnr/pppp1pp1/2n4p/8/2BNP3/8/PPP2PPP/RNBQK2R b KQkq -": {
+  "line": "h6 d4 exd4 Nxd4",
+  "name": "Italian Game: Anti-Fried Liver Defense",
+  "eval": 0.65,
+  "headline": "White is slightly more comfortable, with more central space, an active bishop on c4 and a strong knight on d4, while Black's kingside is still undeveloped.",
+  "plan": [
+   "Play Nc3 next to protect the e4 pawn, then castle kingside and develop the c1 bishop so all your pieces join the game.",
+   "Use the half-open d-file: your queen on d1 already stands on it, and a rook on d1 later would press against the d7 pawn."
+  ],
+  "watch": [
+   "Black wants ...Nf6 to attack the e4 pawn, then ...Bb4 to pin a knight on c3; be ready to support e4 with f3.",
+   "Your bishop on c4 has no pawn or piece protecting it, so watch for ...Ne5, which attacks it and gains time."
+  ],
+  "tip": "With more space in the centre, protect your e4 pawn first, finish developing, and only then look for an attack.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "Nxc6",
+    "dxc6",
+    "Qxd8+",
+    "Kxd8",
+    "f3",
+    "Be6",
+    "Bxe6"
+   ],
+   "second_best": {
+    "move": "Ne5",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nc3",
+    "Nf6",
+    "Nxc6",
+    "bxc6",
+    "e5",
+    "d5",
+    "exf6",
+    "dxc4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.5,
+   "explorer": 0.0,
+   "writeup": 5.8
+  },
+  "cost_usd": 0.0289624,
+  "model": "opus"
+ },
+ "r2qkbnr/ppp2ppp/2np4/4p3/2BPP3/5Q1P/PPP2PP1/RNB1K2R b KQkq -": {
+  "line": "d6 d4 Bg4 h3 Bxf3 Qxf3",
+  "name": "Italian Game: Paris Defense",
+  "eval": 1.45,
+  "headline": "White is better: you have the bishop pair, and your queen on f3 and bishop on c4 both aim at the weak f7 pawn.",
+  "plan": [
+   "Once Black blocks the f-file with Nf6, push d5 to gain space, hit the c6 knight and settle the tension around your d4 pawn.",
+   "Castle kingside and develop the b1 knight and c1 bishop, keeping both bishops so they can work as the position opens."
+  ],
+  "watch": [
+   "Your d4 pawn is attacked by the e5 pawn and c6 knight; if Black ignores f7 and captures it now, Qxf7 is checkmate.",
+   "After you push d5, expect the knight to jump to d4, hitting f3 and c2; answer Qd3, then challenge it with c3."
+  ],
+  "tip": "With the bishop pair and a lead in development, gain space, castle quickly, and check f7 every move.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nf6",
+    "d5",
+    "Nd4",
+    "Qd3",
+    "c6",
+    "c3",
+    "cxd5",
+    "Bxd5",
+    "Qc8",
+    "O-O"
+   ],
+   "second_best": {
+    "move": "Qf6",
+    "worse_by_pawns": 0.3
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qxf7#"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.9,
+   "explorer": 0.0,
+   "writeup": 7.5
+  },
+  "cost_usd": 0.033566399999999996,
+  "model": "opus"
+ },
+ "r1bqkbnr/pppp1ppp/8/8/2BpP3/8/PPPP1PPP/RNBQ1RK1 b kq -": {
+  "line": "Nd4 Nxd4 exd4 O-O",
+  "name": "Italian Game: Blackburne-Kosti\u0107 Gambit",
+  "eval": 1.25,
+  "headline": "White is comfortably better: your king is castled and your bishop is active on c4, while Black has no pieces developed and doubled d-pawns.",
+  "plan": [
+   "Put your rook on e1 to back the e4 pawn and line up against Black's king while it still sits on e8.",
+   "Challenge the d4 pawn with c3, opening the centre while you are ahead in development; d3 is the calmer way to free your c1 bishop."
+  ],
+  "watch": [
+   "Black wants ...c6 followed by ...d5, hitting your c4 bishop and gaining central space; be ready to answer with exd5.",
+   "Black's d4 pawn takes c3 away from your b1 knight, so plan to develop it via d2 after moving the d-pawn."
+  ],
+  "tip": "When you are castled and your opponent is not, open the centre before their king gets safe.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "c6",
+    "Re1",
+    "d6",
+    "c3",
+    "Be7",
+    "cxd4",
+    "d5",
+    "exd5",
+    "cxd5",
+    "Bb5+"
+   ],
+   "second_best": {
+    "move": "Nf6",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Re1",
+    "c6",
+    "d3",
+    "d6",
+    "Nd2"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.5,
+   "explorer": 0.0,
+   "writeup": 4.2
+  },
+  "cost_usd": 0.025422399999999998,
+  "model": "opus"
+ },
+ "r1bqk2r/ppp2ppp/2n2n2/2bPp3/2B5/2PP1N2/PP3PPP/RNBQK2R b KQkq -": {
+  "line": "Bc5 c3 Nf6 d3 d5 exd5",
+  "name": "Italian Game: Classical Variation, with d5",
+  "eval": 1.05,
+  "headline": "White is better: you are a pawn up for now, and your active c4-bishop gives you quick threats against f7 before Black castles.",
+  "plan": [
+   "If Black recaptures with the knight on d5, play Qb3, attacking that knight and adding pressure on f7 alongside your c4-bishop.",
+   "Castle kingside early, and push d3-d4 with the c3-pawn's support to challenge the c5-bishop and Black's centre."
+  ],
+  "watch": [
+   "Watch for ...e4, which hits your f3-knight and can open the centre while your king is still on e1.",
+   "Black's c5-bishop already points at f2, a square only your e1-king protects, so don't leave your king in the centre for long."
+  ],
+  "tip": "When Black opens the centre before castling, hit f7 with Qb3 and the c4-bishop, then get your own king safe.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxd5",
+    "Qb3",
+    "Nf6",
+    "Bxf7+",
+    "Kf8",
+    "d4",
+    "exd4",
+    "O-O",
+    "Bg4",
+    "Ng5"
+   ],
+   "second_best": {
+    "move": "Ne7",
+    "worse_by_pawns": 0.9
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "dxc6",
+    "e4",
+    "dxe4",
+    "Nxe4",
+    "Qxd8+",
+    "Kxd8",
+    "Be3",
+    "Bxe3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.9,
+   "explorer": 0.0,
+   "writeup": 8.6
+  },
+  "cost_usd": 0.03479839999999999,
+  "model": "opus"
+ },
+ "r1bqk2r/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP3PPP/RNBQK2R b KQkq -": {
+  "line": "Bc5 c3 Nf6 d3 Nxe4 dxe4",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "eval": 6.08,
+  "headline": "White is clearly winning, with an extra knight for just one pawn and no real compensation for Black.",
+  "plan": [
+   "Castle kingside, develop the b1-knight and c1-bishop, then trade pieces, especially queens, so your extra knight decides the game.",
+   "Push b4 to chase the c5-bishop and gain queenside space; after ...Bb6, a4 gains more ground."
+  ],
+  "watch": [
+   "Black may try ...Bxf2+ to drag your king out; simply take the bishop with your king, then develop calmly and bring it to safety.",
+   "The c5-bishop is undefended, so if Black castles or plays ...d6, recheck the Bxf7+ and Qd5+ trick, as it may no longer work."
+  ],
+  "tip": "When you are a piece up, finish developing, get castled and trade pieces, not pawns.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "d6",
+    "b4",
+    "Bb6",
+    "a4",
+    "a5",
+    "b5",
+    "Nb8",
+    "Bg5",
+    "Qd7",
+    "Qe2"
+   ],
+   "second_best": {
+    "move": "Bb6",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bxf7+",
+    "Kxf7",
+    "Qd5+",
+    "Ke8",
+    "Qxc5",
+    "d6",
+    "Qe3",
+    "b6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.9,
+   "explorer": 1.7,
+   "writeup": 9.0
+  },
+  "cost_usd": 0.0362904,
+  "model": "opus"
+ },
+ "r1bqk2r/pppp1ppp/2n5/2b1p3/2BPP1n1/2P2N2/PP3PPP/RNBQK2R b KQkq -": {
+  "line": "Bc5 c3 Nf6 d3 Ng4 d4",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "eval": 2.38,
+  "headline": "White is clearly winning: the c3, d4 and e4 pawns dominate the centre, and Black's bishop on c5 is under attack while the g4 knight is loose.",
+  "plan": [
+   "Your d4 pawn hits both the c5 bishop and the e5 pawn; if Black trades on d4, recapture with the c3 pawn to keep a broad centre.",
+   "Castle kingside quickly, then push e4-e5 when a knight lands on f6; attacking it with a pawn is how you turn the centre into material."
+  ],
+  "watch": [
+   "After the d4 trade, expect a bishop check on b4; block calmly with Nc3, which also develops a piece, then castle.",
+   "Black's counterpunch is ...d5, hitting your c4 bishop; if your e5 pawn already attacks a knight on f6, consider taking that knight first."
+  ],
+  "tip": "With a strong pawn centre, recapture towards it, castle early, then advance it to chase the enemy pieces.",
+  "plan_about": [
+   "now",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "O-O",
+    "O-O",
+    "Nf6",
+    "e5",
+    "d5",
+    "exf6"
+   ],
+   "second_best": {
+    "move": "Bd6",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "dxc5",
+    "O-O",
+    "O-O",
+    "d5",
+    "Bxd5",
+    "Nf6",
+    "c4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.3,
+   "explorer": 0.0,
+   "writeup": 7.3
+  },
+  "cost_usd": 0.033366400000000004,
+  "model": "opus"
+ },
+ "r1bqk1nr/ppp2ppp/2n5/2bPp3/2B5/2P2N2/PP1P1PPP/RNBQK2R b KQkq -": {
+  "line": "Bc5 c3 d5 exd5",
+  "name": "Italian Game: Classical Variation",
+  "eval": 3.6,
+  "headline": "White is clearly winning: you are a pawn up, and your d5-pawn attacks the c6-knight while the e5-pawn is also vulnerable.",
+  "plan": [
+   "If the c6-knight moves away, capture the loose e5-pawn with Nxe5, adding to your extra pawn and placing your knight on a strong central square.",
+   "Play d4 to build a strong centre and free the c1-bishop, then castle quickly and trade pieces to make your extra pawns count."
+  ],
+  "watch": [
+   "Expect ...Na5, hitting your c4-bishop. Don't lose track of that bishop; Bb5+ is a useful reply because it moves away with check.",
+   "Watch for ...e4, kicking your f3-knight, and ...Bg4, pinning it to your queen. Your king is still on e1, so don't delay castling."
+  ],
+  "tip": "When you win material in the opening, take what is safely on offer, then play d4, castle and trade pieces.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nce7",
+    "Nxe5",
+    "Bd6",
+    "d4",
+    "Nf6",
+    "Bb5+",
+    "c6",
+    "dxc6",
+    "O-O",
+    "Nd7"
+   ],
+   "second_best": {
+    "move": "Na5",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "dxc6",
+    "b5",
+    "Bxb5",
+    "e4",
+    "Qe2",
+    "Nf6",
+    "d4",
+    "Bg4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 8.9,
+   "explorer": 1.4,
+   "writeup": 7.8
+  },
+  "cost_usd": 0.0342144,
+  "model": "opus"
+ },
+ "r2qk2r/ppp2ppp/2np1n2/2b1p3/2B1P1b1/2PP1N1P/PP3PP1/RNBQ1RK1 b kq -": {
+  "line": "Bc5 c3 Nf6 d3 d6 O-O Bg4 h3",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "eval": 0.47,
+  "headline": "White is slightly more comfortable: your king is already safe on g1, the centre is solid, and you have easy queenside play.",
+  "plan": [
+   "Expand on the queenside with b4, hitting the c5-bishop, then a4 to gain more space and harass it if it drops to b6.",
+   "Finish developing with Nbd2, which also supports f3 and e4; if Black offers bishops with Be6, trading on e6 doubles Black's e-pawns."
+  ],
+  "watch": [
+   "If Black answers with h5, be careful: capturing on g4 lets the h-pawn recapture, opening the h8-rook's file towards your king.",
+   "The g4-bishop pins your f3-knight to the d1-queen, so that knight is not free to move safely."
+  ],
+  "tip": "In the slow Italian, keep the centre solid, gain queenside space with b4 and a4, and think twice before opening lines near your own king.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Be6",
+    "Bxe6",
+    "fxe6",
+    "b4",
+    "Bb6",
+    "a4",
+    "a6",
+    "Nbd2",
+    "O-O",
+    "Ba3"
+   ],
+   "second_best": {
+    "move": "Bh5",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "hxg4",
+    "Bb6",
+    "Na3",
+    "Qd7",
+    "Bb5",
+    "O-O-O",
+    "Nc4",
+    "Kb8"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.4,
+   "explorer": 0.0,
+   "writeup": 8.3
+  },
+  "cost_usd": 0.0326824,
+  "model": "opus"
+ },
+ "r1bqk2r/ppp2ppp/2np4/2b1p3/2B1P3/2P2N2/PP3PPP/RNBQ1RK1 b kq -": {
+  "line": "Bc5 c3 Nf6 d3 d6 O-O Nxe4 dxe4",
+  "name": "Italian Game: Classical Variation, Giuoco Pianissimo",
+  "eval": 6.14,
+  "headline": "White is clearly winning, with an extra knight for just one pawn, a safely castled king and no real weaknesses.",
+  "plan": [
+   "Gain time with b4, hitting the bishop on c5, then use the a- and b-pawns to push Black's pieces back on the queenside.",
+   "Develop the c1-bishop and b1-knight, then trade pieces, especially queens, because your extra knight matters more as the board empties."
+  ],
+  "watch": [
+   "Expect ...Bg4, pinning the f3-knight to your queen on d1; stay calm, and avoid letting ...Qf6 add pressure that damages your kingside pawns.",
+   "Black's bishop on c5 points at f2, which is guarded by your rook on f1 and king, so think twice before moving that rook."
+  ],
+  "tip": "When you are a piece ahead, finish developing, trade pieces rather than pawns, and check your opponent's threats before every move.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "O-O",
+    "b4",
+    "Bb6",
+    "Bb3",
+    "a5",
+    "b5",
+    "Ne7",
+    "a4",
+    "Ng6",
+    "Bg5"
+   ],
+   "second_best": {
+    "move": "Qf6",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "b4",
+    "Bb6",
+    "Ng5",
+    "Qf6",
+    "Bxf7+",
+    "Ke7",
+    "Bc4",
+    "Qg6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.6,
+   "explorer": 1.4,
+   "writeup": 7.1
+  },
+  "cost_usd": 0.032538399999999995,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/5n2/4p3/2BNP3/3P4/PPP2PPP/RNBQK2R b KQkq -": {
+  "line": "Nf6 d3 Nd4 Nxd4",
+  "name": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
+  "eval": 1.23,
+  "headline": "White is more comfortable: Black will win back the knight on d4, but you can castle quickly and develop smoothly while Black's king is still on e8.",
+  "plan": [
+   "Castle kingside straight after Black recaptures on d4; king safety comes first, before the centre opens.",
+   "Bring the b1-knight to d2, since a black pawn on d4 would control c3, and use f3 or g3 for your queen."
+  ],
+  "watch": [
+   "Expect the central break ...d5, hitting your c4-bishop and e4-pawn together; be ready to answer by capturing with the e4-pawn.",
+   "Your d4-knight is attacked by the e5-pawn, so the extra piece is only temporary; don't count on keeping it."
+  ],
+  "tip": "When the centre is about to open, castle first, then meet ...d5 by taking with the e-pawn.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "exd4",
+    "O-O",
+    "d5",
+    "exd5",
+    "Be7",
+    "Qf3",
+    "O-O",
+    "Nd2",
+    "Bg4",
+    "Qg3"
+   ],
+   "second_best": {
+    "move": "d5",
+    "worse_by_pawns": 4.6
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nf3",
+    "Bc5",
+    "O-O",
+    "O-O",
+    "Nxe5",
+    "d5",
+    "exd5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.5,
+   "explorer": 0.0,
+   "writeup": 7.8
+  },
+  "cost_usd": 0.0318584,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/2n5/4p3/2B1P3/5N2/PPP2PPP/RNBQK2R b KQkq -": {
+  "line": "Nf6 d3 Nxe4 dxe4",
+  "name": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
+  "eval": 6.42,
+  "headline": "White is clearly winning, with an extra knight for just one pawn and the bishop on c4 already aiming at f7.",
+  "plan": [
+   "Finish developing quickly: put the b1 knight on c3, castle kingside, and later consider Nd5 as a strong central outpost.",
+   "Trade pieces, especially queens, when the exchange is even; keep your pawns, because the extra knight matters more as the board empties."
+  ],
+  "watch": [
+   "Expect ...Bc5, aiming at f2, which only your king protects now; castle soon, and look for Ng5 hitting f7 if Black is careless.",
+   "Black may strike with ...d5 against your c4 bishop, or check with ...Bb4+; stay calm, and c3 meets the check while hitting the bishop."
+  ],
+  "tip": "When you are a piece up, develop, castle and trade pieces rather than pawns, and check what your opponent threatens before every move.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Be7",
+    "Nc3",
+    "O-O",
+    "Be2",
+    "d6",
+    "Nd5",
+    "Kh8",
+    "O-O",
+    "h6",
+    "Ne1"
+   ],
+   "second_best": {
+    "move": "h6",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Ng5",
+    "Bc5",
+    "Bxf7+",
+    "Ke7",
+    "Bd5",
+    "Rf8",
+    "O-O"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 7.5,
+   "explorer": 1.2,
+   "writeup": 6.6
+  },
+  "cost_usd": 0.0315624,
+  "model": "opus"
+ }
+}

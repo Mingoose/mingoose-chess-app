@@ -1,0 +1,1 @@
+{"name":"mingoose-chess-app","private":true,"dependencies":{"chess.js":"^1.4.0","chessground":"^9","stockfish":"^19.0.2"}}

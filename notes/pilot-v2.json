@@ -1,0 +1,705 @@
+{
+ "rn1qk2r/4ppbp/3p1np1/2pP4/4P3/2N3P1/PP3P1P/R1BQ1KNR w kq -": {
+  "line": "b5 cxb5 a6 bxa6 Bxa6 Nc3 d6 e4 Bxf1 Kxf1 g6 g3 Bg7",
+  "name": "",
+  "eval": 0.79,
+  "headline": "You're a pawn down but have half-open a- and b-files and a g7 bishop, and White's king can no longer castle.",
+  "plan": [
+   "Castle, then bring the b8 knight to a6 and aim for b4, where your c5 pawn supports it.",
+   "Put your queen on b6 and, once the knight leaves b8, your f8 rook there. Keep the other rook on a8."
+  ],
+  "watch": [
+   "White can reorganize their king and kingside knight with Kg2 and Nf3.",
+   "Expect a4, advancing White's passed a-pawn, and then possibly Ra3, bringing the a1 rook into play."
+  ],
+  "tip": "Your pawn deficit comes with half-open a- and b-files for pressure, so develop smoothly rather than rushing to win the pawn back.",
+  "flags": [
+   "no queen on b6",
+   "no rook on f8"
+  ],
+  "draft_flags": [
+   "no queen on b6",
+   "no rook on b8"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "Kg2",
+    "Qb6",
+    "a4",
+    "Na6",
+    "Nf3",
+    "O-O",
+    "Ra3",
+    "Nb4",
+    "Qe2",
+    "Rfe8"
+   ],
+   "second_best": {
+    "move": "Nf3",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "O-O",
+    "Kg2",
+    "Na6",
+    "a4",
+    "Qb6",
+    "Nf3",
+    "Rfb8",
+    "Ra3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 1.5,
+   "explorer": 0.0,
+   "writeup": 5.7,
+   "critic": 11.4
+  },
+  "cost_usd": 0.040115,
+  "model": "sonnet"
+ },
+ "rn1q1rk1/4ppbp/b2p1np1/2pP4/8/5NP1/PP2PPBP/RNBQ1RK1 w - -": {
+  "line": "b5 cxb5 a6 bxa6 Bxa6 g3 d6 Bg2 g6 Nf3 Bg7 O-O O-O",
+  "name": "",
+  "eval": 0.58,
+  "headline": "White is a pawn up, but Black has compensation through the half-open a- and b-files and active bishops.",
+  "plan": [
+   "Develop with Nbd7. Ra7, Qa8 and Rb8 is one way to build pressure on the half-open a- and b-files.",
+   "If White plays Nc3 and Rb1, consider Qa5, Bb7 and Qa7, then Nb6. Bb7 and Nb6 pressure the d5 pawn."
+  ],
+  "watch": [
+   "White can shore up the queenside with Nc3, Rb1, Bd2 and b3, blunting your file pressure.",
+   "White's a2 pawn is passed. Keep it blockaded and targeted, because letting it advance could undo your compensation."
+  ],
+  "tip": "You are a pawn down for queenside pressure, so keep improving your pieces there instead of rushing to win the material back.",
+  "flags": [
+   "move not playable here or soon: Qa7"
+  ],
+  "draft_flags": [
+   "move not playable here or soon: Qa7"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "Nc3",
+    "Nbd7",
+    "Rb1",
+    "Qa5",
+    "Bd2",
+    "Bb7",
+    "b3",
+    "Qa7",
+    "Nh4",
+    "Nb6"
+   ],
+   "second_best": {
+    "move": "Re1",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "Nbd7",
+    "Nc3",
+    "Ra7",
+    "Re1",
+    "Qa8",
+    "Bf4",
+    "Rb8",
+    "b3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.7,
+   "explorer": 0.0,
+   "writeup": 7.0,
+   "critic": 12.4
+  },
+  "cost_usd": 0.044273,
+  "model": "sonnet"
+ },
+ "rn1qkb1r/4pp1p/3p1np1/2pP4/4P3/2N5/PP3PPP/R1BQ1KNR w kq -": {
+  "line": "b5 cxb5 a6 Nc3 axb5 Nxb5 Ba6 Nc3 d6 e4 Bxf1 Kxf1 g6",
+  "name": "",
+  "eval": 0.71,
+  "headline": "Black is a pawn down, but White's king can't castle, and Black has half-open a- and b-files.",
+  "plan": [
+   "Develop with ...Bg7 and ...O-O. Your a8 rook already stands on the half-open a-file.",
+   "Bring the b8 knight via ...Na6 to b4, eyeing d5 and c2. ...Qc8 develops the queen."
+  ],
+  "watch": [
+   "White's a2 pawn is passed and may advance with a4. Your a8 rook faces it along the a-file.",
+   "White can untangle with g3, Nf3 and Kg2, then play Bg5, attacking your f6 knight."
+  ],
+  "tip": "Finish developing and get your king castled rather than rushing to win the pawn back.",
+  "flags": [],
+  "draft_flags": [
+   "no bishop on g7"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "a4",
+    "Bg7",
+    "g3",
+    "Na6",
+    "Nf3",
+    "O-O",
+    "Kg2",
+    "Qc8",
+    "Bg5",
+    "Nb4"
+   ],
+   "second_best": {
+    "move": "Nf3",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "Qc8",
+    "g3",
+    "Na6",
+    "Bg5",
+    "Bg7",
+    "Kg2",
+    "O-O",
+    "Nf3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 1.4,
+   "explorer": 0.0,
+   "writeup": 6.1,
+   "critic": 12.8
+  },
+  "cost_usd": 0.040083,
+  "model": "sonnet"
+ },
+ "rn1qkb1r/3ppppp/5n2/1bpP4/8/4P3/PP3PPP/R1BQKBNR w KQkq -": {
+  "line": "b5 cxb5 a6 Nc3 axb5 Nxb5 Ba6 e3 Bxb5",
+  "name": "",
+  "eval": -6.15,
+  "headline": "Black is clearly winning with a piece for a pawn: if White takes your b5 bishop, a queen check regains the bishop.",
+  "plan": [
+   "Meet Bxb5 with Qa5+; after Bd2, play Qxb5, remaining a piece ahead for a pawn.",
+   "Consolidate with d6, finish developing and castle. Use the half-open a- and b-files for your rooks, and trade pieces to simplify."
+  ],
+  "watch": [
+   "White's passed a-pawn can gain time: when a4 hits your queen on b5, Qb7 keeps it safe and eyes d5.",
+   "Watch Bc3, eyeing f6 and g7. If Bxf6, recapturing exf6 is fine; you remain a piece ahead despite the doubled f-pawns."
+  ],
+  "tip": "Before mourning a loose piece, look for a queen check that also attacks whatever just captured it.",
+  "flags": [
+   "move not playable here or soon: Bxf6",
+   "move not playable here or soon: Qb7",
+   "move not playable here or soon: exf6",
+   "no queen on b5"
+  ],
+  "draft_flags": [
+   "move not playable here or soon: Bxf6",
+   "move not playable here or soon: Qb7",
+   "move not playable here or soon: exf6",
+   "no queen on b5"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "Bxb5",
+    "Qa5+",
+    "Bd2",
+    "Qxb5",
+    "Bc3",
+    "d6",
+    "a4",
+    "Qb7",
+    "Bxf6",
+    "exf6"
+   ],
+   "second_best": {
+    "move": "h4",
+    "worse_by_pawns": 0.3
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "Bxf1",
+    "Kxf1",
+    "g6",
+    "e4",
+    "d6",
+    "h4",
+    "h5",
+    "Rh3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 8.4,
+   "explorer": 0.0,
+   "writeup": 9.0,
+   "critic": 14.7
+  },
+  "cost_usd": 0.047311,
+  "model": "sonnet"
+ },
+ "rnbqkb1r/4pp1p/5np1/1NpPp3/1pB5/8/PP3PPP/R1BQK1NR w KQkq -": {
+  "line": "b5 cxb5 a6 Nc3 axb5 e4 b4 Nb5 d6 Bc4 g6 e5 dxe5",
+  "name": "",
+  "eval": -0.39,
+  "headline": "Black is a pawn up, but White's d5 pawn, b5-knight and c4-bishop mean you must finish development carefully.",
+  "plan": [
+   "Play ...Bg7 and ...O-O. If White's knight takes on e5 and castles, ...Nfd7 challenges that knight."
+  ],
+  "watch": [
+   "After Nxf7 Rxf7, d6 opens the c4-bishop against your f7-rook and g8-king. ...Ne5 is the key reply, attacking the bishop.",
+   "The b5-knight eyes c7, which your d8-queen guards. Check for Nc7 before moving your queen."
+  ],
+  "tip": "Get your king castled, and watch for what a d6 push would open or attack.",
+  "flags": [
+   "move not playable here or soon: Ne5",
+   "move not playable here or soon: Rxf7",
+   "no king on g8",
+   "no rook on f7"
+  ],
+  "draft_flags": [
+   "move not playable here or soon: Ne5",
+   "no knight on e5"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "Nf3",
+    "Bg7",
+    "Nxe5",
+    "O-O",
+    "O-O",
+    "Nfd7",
+    "Nxf7",
+    "Rxf7",
+    "d6",
+    "Ne5"
+   ],
+   "second_best": {
+    "move": "d6",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "Bg7",
+    "Nf3",
+    "Nbd7",
+    "O-O",
+    "O-O",
+    "d6",
+    "e4",
+    "Bf4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.4,
+   "explorer": 0.0,
+   "writeup": 7.3,
+   "critic": 14.6
+  },
+  "cost_usd": 0.047021,
+  "model": "sonnet"
+ },
+ "rnb1kb1r/q2p1ppp/4pn2/2pP4/1pN1P3/5P2/PP1B2PP/R2QKBNR w KQkq -": {
+  "line": "b5 cxb5 a6 f3 axb5 e4 Qa5+ Bd2 b4 Na3 e6 Nc4 Qa7",
+  "name": "",
+  "eval": 0.6,
+  "headline": "White has an advanced d5-pawn and a knight on c4, while both sides still have the bishop pair.",
+  "plan": [
+   "If 10.Bg5, meet it with ...exd5; after 11.exd5, play ...d6 to block the d6-square and support c5.",
+   "If 12.Bxf6 gxf6 13.f4 follows, develop with ...Nd7; after 14.Nf3, play ...f5."
+  ],
+  "watch": [
+   "Watch for Nd6+ from the c4-knight while d6 is empty; your own pawn on d6 blocks that jump.",
+   "Bg5 attacks your f6-knight; if Bxf6, recapturing with ...gxf6 leaves you with doubled f-pawns."
+  ],
+  "tip": "Here, challenge the d5-pawn with ...exd5, then use your d-pawn to occupy d6.",
+  "flags": [
+   "move not playable here or soon: Nd7",
+   "move not playable here or soon: Nf3",
+   "move not playable here or soon: gxf6",
+   "no pawn on d6"
+  ],
+  "draft_flags": [
+   "move not playable here or soon: Nd7",
+   "move not playable here or soon: gxf6",
+   "no pawn on d6"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "Bg5",
+    "exd5",
+    "exd5",
+    "d6",
+    "Bxf6",
+    "gxf6",
+    "f4",
+    "Nd7",
+    "Nf3",
+    "f5"
+   ],
+   "second_best": {
+    "move": "Nh3",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "exd5",
+    "exd5",
+    "Nxd5",
+    "Bg5",
+    "Nc7",
+    "Nd6+",
+    "Bxd6",
+    "Qxd6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.7,
+   "explorer": 0.0,
+   "writeup": 7.3,
+   "critic": 13.2
+  },
+  "cost_usd": 0.045185,
+  "model": "sonnet"
+ },
+ "r1bq1rk1/p2nppbp/3p1np1/2pP4/2B1P3/2N2N2/PPQ2PPP/R1B2RK1 w - -": {
+  "line": "b5 Qc2 bxc4 e4 d6 Bxc4 g6 Nf3 Bg7 O-O O-O Nc3 Nbd7",
+  "name": "",
+  "eval": 0.6,
+  "headline": "Black can use the half-open b-file and the e5 square against White's setup with central pawns on d5 and e4.",
+  "plan": [
+   "Play Rb8 to put pressure on the b2 pawn down your half-open b-file.",
+   "Consider Nh5, then Ne5 from d7; if White's f3 knight takes on e5, the engine line recaptures with your g7 bishop."
+  ],
+  "watch": [
+   "With Nh5 and Be2, once the f3 knight moves, Bxh5 gxh5 can double your h-pawns and loosen your king.",
+   "With a knight on e5, watch for f4 kicking it, especially if h3 covers g4; check retreat squares beforehand."
+  ],
+  "tip": "Before playing Nh5 or Ne5, check which White captures or pawn moves could hit that knight.",
+  "flags": [
+   "move not playable here or soon: Bxh5",
+   "move not playable here or soon: gxh5",
+   "no knight on e5"
+  ],
+  "draft_flags": [
+   "move not playable here or soon: Bxh5",
+   "move not playable here or soon: gxh5",
+   "no knight on e5"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "h3",
+    "Rb8",
+    "Re1",
+    "Nh5",
+    "Be2",
+    "Ne5",
+    "Nxe5",
+    "Bxe5",
+    "Bxh5",
+    "gxh5"
+   ],
+   "second_best": {
+    "move": "Bd2",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "Ng4",
+    "Be2",
+    "Nge5",
+    "Nxe5",
+    "Nxe5",
+    "f4",
+    "Ng4",
+    "Kh1"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.6,
+   "explorer": 0.0,
+   "writeup": 7.0,
+   "critic": 10.9
+  },
+  "cost_usd": 0.038603,
+  "model": "sonnet"
+ },
+ "r2qkb1r/p2p2pp/b1nPp3/5p2/4n3/2N5/PPQ1PPPP/R1B1KBNR w KQkq -": {
+  "line": "b5 Qc2 bxc4 Qxc4 Ba6 Qxc5 e6 d6 Ne4 Qc2 f5 Nc3 Nc6",
+  "name": "",
+  "eval": -0.69,
+  "headline": "Black is a pawn down but has active pieces, a development lead, and can use the open c-file and half-open b-file.",
+  "plan": [
+   "After Nxe4 fxe4 Qxe4, play Bxd6. A sample continuation is Bd2 Qb6 Bc3 O-O Nf3 Bb4.",
+   "Rc8 and Nb4 can build queenside pressure, hitting a queen on c2. If e3 opens the diagonal, consider Bxf1."
+  ],
+  "watch": [
+   "After Nxe4 fxe4 Qxe4, White's queen eyes c6 and h7, currently defended by your d7 pawn and h8 rook.",
+   "Once White's knight leaves c3, Bd2-c3 can aim at g7. A timely Bb4 challenges that bishop."
+  ],
+  "tip": "Use your development lead: capturing on d6 also develops your f8 bishop and prepares kingside castling.",
+  "flags": [
+   "move not playable here or soon: Bc3"
+  ],
+  "draft_flags": [
+   "no bishop on c3"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "Nxe4",
+    "fxe4",
+    "Qxe4",
+    "Bxd6",
+    "Bd2",
+    "Qb6",
+    "Bc3",
+    "O-O",
+    "Nf3",
+    "Bb4"
+   ],
+   "second_best": {
+    "move": "Nf3",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "Bxd6",
+    "Nf3",
+    "Rc8",
+    "e3",
+    "Nb4",
+    "Qa4",
+    "Bxf1",
+    "Kxf1"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.5,
+   "explorer": 0.0,
+   "writeup": 7.8,
+   "critic": 19.0
+  },
+  "cost_usd": 0.053579,
+  "model": "sonnet"
+ },
+ "rnbq1rk1/p4pbp/3p1np1/1ppP4/4PP2/2NB1N2/PP4PP/R1BQK2R w KQ -": {
+  "line": "e6 Nc3 exd5 cxd5 d6 e4 g6 f4 Bg7 Nf3 O-O Bd3 b5",
+  "name": "",
+  "eval": -0.17,
+  "headline": "White is ready to push e5, while your queenside pawn majority offers counterplay.",
+  "plan": [
+   "If White allows it, play ...c4 and ...b4, attacking the d3-bishop and then the c3-knight.",
+   "After ...c4, ...Qb6 puts your queen on the a7\u2013g1 diagonal; ...Nbd7 develops your b8-knight."
+  ],
+  "watch": [
+   "Meet e5 with ...dxe5; after fxe5, play ...Ng4, attacking the e5-pawn.",
+   "If Bxb5 then follows, take the e5-pawn with ...Nxe5; after O-O, ...a6 questions the bishop."
+  ],
+  "tip": "If White pushes e5, strike back at that pawn; if given time, advance your c- and b-pawns.",
+  "flags": [
+   "no pawn on e5"
+  ],
+  "draft_flags": [
+   "no queen on b6"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "e5",
+    "dxe5",
+    "fxe5",
+    "Ng4",
+    "Bxb5",
+    "Nxe5",
+    "O-O",
+    "a6",
+    "Be2",
+    "Nbd7"
+   ],
+   "second_best": {
+    "move": "Bxb5",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "c4",
+    "Bc2",
+    "b4",
+    "Ne2",
+    "Qb6",
+    "h3",
+    "Nbd7",
+    "e5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.0,
+   "explorer": 0.0,
+   "writeup": 6.8,
+   "critic": 11.8
+  },
+  "cost_usd": 0.042157,
+  "model": "sonnet"
+ },
+ "rn1q1rk1/pp3pbp/3p1np1/2pP4/4P1b1/2NB1N2/PP3PPP/R1BQ1RK1 w - -": {
+  "line": "e6 Nc3 exd5 cxd5 d6 Nf3 g6 e4 Bg7 Bd3 O-O O-O Bg4",
+  "name": "",
+  "eval": 0.44,
+  "headline": "White's pawns on d5 and e4 claim central space, while Black currently has a four-against-three queenside pawn majority.",
+  "plan": [
+   "If White plays h3, one engine line runs ...Bxf3 Qxf3 Nbd7 Bf4 Ne5, bringing your b8-knight to e5.",
+   "If that line continues Bxe5 dxe5 Qe3, develop your a8-rook with ...Rc8."
+  ],
+  "watch": [
+   "h3 would attack your g4-bishop. Replying ...Bxf3 gives up your bishop pair.",
+   "After Bf4 and ...Ne5, Bxe5 dxe5 would make White's d5-pawn passed, so watch its advance and keep it blockaded."
+  ],
+  "tip": "Reassess the pawns after exchanges: recapturing with ...dxe5 would end your four-against-three queenside majority.",
+  "flags": [
+   "bishop pair claimed for one side but both have it",
+   "move not playable here or soon: Bxe5",
+   "move not playable here or soon: dxe5"
+  ],
+  "draft_flags": [
+   "bishop pair claimed for one side but both have it",
+   "move not playable here or soon: Bxe5",
+   "move not playable here or soon: dxe5"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "h3",
+    "Bxf3",
+    "Qxf3",
+    "Nbd7",
+    "Bf4",
+    "Ne5",
+    "Bxe5",
+    "dxe5",
+    "Qe3",
+    "Rc8"
+   ],
+   "second_best": {
+    "move": "Bc2",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "Nbd7",
+    "a4",
+    "Bxf3",
+    "Qxf3",
+    "Ne5",
+    "Qh3",
+    "Nxd3",
+    "Qxd3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.0,
+   "explorer": 0.0,
+   "writeup": 6.9,
+   "critic": 15.2
+  },
+  "cost_usd": 0.045503,
+  "model": "sonnet"
+ },
+ "r1bqk2r/pp4pp/2nb1n2/1BpN4/3pP3/8/PP3PPP/R1BQK1NR w KQkq -": {
+  "line": "e6 dxe6 fxe6 Nc3 d5 cxd5 exd5 e4 d4 Bb5+ Nc6 Nd5 Bd6",
+  "name": "",
+  "eval": -0.98,
+  "headline": "Your advanced d4 passer, queenside pawn majority and half-open e- and f-files are assets, but White also has a passed e4-pawn.",
+  "plan": [
+   "Meet Nxf6+ with Qxf6; after Qh5+ g6 Qd5, Bd7 develops your last minor piece and breaks the pin on your c6-knight."
+  ],
+  "watch": [
+   "After Nxf6+ Qxf6, expect Qh5+ and Qd5, attacking c5. In the engine line, White later plays e5 and you capture with Nxe5.",
+   "Were it your move, Qa5+ b4 Qxb5 would take the bishop, but Nxf6+ gxf6 Qh5+ Ke7 bxc5 follows."
+  ],
+  "tip": "Look for queen checks that also attack an undefended piece, as Qa5+ would against the b5-bishop.",
+  "flags": [
+   "move not playable here or soon: Nxe5"
+  ],
+  "draft_flags": [
+   "move not playable here or soon: Nxe5"
+  ],
+  "best_line": {
+   "side": "White",
+   "line": [
+    "Nxf6+",
+    "Qxf6",
+    "Qh5+",
+    "g6",
+    "Qd5",
+    "Bd7",
+    "Nf3",
+    "h6",
+    "e5",
+    "Nxe5"
+   ],
+   "second_best": {
+    "move": "Bc4",
+    "worse_by_pawns": 0.8
+   }
+  },
+  "idea_line": {
+   "side": "Black",
+   "line": [
+    "Qa5+",
+    "b4",
+    "Qxb5",
+    "Nxf6+",
+    "gxf6",
+    "Qh5+",
+    "Ke7",
+    "bxc5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.2,
+   "explorer": 0.0,
+   "writeup": 8.8,
+   "critic": 15.9
+  },
+  "cost_usd": 0.049455000000000006,
+  "model": "sonnet"
+ }
+}

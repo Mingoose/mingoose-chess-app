@@ -1,0 +1,2914 @@
+{
+ "r1b1k1nr/ppp1qpp1/3P2n1/7p/2BP3P/2P2Q2/P1P2PP1/R1B2K1R b kq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 Bb4 Qf3 Bxc3+ bxc3 Qe7 h4 h5 Kf1 d5 exd6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.17,
+  "headline": "The position is roughly balanced: White is down material, but the bishop pair, open e-file and lead in development give real activity in return.",
+  "plan": [
+   "After Black captures on d6, play Bg5 to develop your last minor piece with tempo against the queen on e7.",
+   "Follow with Re1 to use the open e-file against the e8-king, then consider d5 if a black bishop lands on e6."
+  ],
+  "watch": [
+   "Pushing d5 gives up control of e5, so expect ...Ne5, hitting your queen on f3 and bishop on c4 together.",
+   "Your h4-pawn is attacked by the g6-knight and e7-queen, and only the h1-rook defends it; Bg5 would block the queen's diagonal."
+  ],
+  "tip": "When you have given up material for activity, bring every piece out with threats and open lines before the enemy king can castle.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "cxd6",
+    "Bg5",
+    "Nf6",
+    "Re1",
+    "Be6",
+    "d5",
+    "Ne5",
+    "dxe6",
+    "Nxf3",
+    "exf7+"
+   ],
+   "second_best": {
+    "move": "Qd7",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "dxe7",
+    "Nf6",
+    "Bg5",
+    "Nxe7",
+    "d5",
+    "a6",
+    "Qe3",
+    "Be6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.9,
+   "explorer": 1.4,
+   "writeup": 9.9
+  },
+  "cost_usd": 0.0378384,
+  "model": "opus"
+ },
+ "r1bqkb1r/ppp2ppp/3p1Pn1/8/2BP4/2N2Q2/PPP2PPP/R1B1K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 d6 Qf3 Nf6 exf6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 1.78,
+  "headline": "White is better: your knight, queen and c4-bishop are already active, while Black's king is still on e8 facing an open e-file.",
+  "plan": [
+   "After Black captures on f6, check with Qe2+ instead of trading queens, using the open e-file before Black can castle.",
+   "Develop the c1-bishop to e3, then push d5 so it can reach d4 and press against g7."
+  ],
+  "watch": [
+   "Expect ...Qxf6, which wins back the pawn, offers a queen trade on f3 and attacks your d4-pawn.",
+   "Your own king is still on e1, so the open e-file can hurt you too; don't delay castling for long."
+  ],
+  "tip": "When the enemy king is stuck in the center on an open file, keep queens on and bring new pieces out with threats.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxf6",
+    "Qe2+",
+    "Qe7",
+    "Be3",
+    "c6",
+    "d5",
+    "Qc7",
+    "Bd4+",
+    "Be7",
+    "Bxg7"
+   ],
+   "second_best": {
+    "move": "gxf6",
+    "worse_by_pawns": 1.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qe2+",
+    "Be7",
+    "fxe7",
+    "Qxe7",
+    "h4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 7.5,
+   "explorer": 1.2,
+   "writeup": 8.7
+  },
+  "cost_usd": 0.0352584,
+  "model": "opus"
+ },
+ "r1bqkbnr/ppp3pp/5p2/4p2P/2BP1n2/2N1BQ2/PPP2PP1/R3K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 d6 Qf3 f6 h4 dxe5 h5 Nf4 Be3",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.34,
+  "headline": "White has given up a knight for a pawn, but faster development and Black's king stuck on e8 give full, slightly favourable compensation.",
+  "plan": [
+   "Castle queenside quickly: the rook lands on d1 opposite the queen on d8, and the other rook can later swing to e1.",
+   "Open the centre with dxe5 and challenge the f4 knight with Bxf4 or g3, so your rooks reach the black king."
+  ],
+  "watch": [
+   "Black wants ...Be6 to challenge your strong c4 bishop; answer with d5, gaining time on the bishop instead of allowing an easy trade.",
+   "The e5 pawn attacks d4, and ...exd4 would hit both your c3 knight and e3 bishop, so check that capture every move."
+  ],
+  "tip": "When you are a piece down for activity, open lines and keep making threats before the enemy king finds safety.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Be6",
+    "d5",
+    "Bd7",
+    "g3",
+    "g5",
+    "O-O-O",
+    "Bd6",
+    "gxf4",
+    "gxf4",
+    "Bd2"
+   ],
+   "second_best": {
+    "move": "Qd7",
+    "worse_by_pawns": 1.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "O-O-O",
+    "Bd6",
+    "dxe5",
+    "fxe5",
+    "Bxf4",
+    "exf4",
+    "Rhe1+",
+    "Kf8"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 9.1,
+   "explorer": 1.4,
+   "writeup": 9.9
+  },
+  "cost_usd": 0.0389144,
+  "model": "opus"
+ },
+ "r1bqk2r/pppp1ppp/5Pn1/8/1bBP4/2N2Q2/PPP2PPP/R1B1K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 Bb4 Qf3 Nf6 exf6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 1.19,
+  "headline": "White is more comfortable: the f6 pawn disrupts Black's kingside, and your c4 bishop is active, but your own king still needs to castle.",
+  "plan": [
+   "If queens come off on f6 and Black recaptures with the g-pawn, castle quickly and use your bishops against Black's damaged kingside pawns.",
+   "If Black ignores the f6 pawn, capture on g7, opening the f-file for your queen and attacking the rook on h8."
+  ],
+  "watch": [
+   "The b4 bishop pins your c3 knight to the king on e1, so Black can capture on c3 with check.",
+   "Watch for ...Qe7+ on the open e-file: with your king still on e1, that check could cost you the right to castle."
+  ],
+  "tip": "When the e-file is open, castle first, then let your bishops work against the weakened kingside pawns.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [
+   "bishop pair claimed for one side but both have it"
+  ],
+  "retried": true,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxf6",
+    "Qxf6",
+    "Bxc3+",
+    "bxc3",
+    "gxf6",
+    "O-O",
+    "h5",
+    "Bd3",
+    "d6",
+    "c4"
+   ],
+   "second_best": {
+    "move": "Bxc3+",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "fxg7",
+    "Bxc3+",
+    "bxc3",
+    "Qe7+",
+    "Kd1",
+    "Rg8",
+    "Bg5",
+    "d5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.2,
+   "explorer": 1.5,
+   "writeup": 21.5
+  },
+  "cost_usd": 0.0726608,
+  "model": "opus"
+ },
+ "r1bqk1nr/pp2n1pp/2pb1p2/7P/2BP4/2N2Q2/PPP2PP1/R1B2RK1 b kq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 c6 Qf3 f6 h4 d5 exd6 Bxd6 h5 N6e7 O-O",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.49,
+  "headline": "White has given up a knight for a pawn, but Black's king is stuck on e8 and their pieces are tangled, so you have real compensation.",
+  "plan": [
+   "Play Re1 to seize the open e-file, pinning the e7-knight to the king on e8 and making it hard for Black to untangle.",
+   "Bring the c3-knight to e4, where it eyes the d6-bishop; trading it off leaves you with the bishop pair and removes a key defender."
+  ],
+  "watch": [
+   "Black wants ...Nf5, hitting your d4-pawn and eyeing h4, where the knight would attack your queen on f3.",
+   "Your d4-pawn has no defender, and the d8-queen attacks it whenever the d6-bishop moves, so watch for ...Bh2+ ideas."
+  ],
+  "tip": "When you are down a piece but the enemy king is stuck in the centre, put rooks on open files and keep making threats.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Kf8",
+    "Re1",
+    "Nf5",
+    "Ne4",
+    "g5",
+    "Bd2",
+    "a5",
+    "a4",
+    "Ngh6",
+    "Bc3"
+   ],
+   "second_best": {
+    "move": "Nf5",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Re1",
+    "Kf8",
+    "Ne4",
+    "Nf5",
+    "Nxd6",
+    "Nxd6",
+    "b3",
+    "Nxc4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 7.9,
+   "explorer": 1.3,
+   "writeup": 9.0
+  },
+  "cost_usd": 0.035114400000000004,
+  "model": "opus"
+ },
+ "r1bqk1nr/pp4p1/2pb2n1/5pBp/2BP3P/2N2Q2/PPP2PP1/R3K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 c6 Qf3 f5 h4 d5 exd6 Bxd6 Bd2 h5 Bg5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -1.75,
+  "headline": "Black is better because White is a knight down for one pawn, but Black's king on e8 is still uncastled and White has active pieces.",
+  "plan": [
+   "Castle quickly, then bring a rook to the open e-file, aiming at the black king while it is still on e8.",
+   "Prepare the d4-d5 break to open more lines before Black develops the c8-bishop and g8-knight."
+  ],
+  "watch": [
+   "Expect ...Be7, challenging your g5-bishop and blocking the e-file; Black is happy to trade pieces because of the extra knight.",
+   "Watch for ...Nh4: if the h4-pawn disappears, the g6-knight can jump there and hit your queen on f3."
+  ],
+  "tip": "When you have sacrificed a piece, open lines and attack the uncastled king before your opponent finishes developing.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Be7",
+    "O-O",
+    "Bxg5",
+    "hxg5",
+    "Qxg5",
+    "d5",
+    "Nh4",
+    "Qe2+",
+    "Kf8",
+    "f4"
+   ],
+   "second_best": {
+    "move": "Qc7",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bxd8",
+    "Kxd8",
+    "Bf7",
+    "N8e7",
+    "O-O-O",
+    "Kc7",
+    "a4",
+    "Bd7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 6.9,
+   "explorer": 1.3,
+   "writeup": 7.4
+  },
+  "cost_usd": 0.0326144,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/6n1/4P3/3PN3/8/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ne4 Nxe4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 1.84,
+  "headline": "White is clearly better: you are a pawn up, with a strong centre on d4 and e5 and a dominant knight on e4.",
+  "plan": [
+   "Develop quickly: put the bishop on d3, castle kingside, and support d4 with c3. Then Qh5 can build pressure against Black's king.",
+   "Consider pushing the h-pawn to h4 and h5 to chase the g6 knight, especially if Black is slow to challenge your centre."
+  ],
+  "watch": [
+   "Black will strike your centre with ...d5, hitting the e4 knight, or ...d6. Against either, capture with exd6 rather than letting e5 become a target.",
+   "Your king on e1 and knight on e4 share the e-file, so once the e5 pawn disappears, ...Qe7 can create an awkward pin."
+  ],
+  "tip": "When you have the extra pawn and the stronger centre, develop and castle first, then attack the king.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "d6",
+    "exd6",
+    "Bxd6",
+    "Bd3",
+    "O-O",
+    "O-O",
+    "Be7",
+    "c3",
+    "b6",
+    "Qh5"
+   ],
+   "second_best": {
+    "move": "d5",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "h4",
+    "d5",
+    "exd6",
+    "Bxd6",
+    "h5",
+    "Nf4",
+    "Qf3",
+    "Qe7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.6,
+   "explorer": 1.4,
+   "writeup": 7.2
+  },
+  "cost_usd": 0.0323144,
+  "model": "opus"
+ },
+ "r1bqk1nr/pp2bppp/3p4/5nBQ/2BP4/2N5/PPP2PPP/R3R1K1 b kq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 Nh4 O-O d6 Re1 Be7 exd6 cxd6 Bg5 Nf5 Qh5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.39,
+  "headline": "White is down material but the position is roughly balanced, because Black's king is still on e8 facing your active queen, bishops and e1-rook.",
+  "plan": [
+   "Aim at f7: your h5-queen and c4-bishop both hit it, so Qxf7+ is a serious threat if Black reacts carelessly.",
+   "If the queen is chased, drop it to f3, then prepare g4 to attack the f5-knight and win back material."
+  ],
+  "watch": [
+   "Expect ...g6, hitting your queen and blunting the attack on f7; retreat to f3, where the queen still eyes the f5-knight.",
+   "Black wants ...h6, a trade of bishops on e7 and then castling; once the king is safe, Black's extra material matters more."
+  ],
+  "tip": "When you have sacrificed material, keep making threats while the enemy king is stuck in the center, and use the open e-file.",
+  "plan_about": [
+   "now",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "g6",
+    "Qf3",
+    "h6",
+    "Bxe7",
+    "Ngxe7",
+    "g4",
+    "O-O",
+    "gxf5",
+    "Nxf5",
+    "Re4"
+   ],
+   "second_best": {
+    "move": "d5",
+    "worse_by_pawns": 6.3
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qxf7+",
+    "Kd7",
+    "Qxf5+",
+    "Kc7",
+    "Qf7",
+    "Kb8",
+    "Rxe7",
+    "a5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 8.3,
+   "explorer": 1.4,
+   "writeup": 7.7
+  },
+  "cost_usd": 0.0333944,
+  "model": "opus"
+ },
+ "r1b1kb1r/pppp1ppp/5nn1/4P3/8/2N5/PPP1BPPP/R1BQK2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Qe7 Be2 Qxe5+ dxe5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 8.68,
+  "headline": "White is clearly winning, with a queen against a single extra black knight, so the job now is to convert calmly.",
+  "plan": [
+   "Jump your c3-knight to b5 to attack c7, where a capture would fork the e8-king and a8-rook; trading it for a bishop also helps.",
+   "Castle kingside quickly, and use the f-pawn push to f4 to chase away a black knight that settles on e5."
+  ],
+  "watch": [
+   "Your e5-pawn attacks the f6-knight, but the g6-knight can simply capture that pawn, so don't count on winning a piece.",
+   "Black's e-file is half-open, so a rook reaching e8 could pressure your e2-bishop and the king behind it if you delay castling."
+  ],
+  "tip": "When you have a queen for a minor piece, get your king safe, trade pieces, and don't rush for a quick mate.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxe5",
+    "Nb5",
+    "Bd6",
+    "Nxd6+",
+    "cxd6",
+    "f4",
+    "Nc4",
+    "Bf3",
+    "d5",
+    "O-O"
+   ],
+   "second_best": {
+    "move": "b6",
+    "worse_by_pawns": 0.6
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exf6",
+    "gxf6",
+    "Bh5",
+    "Bd6",
+    "O-O",
+    "b6",
+    "Re1+",
+    "Kd8"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 7.6,
+   "explorer": 2.8,
+   "writeup": 7.7
+  },
+  "cost_usd": 0.0333864,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/6n1/4P2Q/3P4/2N5/PPP2PPP/R1B1KB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Nh5 Qxh5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 2.63,
+  "headline": "White is clearly winning: you are a pawn up with the bishop pair, a strong centre on d4 and e5, and an active queen.",
+  "plan": [
+   "Finish developing quickly: put the f1-bishop on d3, where it hits the g6-knight, bring out the c1-bishop, and get your king castled.",
+   "Welcome fair trades, including queens, because your extra pawn matters more with fewer pieces; Bg5 can offer a bishop swap if Black plays ...Be7."
+  ],
+  "watch": [
+   "Black will hit your centre with ...d6 or ...f6; be ready to capture on those squares rather than letting the e5-pawn become weak.",
+   "Expect ...Bb4, pinning your c3-knight to the e1-king, and ...Qh4, offering queens while eyeing d4; castle soon and keep d4 protected."
+  ],
+  "tip": "When you are a pawn up with a strong centre, develop first, castle, then trade pieces, and don't rush an attack with the queen alone.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "d5",
+    "Bd3",
+    "c6",
+    "Ne2",
+    "Qh4",
+    "Qf3",
+    "f6",
+    "exf6",
+    "Qxf6",
+    "Qxf6"
+   ],
+   "second_best": {
+    "move": "c6",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bg5",
+    "Be7",
+    "Bxe7",
+    "Nxe7",
+    "O-O-O",
+    "d5",
+    "exd6",
+    "Qxd6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.3,
+   "explorer": 2.4,
+   "writeup": 9.3
+  },
+  "cost_usd": 0.0368104,
+  "model": "opus"
+ },
+ "r1bqk2r/pppp1ppp/5n2/4P3/1b1P2n1/2NB4/PPP2PPP/R1BQK2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Neg4 e5 Bb4 Bd3",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.0,
+  "headline": "The game is balanced but very sharp: you are a knight down for a pawn, but your centre and active pieces give real compensation.",
+  "plan": [
+   "Your e5-pawn attacks the f6-knight, which is the only defender of the g4-knight against your queen on d1. Use this double pressure to regain material.",
+   "Castle kingside when you get time, then challenge the g4-knight with h3 and bring the c1-bishop to g5."
+  ],
+  "watch": [
+   "Expect ...d5, which lets the c8-bishop guard g4. If you then win a knight with f3 and fxg4, ...Qh4+ can chase your king.",
+   "The b4-bishop pins your c3-knight to the king on e1, so be ready for ...Bxc3+ and recapture with the b2-pawn."
+  ],
+  "tip": "When you have given up a piece for the centre, keep making threats, but check for ...Qh4+ before you move the f-pawn.",
+  "plan_about": [
+   "now",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "d5",
+    "f3",
+    "Nh5",
+    "fxg4",
+    "Qh4+",
+    "Kd2",
+    "Qg5+",
+    "Ke1",
+    "Qh4+"
+   ],
+   "second_best": {
+    "move": "O-O",
+    "worse_by_pawns": 0.5
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "O-O",
+    "O-O",
+    "h3",
+    "d6",
+    "exf6",
+    "Nxf6",
+    "Bg5",
+    "Bxc3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.6,
+   "explorer": 1.2,
+   "writeup": 8.7
+  },
+  "cost_usd": 0.0343944,
+  "model": "opus"
+ },
+ "r1bqkb1r/ppp2ppp/3p1P2/8/3P2n1/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Neg4 e5 d6 exf6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.25,
+  "headline": "The game is roughly balanced with White slightly more comfortable: Black will likely regain the f6-pawn, but you have open lines and easy development.",
+  "plan": [
+   "Develop quickly: put the bishop on d3, castle kingside, then place a rook on e1 to use the open e-file.",
+   "If Black recaptures with the knight, play h3 to keep pieces off g4, and later bring your queen to f3."
+  ],
+  "watch": [
+   "After Black's queen takes on f6, it joins the g4-knight against f2 and threatens mate there; answer with Qe2+, which also guards f2.",
+   "Both kings still sit on e1 and e8 with the e-file open, so castle before checks or pins there become a problem."
+  ],
+  "tip": "With an open e-file and kings still in the centre, guard f2 first, then develop, castle and put a rook on e1.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxf6",
+    "h3",
+    "Be7",
+    "Bd3",
+    "O-O",
+    "O-O",
+    "c6",
+    "Re1",
+    "Re8",
+    "Qf3"
+   ],
+   "second_best": {
+    "move": "Qxf6",
+    "worse_by_pawns": 0.6
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qe2+",
+    "Be6",
+    "d5",
+    "Qxf6",
+    "dxe6",
+    "Qxe6",
+    "Bf4",
+    "Qxe2+"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.1,
+   "explorer": 1.2,
+   "writeup": 8.7
+  },
+  "cost_usd": 0.0350824,
+  "model": "opus"
+ },
+ "r1b1kbnr/pp1p1ppp/3Pq1n1/1N6/5P2/8/PPP1Q1PP/R1B1KB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Nc6 d5 Ne5 f4 Ng6 e5 Ng8 d6 cxd6 exd6 Qf6 Qe2+ Qe6 Nb5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -1.23,
+  "headline": "Black is somewhat better with an extra knight for a pawn, but your d6 pawn and b5 knight make their position awkward to untangle.",
+  "plan": [
+   "After a queen trade on e2, recapture with the bishop, then play Be3 and castle queenside to finish developing quickly.",
+   "Push h4 to bother the g6 knight, and keep the d6 pawn alive because it blocks d7 and slows Black's development."
+  ],
+  "watch": [
+   "Black wants to trade queens on e2, easing the pressure on their king and making the extra knight count.",
+   "Expect ...Rb8 to sidestep the Nc7+ fork, then ...b6 and ...a6 to challenge your b5 knight, which guards d6."
+  ],
+  "tip": "When you are down a piece for activity, develop fast and protect the advanced pawn that cramps your opponent.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxe2+",
+    "Bxe2",
+    "Rb8",
+    "Be3",
+    "b6",
+    "h4",
+    "h5",
+    "O-O-O",
+    "a6",
+    "Nc7+"
+   ],
+   "second_best": {
+    "move": "Kd8",
+    "worse_by_pawns": 1.8
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nc7+",
+    "Kd8",
+    "Nxe6+",
+    "dxe6",
+    "Be3",
+    "Nf6",
+    "O-O-O",
+    "Nd5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 6.6,
+   "explorer": 0.0,
+   "writeup": 8.6
+  },
+  "cost_usd": 0.0353944,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/5n2/4P3/8/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Neg4 e5 Nxe5 dxe5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 4.14,
+  "headline": "White is clearly winning: material is level, but the e5 pawn attacks the f6 knight and Black's kingside pieces have no time to develop.",
+  "plan": [
+   "If the knight retreats to g8, develop with Bc4 and bring the queen to d5, combining against the weak f7 pawn.",
+   "Castle kingside quickly, then use your lead in development to attack Black's king before it finds safety; don't drift into slow pawn moves."
+  ],
+  "watch": [
+   "Expect Qe7, pinning the e5 pawn to your king on e1, so exf6 becomes illegal; Qe2 breaks the pin and renews the threat.",
+   "After Ng8 and Bc4, Qh4 hits both f2 and the c4 bishop; answer with Qd5, guarding the bishop and threatening f7."
+  ],
+  "tip": "When the enemy king is stuck in the center and their pieces are at home, develop with threats, aim at f7, and castle early.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Ng8",
+    "Bc4",
+    "Qh4",
+    "Qd5",
+    "Nh6",
+    "Bxh6",
+    "Qxh6",
+    "Qxf7+",
+    "Kd8",
+    "O-O"
+   ],
+   "second_best": {
+    "move": "Qe7",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exf6",
+    "Qxf6",
+    "Nd5",
+    "Qe5+",
+    "Be2",
+    "c6",
+    "Nf4",
+    "Qf6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 7.3,
+   "explorer": 1.5,
+   "writeup": 9.7
+  },
+  "cost_usd": 0.038598400000000005,
+  "model": "opus"
+ },
+ "r1bq1rk1/pp3ppp/2pp1n2/3Pb3/P3P3/2NB3P/1PP3P1/R1BQ1RK1 b - -": {
+  "line": "Nxe5 Nxe5 d4 Nc6 d5 Ne5 f4 Bd6 fxe5 Bxe5 Bd3 d6 O-O O-O h3 c6 a4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.12,
+  "headline": "The game is roughly balanced: you have the half-open f-file and active pieces, while Black has a strong bishop on e5 and a solid position.",
+  "plan": [
+   "Play Qf3, lining up with the f1-rook against the f6-knight; from there the queen can also swing to g3.",
+   "Finish developing with Bd2, which supports the c3-knight and connects your rooks, then tuck the king away with Kh1."
+  ],
+  "watch": [
+   "Black's e5-bishop is their best piece: it eyes your c3-knight and also controls the h2-square next to your king.",
+   "Expect ...Qa5, adding pressure on c3, and a rook coming to e8 on the half-open e-file, where your e4-pawn needs support."
+  ],
+  "tip": "Use the f-file for pressure, but complete your development and secure c3, e4 and your king before you attack.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Bd7",
+    "Qf3",
+    "Qa5",
+    "Bd2",
+    "a6",
+    "Kh1",
+    "Rae8",
+    "Be1",
+    "Qc7",
+    "Nd1"
+   ],
+   "second_best": {
+    "move": "Qa5",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qf3",
+    "Nd7",
+    "a5",
+    "Qe7",
+    "Kh1",
+    "Bf6",
+    "Qg3",
+    "Ne5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.5,
+   "explorer": 1.4,
+   "writeup": 7.1
+  },
+  "cost_usd": 0.0326344,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/8/4n3/3PN3/8/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe4 Nxe4 Nxe5 d4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.39,
+  "headline": "White is slightly more comfortable: material is level, but the d4 pawn attacks the e5 knight and White's e4 knight is active in the centre.",
+  "plan": [
+   "Once Black's knight leaves e5, push the d-pawn to d5 to gain space and take the c6 square away from Black's pieces.",
+   "Develop the bishops from f1 and c1 quickly, then castle, so your king leaves the open e-file and your rooks can use it."
+  ],
+  "watch": [
+   "Black can play ...Qe7, pinning your e4 knight to the king on e1; be ready to answer with Qe2, even if queens come off.",
+   "The pawn push ...f5 can hit your e4 knight, especially when it is pinned; protect it with Qe2 and keep g3 available as a retreat."
+  ],
+  "tip": "With the e-file open and both kings uncastled, gain space with the d-pawn, develop fast, and always check for pins on the e-file.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Ng6",
+    "d5",
+    "Qe7",
+    "Qe2",
+    "f5",
+    "Ng3",
+    "d6",
+    "Nh5",
+    "Qxe2+",
+    "Bxe2"
+   ],
+   "second_best": {
+    "move": "Nc6",
+    "worse_by_pawns": 0.5
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "dxe5",
+    "d5",
+    "exd6",
+    "Bxd6",
+    "Bb5+",
+    "Bd7",
+    "Nxd6+",
+    "cxd6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.4,
+   "explorer": 1.2,
+   "writeup": 8.0
+  },
+  "cost_usd": 0.0341304,
+  "model": "opus"
+ },
+ "r1b1kb1r/ppppqppp/2N2n2/8/4P3/2N5/PPPP1PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Qe7 Nxc6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 1.84,
+  "headline": "White is comfortably better with an extra pawn, but Black will get quick development and open lines once the c6-knight is recaptured.",
+  "plan": [
+   "Support the e4-pawn with d3, then play Be2 and castle kingside, so your extra pawn is secure and your king leaves the e-file.",
+   "Once castled, develop the c1-bishop to g5 to put pressure on the f6-knight, then trade pieces to make your extra pawn count."
+  ],
+  "watch": [
+   "Black's queen on e7 and knight on f6 both hit e4, with your king behind it on e1; your c3-knight is the pawn's only defender.",
+   "Black can play ...Be6, castle queenside and push ...h5 to attack your castled king, so finish developing before hunting for more pawns."
+  ],
+  "tip": "When you are a pawn up and your opponent has quick development, protect e4, castle early, and only then trade pieces.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "dxc6",
+    "d3",
+    "Be6",
+    "Be2",
+    "O-O-O",
+    "O-O",
+    "Qd7",
+    "Qe1",
+    "h5",
+    "Bg5"
+   ],
+   "second_best": {
+    "move": "bxc6",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nxe7",
+    "Bxe7",
+    "Nb1",
+    "Bc5",
+    "d3",
+    "g6",
+    "Be3",
+    "Bxe3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.3,
+   "explorer": 1.2,
+   "writeup": 9.1
+  },
+  "cost_usd": 0.0358264,
+  "model": "opus"
+ },
+ "r1bqk2r/pppp1ppp/2N2n2/2b5/4P3/2N5/PPPP1PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Bc5 Nxc6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 2.01,
+  "headline": "White is clearly better: once Black recaptures on c6 you remain a healthy pawn up, but Black's active pieces mean you must develop carefully.",
+  "plan": [
+   "Cover f2 first: after Black recaptures, play h3 to keep pieces off g4, and meet ...Qd4 with Qf3.",
+   "Finish developing with Bd3, castle, then use Ne2 and Qg3 to push Black's queen back and offer trades that favour your extra pawn."
+  ],
+  "watch": [
+   "Black's bishop on c5 already aims at f2, which only your king on e1 protects, so ...Qd4 would threaten mate there.",
+   "After ...dxc6 the d-file and the c8-bishop open up; expect ...Bb4 pressure on your c3-knight and don't leave e4 loose."
+  ],
+  "tip": "When you are a pawn up but behind in development, guard f2 first, develop second, and trade pieces third.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "dxc6",
+    "h3",
+    "Qd4",
+    "Qf3",
+    "Bb4",
+    "Bd3",
+    "Nd7",
+    "Ne2",
+    "Qd6",
+    "Qg3"
+   ],
+   "second_best": {
+    "move": "bxc6",
+    "worse_by_pawns": 1.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nxd8",
+    "Kxd8",
+    "a4",
+    "Ke8",
+    "Nb1",
+    "g5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.9,
+   "explorer": 0.0,
+   "writeup": 6.7
+  },
+  "cost_usd": 0.0312864,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/5n2/4N3/2BnP3/2N5/PPPP1PPP/R1BQK2R b KQkq -": {
+  "line": "Nxe5 Nd4 Bc4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 2.05,
+  "headline": "White is clearly better: you are a pawn up, and your knight on e5 and bishop on c4 both bear down on f7.",
+  "plan": [
+   "Your bishop on c4 and knight on e5 both hit f7, so if Black ignores it, Bxf7+ wins a pawn and drives the king out.",
+   "Convert calmly: castle kingside, support the e5 knight with f4 when it needs help, and keep your extra pawn while Black's king remains in the centre."
+  ],
+  "watch": [
+   "Expect ...d5, blocking your bishop's path to f7 and attacking it; answer Bxd5, and if ...c6 later kicks a knight on d5, retreat to e3.",
+   "Black can challenge your e5 knight with ...Qe7 on the half-open e-file or with ...d6, so always check that it is safe."
+  ],
+  "tip": "When you are a pawn up with active pieces, keep the pressure on f7, guard your e5 knight, and castle before hunting for more.",
+  "plan_about": [
+   "now",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "d5",
+    "Bxd5",
+    "Nxd5",
+    "Nxd5",
+    "c6",
+    "Ne3",
+    "Qe7",
+    "f4",
+    "f6",
+    "Qh5+"
+   ],
+   "second_best": {
+    "move": "Qe7",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bxf7+",
+    "Ke7",
+    "Bc4",
+    "Ke8",
+    "O-O",
+    "Bc5",
+    "Nf7",
+    "d5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.6,
+   "explorer": 1.4,
+   "writeup": 8.2
+  },
+  "cost_usd": 0.033094399999999996,
+  "model": "opus"
+ },
+ "r1bqk2r/pppp1ppp/3b1n2/4P3/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Bd6 dxe5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.13,
+  "headline": "The game is roughly balanced: your e5 pawn forks d6 and f6, but Black can simply capture it, leaving an open position with level material.",
+  "plan": [
+   "After Black takes on e5, play Bd3 to protect the e4 pawn and clear the way for castling kingside.",
+   "Once castled, develop the c1 bishop to g5, where it puts pressure on the f6 knight."
+  ],
+  "watch": [
+   "Expect Black to strike with ...d5, opening the centre. Exchange with exd5 and castle quickly, so your king isn't caught on e1.",
+   "Black's c8 bishop may come to g4 and hit your queen on d1. Once castled, answer with f3 to push it back."
+  ],
+  "tip": "When the centre is about to open and material is level, develop your bishops and castle before looking for an attack.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Bxe5",
+    "Bd3",
+    "d5",
+    "exd5",
+    "O-O",
+    "O-O",
+    "Bg4",
+    "f3",
+    "Bh5",
+    "Bg5"
+   ],
+   "second_best": {
+    "move": "Nxe4",
+    "worse_by_pawns": 6.8
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exd6",
+    "O-O",
+    "Be2",
+    "cxd6",
+    "Qd3",
+    "Qb6",
+    "a4",
+    "Re8"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.8,
+   "explorer": 1.2,
+   "writeup": 7.0
+  },
+  "cost_usd": 0.031866399999999996,
+  "model": "opus"
+ },
+ "r1bqkb1r/ppp2ppp/3p1n2/4P3/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 d6 dxe5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.11,
+  "headline": "The position is roughly balanced: White's e5 pawn hits the f6 knight, but Black can capture it and steer towards a queenless middlegame.",
+  "plan": [
+   "If Black captures on e5, trade queens on d8: the king must recapture, so Black loses castling and stays in the centre.",
+   "Then play Bd2 and castle queenside to put a rook on the d-file, using the f4 break to open lines for your pieces."
+  ],
+  "watch": [
+   "Your e5 pawn is attacked by the d6 pawn, so don't count on keeping your extra pawn.",
+   "After f4 and a pawn trade there, your e4 pawn has no pawn neighbours; keep the c3 knight ready to defend it."
+  ],
+  "tip": "When the queens come off and the enemy king is stuck in the centre, develop fast and open files before it finds shelter.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "dxe5",
+    "Qxd8+",
+    "Kxd8",
+    "Bd2",
+    "Be6",
+    "f4",
+    "exf4",
+    "O-O-O",
+    "Nd7",
+    "Bxf4"
+   ],
+   "second_best": {
+    "move": "Nd7",
+    "worse_by_pawns": 1.6
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exf6",
+    "c6",
+    "h4",
+    "Qxf6",
+    "h5",
+    "h6",
+    "Bd3",
+    "Be7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.4,
+   "explorer": 1.2,
+   "writeup": 8.2
+  },
+  "cost_usd": 0.0345664,
+  "model": "opus"
+ },
+ "r1bqk2r/pppp1ppp/5n2/4P3/1b2P3/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Bb4 dxe5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 2.94,
+  "headline": "White is clearly better: you are a pawn up, your e5-pawn attacks the f6-knight, and Black's kingside is short of defenders.",
+  "plan": [
+   "If Black grabs the e4-pawn with the knight, play Qg4, hitting both that knight and the g7-pawn.",
+   "After winning the g7-pawn, develop with Bd3 and castle kingside quickly, so your extra material and Black's exposed king decide the game."
+  ],
+  "watch": [
+   "The b4-bishop pins your c3-knight to the e1-king, so a black knight landing on e4 would attack c3 a second time.",
+   "When your queen is on g4, ...d5 defends a knight on e4 and opens the c8-bishop's attack on her; have Qxg7 ready."
+  ],
+  "tip": "When Black's knight leaves f6, look at Qg4 and the g7-pawn first, then get your own king castled.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxe4",
+    "Qg4",
+    "d5",
+    "Qxg7",
+    "Rf8",
+    "Bd3",
+    "Nxc3",
+    "a3",
+    "Ba5",
+    "O-O"
+   ],
+   "second_best": {
+    "move": "Ng8",
+    "worse_by_pawns": 2.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exf6",
+    "Bxc3+",
+    "bxc3",
+    "Qxf6",
+    "Qd4",
+    "Qxd4",
+    "cxd4",
+    "O-O"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.7,
+   "explorer": 1.4,
+   "writeup": 7.3
+  },
+  "cost_usd": 0.0330344,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/8/4P3/4P1n1/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Nfg4 dxe5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 1.88,
+  "headline": "White is better: you have an extra pawn, more central space, and the queen on d1 already attacks the loose knight on g4.",
+  "plan": [
+   "If Black captures your e5 pawn with the knight, play f4 at once to chase it away and gain more space.",
+   "Develop quickly with Bd2 and Qf3, then castle queenside so your rook lands on the half-open d-file."
+  ],
+  "watch": [
+   "The knight on g4 attacks both e5 and f2, so your extra pawn on e5 can be taken immediately.",
+   "Black may play g6 and Bg7, then use the d4 square for a knight, hitting your queen if it stands on f3."
+  ],
+  "tip": "When your pawns lead in the centre, gain time by chasing the enemy knights, then finish developing before you attack.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxe5",
+    "f4",
+    "Nc6",
+    "Bd2",
+    "g6",
+    "Qf3",
+    "Nd4",
+    "Qd3",
+    "Bg7",
+    "O-O-O"
+   ],
+   "second_best": {
+    "move": "h5",
+    "worse_by_pawns": 0.5
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qxg4",
+    "h5",
+    "Qe2",
+    "Bb4",
+    "Bd2",
+    "d5",
+    "Nxd5",
+    "Bxd2+"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.3,
+   "explorer": 1.2,
+   "writeup": 8.0
+  },
+  "cost_usd": 0.035130400000000006,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/5n2/8/2BPP3/2N5/PPP2PPP/R1BQK2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Nc4 Bxc4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 4.05,
+  "headline": "White is clearly better: you have an extra pawn, a proud centre on d4 and e4, and more pieces developed than Black.",
+  "plan": [
+   "Castle kingside quickly; your king leaves the half-open e-file, the c3-knight is no longer pinned by ...Bb4, and your h1-rook joins the game.",
+   "Look for e5 to chase the f6-knight, then point your pieces at Black's king with Qh5 and Bd3 before Black gets organised."
+  ],
+  "watch": [
+   "Expect ...Bb4, pinning your c3-knight and weakening e4's protection; simply castle, and don't fear ...Bxc3, because bxc3 leaves you the bishop pair.",
+   "Be ready for ...d5, which hits your c4-bishop and e4-pawn together; it also frees the c8-bishop, so check your captures carefully."
+  ],
+  "tip": "With a strong centre and a lead in development, castle first, then use your e-pawn to push Black's pieces back before they settle.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Bb4",
+    "O-O",
+    "Bxc3",
+    "bxc3",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Qh5",
+    "Be6",
+    "Bd3"
+   ],
+   "second_best": {
+    "move": "d6",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "e5",
+    "d5",
+    "exf6",
+    "dxc4",
+    "Qe2+",
+    "Be6",
+    "d5",
+    "Qxf6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 6.2,
+   "explorer": 1.5,
+   "writeup": 9.4
+  },
+  "cost_usd": 0.03631040000000001,
+  "model": "opus"
+ },
+ "r1bqk2r/pppp1ppp/5Pn1/8/1b1P4/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Bb4 exf6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.36,
+  "headline": "The game is roughly balanced but pleasant for White: your extra pawn on f6 will probably fall, but the open e-file makes Black's king uncomfortable.",
+  "plan": [
+   "After Black captures on f6 with the queen, check with Qe2+ to disturb the king on e8, then consider Qc4, hitting b4 and guarding d4.",
+   "Develop the c1-bishop to e3 to support d4, then castle queenside so your king leaves the e-file and a rook backs the d-pawn."
+  ],
+  "watch": [
+   "Black's queen wants to capture on f6, winning back the pawn and attacking d4, so keep that pawn protected.",
+   "The b4-bishop pins your c3-knight to the king on e1, so the knight cannot move and ...Bxc3+ is always possible."
+  ],
+  "tip": "When the e-file is open and both kings are still in the centre, use checks to gain time, then get your own king safe first.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxf6",
+    "Qe2+",
+    "Kd8",
+    "Qc4",
+    "Bxc3+",
+    "Qxc3",
+    "Re8+",
+    "Be3",
+    "Ne7",
+    "O-O-O"
+   ],
+   "second_best": {
+    "move": "Bxc3+",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "fxg7",
+    "Rg8",
+    "Qe2+",
+    "Qe7",
+    "Bh6",
+    "d5",
+    "O-O-O",
+    "Bxc3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.9,
+   "explorer": 1.2,
+   "writeup": 7.7
+  },
+  "cost_usd": 0.0341184,
+  "model": "opus"
+ },
+ "r1bqkb1r/ppp2ppp/3p1Pn1/8/3P4/2N5/PPP2PPP/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 d6 exf6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.81,
+  "headline": "White is slightly more comfortable: Black will regain the f6 pawn, but you have easy development, central space and a g6-knight to chase.",
+  "plan": [
+   "After Black captures on f6, push the h-pawn to h4 and h5 to drive the g6-knight away and gain kingside space.",
+   "Use the d-pawn and the c3-knight together: aim for d5 to open the centre, especially if Black plays c6."
+  ],
+  "watch": [
+   "Expect Qxf6, which regains the pawn and puts the queen on the d4-pawn, so don't move your d1-queen carelessly.",
+   "Your king on e1 faces the open e-file, so be ready to meet a queen check on e5 with Be2."
+  ],
+  "tip": "Once the f6-pawn falls, don't mourn it: gain time by chasing the g6-knight, and open the centre with d5 when you're ready.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxf6",
+    "h4",
+    "c6",
+    "h5",
+    "Ne7",
+    "d5",
+    "Qe5+",
+    "Be2",
+    "Nxd5",
+    "Nxd5"
+   ],
+   "second_best": {
+    "move": "gxf6",
+    "worse_by_pawns": 1.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qe2+",
+    "Kd7",
+    "Qg4+",
+    "Ke8",
+    "Qe4+",
+    "Kd7",
+    "d5",
+    "c5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.5,
+   "explorer": 1.2,
+   "writeup": 7.3
+  },
+  "cost_usd": 0.0320184,
+  "model": "opus"
+ },
+ "r1bqkbnr/ppNp1ppp/2p3n1/4P3/2BP4/5Q2/PPP2PPP/R1B1K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 Qe7 Nd5 Qd8 Qf3 c6 Nc7+",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.18,
+  "headline": "The game is roughly balanced but very sharp: White has given up material for a strong centre, active pieces and an exposed black king.",
+  "plan": [
+   "Once Black captures your c7 knight, strike with Bxf7+, dragging the king to d8, then take the g6 knight to regain a piece.",
+   "Then retreat the bishop to d3, castle kingside, and use your d4 and e5 pawns to cramp Black while you develop the c1 bishop."
+  ],
+  "watch": [
+   "Black wants to untangle with ...Nh6, ...Be7 and ...Rf8, hitting your queen on the f-file; be ready to sidestep with Qg3.",
+   "Your c7 knight is attacked by the d8 queen and cannot be saved, so quiet moves would leave you simply behind in material."
+  ],
+  "tip": "When you have sacrificed material, keep the enemy king stuck in the centre and develop quickly before your opponent can untangle.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxc7",
+    "Bxf7+",
+    "Kd8",
+    "Bxg6",
+    "Nh6",
+    "Bd3",
+    "Be7",
+    "O-O",
+    "Rf8",
+    "Qg3"
+   ],
+   "second_best": {
+    "move": "Ke7",
+    "worse_by_pawns": 99.8
+   }
+  },
+  "idea_line": null,
+  "time": {
+   "facts": 0.0,
+   "engine": 1.8,
+   "explorer": 2.3,
+   "writeup": 9.5
+  },
+  "cost_usd": 0.0367304,
+  "model": "opus"
+ },
+ "r1bk1b1r/ppp2Bpp/3q2n1/5n2/3PN2P/5Q2/PPP2PP1/R1B1K2R b KQ -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 N8e7 Qf3 d5 exd6 Qxd6 Bxf7+ Kd8 h4 Nf5 Ne4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.74,
+  "headline": "Black is slightly better with an extra knight for two pawns, but the king stuck on d8 gives White real attacking chances.",
+  "plan": [
+   "Develop with tempo: Bg5+ brings the c1-bishop out against the d8-king and clears the way for your rooks to join the attack.",
+   "Push d4-d5 to gain space and hit a queen on c6, then castle kingside so your rooks can use the central files."
+  ],
+  "watch": [
+   "Expect ...Qc6, which moves the attacked queen to safety, pressures your e4-knight and eyes the c2-pawn.",
+   "Black's knights on f5 and g6 both attack h4, and the f5-knight also hits d4; a capture on either square would attack your f3-queen."
+  ],
+  "tip": "When you have given up a piece to trap the king in the centre, develop with threats and open lines before Black gets organised.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qc6",
+    "Bg5+",
+    "Be7",
+    "d5",
+    "Qxc2",
+    "O-O",
+    "Nfxh4",
+    "Bxh4",
+    "Nxh4",
+    "Qf4"
+   ],
+   "second_best": {
+    "move": "Qd7",
+    "worse_by_pawns": 0.3
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nxd6",
+    "Bxd6",
+    "Bxg6",
+    "Bb4+",
+    "c3",
+    "hxg6",
+    "Bg5+",
+    "Be7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.2,
+   "explorer": 1.4,
+   "writeup": 7.7
+  },
+  "cost_usd": 0.0343464,
+  "model": "opus"
+ },
+ "r1bqk1nr/ppppbppp/6n1/4P3/2BP4/2N2Q2/PPP2PPP/R1B1K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 Be7 Qf3",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.1,
+  "headline": "The game is roughly balanced: you are down a knight for a pawn, but your active pieces, strong centre and threat on f7 make up for it.",
+  "plan": [
+   "Your queen on f3 and bishop on c4 both hit f7, threatening Qxf7#, so Black must respond immediately.",
+   "If Black plays d5, take with Bxd5: it wins a pawn, keeps pressure on f7 and also eyes b7. Then develop with Be3."
+  ],
+  "watch": [
+   "Expect d5, Black's best defence: it hits your c4 bishop, blocks its path to f7 and opens the c8 bishop's diagonal.",
+   "Watch for the g6 knight jumping to h4, where it attacks your queen on f3 and gains Black time to develop."
+  ],
+  "tip": "When you have given up a knight for activity, keep making threats and developing quickly, because quiet moves let the extra piece count.",
+  "plan_about": [
+   "now",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "d5",
+    "Bxd5",
+    "Be6",
+    "Bxb7",
+    "Rb8",
+    "Be3",
+    "Nh4",
+    "Qe4",
+    "Bf5",
+    "Qc6+"
+   ],
+   "second_best": {
+    "move": "Nh6",
+    "worse_by_pawns": 1.6
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qxf7#"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.4,
+   "explorer": 1.2,
+   "writeup": 6.4
+  },
+  "cost_usd": 0.0316624,
+  "model": "opus"
+ },
+ "r1bqkb1r/pppp1ppp/5Pn1/8/2BP4/2N5/PPP2PPP/R1BQK2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 Nf6 exf6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 3.77,
+  "headline": "White is clearly better: your pieces come out faster, the e-file is open, and Black's king is still stuck on e8.",
+  "plan": [
+   "Castle kingside quickly, then use the open e-file against the king on e8 with your queen or a rook before Black gets castled.",
+   "Push the f2 pawn to f4 and f5 to chase the g6 knight, and look for Nb5 or Nd5 to hit c7."
+  ],
+  "watch": [
+   "Your f6 pawn is attacked by the d8 queen and the g7 pawn, so expect to lose it and rely on faster development instead.",
+   "Black may play Bb4 to pin your c3 knight, or Be7 and castle to safety; castle early and don't waste moves on pawn grabbing."
+  ],
+  "tip": "When the e-file is open and the enemy king is still in the centre, castle first, then attack before they can castle too.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxf6",
+    "O-O",
+    "Be7",
+    "f4",
+    "b5",
+    "Nxb5",
+    "O-O",
+    "f5",
+    "Qc6",
+    "Qe2"
+   ],
+   "second_best": {
+    "move": "gxf6",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Qe2+",
+    "Be7",
+    "fxe7",
+    "Qxe7",
+    "Qxe7+",
+    "Nxe7",
+    "Bd3",
+    "Kd8"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.6,
+   "explorer": 1.2,
+   "writeup": 8.7
+  },
+  "cost_usd": 0.03629840000000001,
+  "model": "opus"
+ },
+ "r1bqkbnr/pppp2pp/6n1/4P3/2B5/2N5/PPP1QPPP/R1B1K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 f6 Qe2 fxe5 dxe5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.16,
+  "headline": "The game is roughly balanced: White is a knight down for a pawn, but has quicker development and a cramping e5-pawn as compensation.",
+  "plan": [
+   "Play f4 to support the e5-pawn, then castle; this keeps Black cramped and brings your rook toward the f-file.",
+   "Bring the c3-knight to e4 and develop the c1-bishop to d2, so every piece joins the attack before Black untangles."
+  ],
+  "watch": [
+   "Black wants ...c6, taking d5 from your knight and preparing ...d5 to challenge your c4-bishop and free the c8-bishop.",
+   "After f4 and kingside castling, ...Bc5+ comes with check; answer Kh1 calmly, and remember the g6-knight also eyes f4 and e5."
+  ],
+  "tip": "When you have given up a piece for activity, protect the e5-pawn, develop quickly and avoid trades that don't gain something.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "c6",
+    "f4",
+    "Nh6",
+    "O-O",
+    "Bc5+",
+    "Kh1",
+    "Nf5",
+    "Ne4",
+    "Qe7",
+    "Bd2"
+   ],
+   "second_best": {
+    "move": "Bb4",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bd2",
+    "Bb4",
+    "O-O-O",
+    "N8e7",
+    "f4",
+    "Bxc3",
+    "Bxc3",
+    "Nxf4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.3,
+   "explorer": 1.4,
+   "writeup": 4.9
+  },
+  "cost_usd": 0.0265584,
+  "model": "opus"
+ },
+ "r2qkb1r/pQ2nppp/2p1b1n1/3Pp3/B7/2N5/PPP2PPP/R1B1K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 d6 Qf3 Be6 Qxb7 N8e7 Bb5+ c6 Ba4 dxe5 d5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -2.47,
+  "headline": "Black is better because White has only one pawn for a knight, but Black's king is still on e8 and the c6-pawn is under pressure.",
+  "plan": [
+   "If Black allows it, play dxe6 and follow with Bxc6+, opening lines against the king on e8 before Black can castle.",
+   "Finish developing quickly: play Bd2 and castle queenside, so the rook reaches the d-file and your king leaves the centre.",
+   "Keep the bishop on a4: it pins the c6-pawn to the king on e8, so that pawn cannot capture on d5."
+  ],
+  "watch": [
+   "Expect ...Rb8, hitting your queen on b7 and gaining time; Qa6 is the retreat, keeping an eye on the c6-pawn.",
+   "After your queen is chased, ...Bxd5 can remove your key central pawn; later ...Qb7 may offer a queen trade that favours Black's extra material."
+  ],
+  "tip": "When you are a piece down for activity, develop fast and keep the enemy king in the centre, because quiet positions and queen trades help the side with extra material.",
+  "plan_about": [
+   "future",
+   "future",
+   "now"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Rb8",
+    "Qa6",
+    "Bxd5",
+    "Nxd5",
+    "Qxd5",
+    "Bd2",
+    "Qd7",
+    "O-O-O",
+    "Qb7",
+    "Qxb7"
+   ],
+   "second_best": {
+    "move": "Qc8",
+    "worse_by_pawns": 2.7
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "dxe6",
+    "fxe6",
+    "Bxc6+",
+    "Nxc6",
+    "Qxc6+",
+    "Kf7",
+    "Qf3+",
+    "Kg8"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.5,
+   "explorer": 1.2,
+   "writeup": 7.2
+  },
+  "cost_usd": 0.0346544,
+  "model": "opus"
+ },
+ "r1b1k1nr/ppp3pp/3q4/5p2/1bBP3n/2N5/PPP1QPP1/R1B2RK1 b kq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 Bb4 Qf3 f5 h4 d5 exd6 Qxd6 O-O Nxh4 Qe2+",
+  "name": "Four Knights Game: Halloween Gambit, Oldtimer Variation",
+  "eval": -1.47,
+  "headline": "Black is better with an extra piece, but the king stuck on e8 and slow development give White real attacking chances.",
+  "plan": [
+   "Jump the c3-knight to d5, where it hits the b4-bishop and the c7-pawn and keeps Black too busy to develop.",
+   "Bring the last pieces out quickly: the c1-bishop to f4 and a rook to e1, using the open e-file against Black's king."
+  ],
+  "watch": [
+   "Black wants the queen on g6, teaming up with the h4-knight against g2; be ready to challenge that knight with g3.",
+   "Your king on g1 has no h-pawn, and Black's knight on h4 already attacks g2, so check for mating threats every move."
+  ],
+  "tip": "When you have sacrificed material for a lead in development, make threats and open lines, and avoid trades that only ease the defender's task.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Kf8",
+    "Nd5",
+    "Qc6",
+    "Bb5",
+    "Qg6",
+    "g3",
+    "Bd6",
+    "Nf4",
+    "Bxf4",
+    "Bxf4"
+   ],
+   "second_best": {
+    "move": "Qe7",
+    "worse_by_pawns": 1.2
+   }
+  },
+  "idea_line": null,
+  "time": {
+   "facts": 0.0,
+   "engine": 6.9,
+   "explorer": 1.2,
+   "writeup": 8.4
+  },
+  "cost_usd": 0.03479840000000001,
+  "model": "opus"
+ },
+ "r1b1kbnr/pp1q1ppp/2p3n1/3NP3/P1B5/5Q2/1PP2PPP/R1B2RK1 b kq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 d6 Qf3 Qe7 O-O dxe5 Nd5 Qd7 dxe5 c6 a4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.56,
+  "headline": "Black is slightly better with an extra knight for a pawn, but White has real compensation: a castled king, faster development and Black's king still on e8.",
+  "plan": [
+   "Play Re1 to line up against the king on e8, then bring out the c1-bishop with Bf4 and add Rad1 on the open d-file.",
+   "If Black captures on d5 with the c6-pawn, look for Bb5, pinning the d7-queen to the king; your a4-pawn supports the bishop there."
+  ],
+  "watch": [
+   "Black's strongest idea is Nxe5, removing your key pawn and forking the f3-queen and c4-bishop; answer with Re1, pinning the knight.",
+   "Your d5-knight is attacked by the c6-pawn, and cxd5 is the most common choice, so know your reply before Black takes."
+  ],
+  "tip": "When you are a piece down for development, open lines toward the uncastled king and bring every piece in before Black can castle.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxe5",
+    "Re1",
+    "Bd6",
+    "Bf4",
+    "f6",
+    "Rad1",
+    "cxd5",
+    "Bb5",
+    "Ne7",
+    "Bxe5"
+   ],
+   "second_best": {
+    "move": "Qd8",
+    "worse_by_pawns": 0.9
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Re1",
+    "Bc5",
+    "b4",
+    "Bd4",
+    "e6",
+    "fxe6",
+    "Rxe6+",
+    "N8e7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 8.6,
+   "explorer": 1.4,
+   "writeup": 7.3
+  },
+  "cost_usd": 0.0330344,
+  "model": "opus"
+ },
+ "r1b1kbnr/ppp2ppp/6n1/5q2/2BPNP2/4Q3/PPP3PP/R1B2RK1 b kq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 d6 Qf3 Qd7 O-O Qf5 Qe3 dxe5 f4 e4 Nxe4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.93,
+  "headline": "Black is somewhat better with an extra knight for a pawn, but the uncastled king on e8 gives White real attacking chances.",
+  "plan": [
+   "Your e4-knight and e3-queen line up against the e8-king; if Black ignores this, Nf6+ is double check, and Kd8 allows Qe8#.",
+   "Play Bd3 to line up against the f5-queen, then gain space with f4-f5 and support d4 with c3."
+  ],
+  "watch": [
+   "Black wants to block the e-file with N6e7 or Be7, blunting your threats and gaining time to bring the king to safety.",
+   "The f5-queen attacks your e4-knight and eyes c2 behind it, so check that c2 is safe before moving the knight."
+  ],
+  "tip": "When you have given up a piece for an attack, keep queens on and create threats before the enemy king escapes the centre.",
+  "plan_about": [
+   "now",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "N6e7",
+    "Bd3",
+    "Qd7",
+    "Nc5",
+    "Qd6",
+    "f5",
+    "Nf6",
+    "c3",
+    "Bd7",
+    "Nxb7"
+   ],
+   "second_best": {
+    "move": "Be7",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nf6+",
+    "Kd8",
+    "Qe8#"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 15.4,
+   "explorer": 1.5,
+   "writeup": 8.5
+  },
+  "cost_usd": 0.0355744,
+  "model": "opus"
+ },
+ "r1b1kb1r/ppppqppp/5n2/1B2P3/3P2n1/2N5/PPP2PPP/R1BQK2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Neg4 e5 Qe7 Bb5",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.5,
+  "headline": "White is slightly better despite being a knight down for a pawn, because the e5-pawn attacks the f6-knight and Black's king is still uncastled.",
+  "plan": [
+   "Castle kingside quickly: this breaks the pin on the e5-pawn, so exf6 becomes a real threat to win back the piece.",
+   "After regaining the piece, put a rook on e1 to press down the e-file, with the bishop on d3 and the queen on f3."
+  ],
+  "watch": [
+   "The e5-pawn is pinned to your e1-king by the e7-queen, so capturing on f6 is illegal until your king leaves the e-file.",
+   "Expect ...c6, hitting your b5-bishop, followed by ...d5 to free the c8-bishop; also watch for ...Nxe5, giving back a knight to remove your strong pawn."
+  ],
+  "tip": "When your advanced e-pawn is pinned to your king, castle first, then cash in the threat and use the open e-file.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "c6",
+    "O-O",
+    "d5",
+    "exf6",
+    "Nxf6",
+    "Re1",
+    "Be6",
+    "Bd3",
+    "Qd7",
+    "Qf3"
+   ],
+   "second_best": {
+    "move": "Qe6",
+    "worse_by_pawns": 0.3
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "O-O",
+    "Qd8",
+    "f3",
+    "Nxe5",
+    "dxe5",
+    "Ng8",
+    "Ne4",
+    "b6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 6.2,
+   "explorer": 2.9,
+   "writeup": 9.2
+  },
+  "cost_usd": 0.0364304,
+  "model": "opus"
+ },
+ "r1b1k1nr/ppp3pp/6n1/4Pp2/1b1q3P/1BN2Q2/PPP2PP1/R1B2RK1 b kq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 d6 Qf3 f5 h4 dxe5 dxe5 Bb4 Bb3 Qd4 O-O",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -1.63,
+  "headline": "Black is better with an extra piece for a pawn, but their king on e8 is still uncastled, so White must play actively.",
+  "plan": [
+   "Bring the f1-rook to d1, where it gains time by attacking the queen on d4 and takes control of the open d-file.",
+   "Develop the c1-bishop to g5, then use your rooks on the d- and e-files to keep Black's king under pressure."
+  ],
+  "watch": [
+   "Black's main idea is Nxh4, winning a pawn and hitting your queen on f3; look for the active reply Qh5+, not a passive retreat.",
+   "Your e5-pawn is undefended and attacked by both the queen on d4 and the knight on g6."
+  ],
+  "tip": "When you have given up material for activity, develop with threats and keep the enemy king in the centre.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [
+   "bishop pair claimed for one side but both have it"
+  ],
+  "retried": true,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxh4",
+    "Qh5+",
+    "g6",
+    "Rd1",
+    "gxh5",
+    "Rxd4",
+    "Bxc3",
+    "bxc3",
+    "f4",
+    "Bxf4"
+   ],
+   "second_best": {
+    "move": "Bxc3",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Rd1",
+    "Qxe5",
+    "Bg5",
+    "N8e7",
+    "Re1",
+    "Qa5",
+    "Rad1",
+    "c6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 11.1,
+   "explorer": 1.4,
+   "writeup": 16.0
+  },
+  "cost_usd": 0.0705408,
+  "model": "opus"
+ },
+ "r1bqkb1r/pp1p1ppp/2p2n2/4P3/3P2n1/2N4P/PPP2PP1/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Neg4 e5 c6 h3",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.28,
+  "headline": "The game is roughly balanced but sharp: White is a knight down, yet the pawns on e5 and h3 attack both black knights.",
+  "plan": [
+   "Win the piece back: the h3-pawn attacks the g4-knight, and capturing with hxg4 also opens the h-file for your h1-rook.",
+   "Then develop quickly: Bd3 and Qe2 suit positions with queens on, while Bf4 helps support the e5-pawn if queens are traded."
+  ],
+  "watch": [
+   "Expect ...d6, striking at your e5-pawn; exchanges there can open the d-file and lead to a queen trade on d1.",
+   "The g4-knight can take on f2, forking your d1-queen and h1-rook; Kxf2 wins the knight but costs you castling."
+  ],
+  "tip": "When your pawns chase the knights, win the piece back first, then develop fast and keep your e5-pawn supported.",
+  "plan_about": [
+   "now",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "d6",
+    "hxg4",
+    "dxe5",
+    "dxe5",
+    "Qxd1+",
+    "Nxd1",
+    "Nxg4",
+    "Bf4",
+    "f6",
+    "exf6"
+   ],
+   "second_best": {
+    "move": "Nxf2",
+    "worse_by_pawns": 0.6
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "hxg4",
+    "Ng8",
+    "Bd3",
+    "d6",
+    "Qe2",
+    "dxe5",
+    "dxe5",
+    "Qd4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.5,
+   "explorer": 1.2,
+   "writeup": 7.4
+  },
+  "cost_usd": 0.0340904,
+  "model": "opus"
+ },
+ "r1bqk2r/ppppbppp/5n2/4P3/3P2n1/2N4P/PPP2PP1/R1BQKB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Neg4 e5 Be7 h3",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": 0.33,
+  "headline": "White is a knight down for a pawn, but both black knights are under attack, so White regains material with a comfortable, roughly balanced game.",
+  "plan": [
+   "Win a piece back: your e5-pawn attacks the f6-knight and your h3-pawn attacks the g4-knight, so Black struggles to save both.",
+   "Then develop quickly with Qf3, Bd3 and O-O, and look to push d5 to gain space and challenge a black pawn on c6."
+  ],
+  "watch": [
+   "Black's best reply is ...d6, hitting e5 and returning a knight; answer with exf6, then finish developing instead of expecting a quick win.",
+   "Watch for ...Nxf2, forking your d1-queen and h1-rook; your king can recapture, but it then loses the right to castle."
+  ],
+  "tip": "In the Halloween Gambit, use your central pawns to chase the knights, but once you regain the piece, switch to development and king safety.",
+  "plan_about": [
+   "now",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "d6",
+    "exf6",
+    "Nxf6",
+    "Qf3",
+    "O-O",
+    "Bd3",
+    "c6",
+    "d5",
+    "Bd7",
+    "O-O"
+   ],
+   "second_best": {
+    "move": "Nh6",
+    "worse_by_pawns": 1.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "hxg4",
+    "Ng8",
+    "Bc4",
+    "d5",
+    "Bxd5",
+    "c6",
+    "Bb3",
+    "Bb4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.5,
+   "explorer": 1.4,
+   "writeup": 8.0
+  },
+  "cost_usd": 0.0343464,
+  "model": "opus"
+ },
+ "r1b1r1k1/pppp1ppp/5q2/3P4/5P1n/2P5/P1PBBQPP/R3K2R b KQ -": {
+  "line": "Nxe5 Nxe5 d4 Nc6 d5 Ne5 f4 Ng6 e5 Bb4 exf6 Qxf6 Bd2 O-O Qf3 Re8+ Be2 Bxc3 bxc3 Nh4 Qf2",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.79,
+  "headline": "Black is slightly better thanks to safer development and the e8-rook's pressure on the open e-file, but your bishop pair gives you real counterplay.",
+  "plan": [
+   "Get your king off the e-file soon: castle either side, then bring a rook to e1 to challenge Black's rook on e8.",
+   "Keep both bishops and activate them: Bc4 supports the d5-pawn, and the bishop can drop back to b3 if needed."
+  ],
+  "watch": [
+   "Your bishop on e2 is pinned to the king on e1 by the rook on e8, so it cannot move yet.",
+   "Black wants ...b6 and ...Bb7 to pressure d5, often helped by ...Nf5-d6 and the pawn break ...c5."
+  ],
+  "tip": "With the bishop pair and an open e-file, tuck your king away first, then contest the file and open lines for your bishops.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "b6",
+    "O-O-O",
+    "Bb7",
+    "Bc4",
+    "Nf5",
+    "Bb3",
+    "Nd6",
+    "Rde1",
+    "c5",
+    "dxc6"
+   ],
+   "second_best": {
+    "move": "b5",
+    "worse_by_pawns": 0.6
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "O-O",
+    "d6",
+    "Rae1",
+    "Bd7",
+    "h3",
+    "Re7",
+    "f5",
+    "Nxf5"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.6,
+   "explorer": 1.2,
+   "writeup": 6.4
+  },
+  "cost_usd": 0.0322344,
+  "model": "opus"
+ },
+ "r1bk1bnr/pp1p1ppp/3P2n1/1N6/5P2/4B3/PPP1B1PP/R3K2R b KQ -": {
+  "line": "Nxe5 Nxe5 d4 Nc6 d5 Ne5 f4 Ng6 e5 Ng8 d6 cxd6 exd6 Qf6 Qe2+ Qe6 Nb5 Qxe2+ Bxe2 Kd8 Be3",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.44,
+  "headline": "The position is close to balanced: Black has an extra knight for a pawn, but your d6-pawn cramps them and their king is stuck on d8.",
+  "plan": [
+   "Castle queenside to put a rook on d1 behind the d6-pawn, then bring the other rook to e1 on the open e-file.",
+   "Your d6-pawn, supported by the b5-knight, blocks the d7-pawn and hems in the c8- and f8-bishops, so keep it protected."
+  ],
+  "watch": [
+   "Black wants Nh4 and Nf5, hitting both your d6-pawn and e3-bishop; be ready to drop the bishop to f2.",
+   "If Black kicks your knight with a6, don't retreat automatically: Bb6+ Ke8 Nc7+ hits the king and the a8-rook."
+  ],
+  "tip": "When you are down a piece for activity, protect the pawn that cramps your opponent and bring your rooks out before they can untangle.",
+  "plan_about": [
+   "future",
+   "now"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nh4",
+    "O-O-O",
+    "Nf5",
+    "Bf2",
+    "Nf6",
+    "Bf3",
+    "Ne8",
+    "Rhe1",
+    "Nfxd6",
+    "Nxa7"
+   ],
+   "second_best": {
+    "move": "b6",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "O-O-O",
+    "b6",
+    "Nxa7",
+    "Rb8",
+    "g3",
+    "f5",
+    "Nxc8",
+    "Kxc8"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.3,
+   "explorer": 1.2,
+   "writeup": 10.3
+  },
+  "cost_usd": 0.0390864,
+  "model": "opus"
+ },
+ "r3k2r/ppp2ppp/3p2n1/3P1b2/P1PP1P2/8/6PP/R1B1KB1R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Nc6 d5 Ne5 f4 Ng6 e5 Bb4 exf6 Bxc3+ bxc3 Qxf6 Qd4 Qxd4 cxd4 d6 c4 Bf5 a4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.27,
+  "headline": "The queenless position is roughly balanced: White has the bishop pair and queenside space, while Black has a sound pawn structure and easy development.",
+  "plan": [
+   "Push a5 and then a6 to gain queenside space; if Black replies ...b6, prepare the c5 break to open lines for your bishops.",
+   "Finish developing with Be2 and castle kingside, so your king leaves the open e-file and your rooks can join the game."
+  ],
+  "watch": [
+   "Your king on e1 faces the open e-file, so don't delay Be2 and castling while Black's rooks are ready to come to e8.",
+   "The g6-knight eyes f4, which only the c1-bishop protects; check that pawn's safety before moving the bishop off the c1\u2013f4 diagonal."
+  ],
+  "tip": "With the bishop pair, finish developing first, then use pawn breaks like c5 to open lines for your bishops.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "h5",
+    "a5",
+    "Ne7",
+    "Be2",
+    "O-O-O",
+    "O-O",
+    "Ng8",
+    "a6",
+    "b6",
+    "c5"
+   ],
+   "second_best": {
+    "move": "Ne7",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "a5",
+    "h5",
+    "Be2",
+    "O-O-O",
+    "a6",
+    "b6",
+    "Kf2",
+    "Ne7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.3,
+   "explorer": 1.2,
+   "writeup": 6.4
+  },
+  "cost_usd": 0.030270399999999996,
+  "model": "opus"
+ },
+ "r2qkbnr/pp3ppp/2pPP3/8/2n5/2N5/PPP1QPPP/R1B1K2R b KQkq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 c6 Qf3 d5 exd6 Be6 d5 Ne5 Qe2 Nxc4 dxe6",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -2.52,
+  "headline": "Black is better with an extra piece for two pawns, but the king on e8 is still uncastled and White's advanced pawns give practical chances.",
+  "plan": [
+   "Develop the c1-bishop to f4 quickly, adding pressure on d6 and clearing the way for queenside castling.",
+   "Open lines against the e8-king: use exf7+ at the right moment, then bring the c3-knight to e4 and check from c4."
+  ],
+  "watch": [
+   "Black's c4-knight attacks your passed d6-pawn; expect ...Nxd6, which removes that pawn and takes the knight away from your e2-queen.",
+   "After taking on d6, Black can play ...Qf6, defending the knight and hitting f4 and e6; avoid easy trades that kill your initiative."
+  ],
+  "tip": "When you are a piece down for an attack, develop with threats and keep the enemy king in the centre, because quiet moves favour the extra piece.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxd6",
+    "Bf4",
+    "Qf6",
+    "exf7+",
+    "Kxf7",
+    "Bxd6",
+    "Bxd6",
+    "Ne4",
+    "Qe7",
+    "Qc4+"
+   ],
+   "second_best": {
+    "move": "Qxd6",
+    "worse_by_pawns": 5.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "d7+",
+    "Ke7",
+    "exf7+",
+    "Kxf7",
+    "Qxc4+",
+    "Kf6",
+    "Qf4+",
+    "Ke7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.1,
+   "explorer": 0.0,
+   "writeup": 9.7
+  },
+  "cost_usd": 0.0356584,
+  "model": "opus"
+ },
+ "r2qkb1r/pp2nppp/2p3n1/4P3/3PN3/1P6/1PP2PPP/R1BQ1RK1 b kq -": {
+  "line": "Nxe5 Nxe5 d4 Ng6 e5 Ng8 Bc4 d5 Bxd5 c6 Bb3 Be6 O-O Bxb3 axb3 N8e7 Ne4",
+  "name": "Four Knights Game: Halloween Gambit",
+  "eval": -0.93,
+  "headline": "Black is somewhat better with an extra piece for two pawns, but your strong centre and their uncastled king give you real practical chances.",
+  "plan": [
+   "Aim for Nd6+, backed by the e5-pawn. If Black doesn't cover d6, the check drives the king out and f7 becomes a target.",
+   "Support d4 with c3, then bring the queen to f3 and a rook to e1. The a1-rook can join in via a5."
+  ],
+  "watch": [
+   "Expect Nf5: from there the knight guards d6 and attacks d4, so be ready to answer with c3.",
+   "After Nf5, Black may play h5 to stop g4 from chasing the knight. Don't build your whole attack around that pawn push."
+  ],
+  "tip": "When you have pawns for a piece, keep your centre solid and your pieces active, and make d6 your knight's dream square.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nf5",
+    "c3",
+    "h5",
+    "Qf3",
+    "Qd7",
+    "Re1",
+    "Be7",
+    "g3",
+    "Nh6",
+    "Ra5"
+   ],
+   "second_best": {
+    "move": "Nd5",
+    "worse_by_pawns": 1.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nd6+",
+    "Kd7",
+    "Nxf7",
+    "Qe8",
+    "Qg4+",
+    "Kc7",
+    "e6",
+    "a6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.7,
+   "explorer": 0.0,
+   "writeup": 10.1
+  },
+  "cost_usd": 0.0364024,
+  "model": "opus"
+ }
+}
