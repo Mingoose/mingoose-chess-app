@@ -1,4 +1,6 @@
 // Mingoose Chess, GPL-3.0-or-later (see LICENSE)
+// BASE is '' at a domain root, or e.g. '/mingoose-chess-app' for a GitHub project site (set by bundle.py from the BASE env var).
+const BASE=window.MG_BASE||'';
 const D={openings:window.MG||{}},$=i=>document.getElementById(i),N={k:'king',q:'queen',r:'rook',b:'bishop',n:'knight',p:'pawn'},F='abcdefgh';
 let O,P,S,mist=false;try{mist=localStorage.getItem('mistakes')=='1'}catch(e){}
 let LV={};const LV_reset=()=>LV={};
@@ -123,7 +125,7 @@ const LG=()=>mode=='a'?aleg:P[key].legal;
 const aBar=()=>{const l=aLines[0];return l&&cur==ch.fen()?50+50*Math.tanh(l.sc/3):50};
 const pvText=(sv,ply)=>sv.map((s,i)=>{const q=ply+i;return(q%2?i?'':`${(q-1)/2+1}… `:`${q/2+1}. `)+s}).join(' ');
 async function openAnalysis(note){
- try{if(!CH){({Chess:CH}=await import('/engine/chess.js'));eng=new Worker('/engine/stockfish-19-lite-single.js');eng.onmessage=e=>aMsg(String(e.data));eng.postMessage('uci');eng.postMessage('setoption name MultiPV value 3')}}
+ try{if(!CH){({Chess:CH}=await import(BASE+'/engine/chess.js'));eng=new Worker(BASE+'/engine/stockfish-19-lite-single.js');eng.onmessage=e=>aMsg(String(e.data));eng.postMessage('uci');eng.postMessage('setoption name MultiPV value 3')}}
  catch(e){say('Analysis unavailable','The engine needs the page served over http, e.g. python3 -m http.server.','bad');return}
  snap={mode,key,last,sans:sans.slice(),note};mode='a';clearTimeout(timer);
 
@@ -187,11 +189,11 @@ function openReview(){clearTimeout(timer);aStop();rStop();mode='r';setPage('r');
 async function rStart(txt,depth){
  const er=m=>$('rer').textContent=m;er('');
  if(!txt.trim())return er('Paste a PGN first.');
- try{if(!CH)({Chess:CH}=await import('/engine/chess.js'))}catch(e){return er('The engine needs the page served over http, e.g. python3 -m http.server.')}
+ try{if(!CH)({Chess:CH}=await import(BASE+'/engine/chess.js'))}catch(e){return er('The engine needs the page served over http, e.g. python3 -m http.server.')}
  let g=new CH(),h;try{g.loadPgn(txt);h=g.history({verbose:true})}catch(e){return er('Could not read that PGN: '+String(e.message).slice(0,100))}
  if(!h.length)return er('No moves found. Paste a full PGN or a move list.');
  try{localStorage.setItem('pgn',txt)}catch(e){}
- try{rw=new Worker('/engine/stockfish-19-lite-single.js')}catch(e){return er('Could not start the engine.')}
+ try{rw=new Worker(BASE+'/engine/stockfish-19-lite-single.js')}catch(e){return er('Could not start the engine.')}
  const H=g.getHeaders(),me=R={h,H,n:h.length,depth,fens:[h[0].before,...h.map(m=>m.after)],ev:[],cls:[],loss:[],idx:0,title:`${H.White&&H.White!='?'?H.White:'White'} vs ${H.Black&&H.Black!='?'?H.Black:'Black'}`};
  rw.postMessage('uci');rw.postMessage('setoption name MultiPV value 1');
  $('rf').innerHTML='';rShow(0);
@@ -242,10 +244,11 @@ function rShow(i){if(!R)return;const r=R;i=Math.max(0,Math.min(r.n,i));r.idx=i;c
 const OIDS=Object.keys(D.openings),LINES={},SEL={},NAV={l:'tl',p:'tp',e:'te',r:'br'};
 // Clean URLs (/practice, /repertoire, /explore, /review) via the History API; the server answers every one of them with index.html.
 const ROUTE={l:'/repertoire',p:'/practice',e:'/explore',r:'/review'},TITLE={l:'Repertoire',p:'Practice',e:'Explore',r:'Game review'};let ROUTING=false;
-function route(){const p=location.pathname.replace(/\/+$/,'')||'/',pg=Object.keys(ROUTE).find(k=>ROUTE[k]==p);ROUTING=true;
- try{pg=='l'?showList():pg=='e'?goExplore():pg=='r'?openReview():pg=='p'?goPractice():(selCount()?goPractice():showList());if(!pg)history.replaceState(null,'',ROUTE[document.body.dataset.pg])}finally{ROUTING=false}}
+const rel=()=>location.pathname.slice(BASE.length).replace(/\/+$/,'')||'/';
+function route(){const p=rel(),pg=Object.keys(ROUTE).find(k=>ROUTE[k]==p);ROUTING=true;
+ try{pg=='l'?showList():pg=='e'?goExplore():pg=='r'?openReview():pg=='p'?goPractice():(selCount()?goPractice():showList());if(!pg)history.replaceState(null,'',BASE+ROUTE[document.body.dataset.pg])}finally{ROUTING=false}}
 addEventListener('popstate',route);
-function setPage(pg){document.body.dataset.pg=pg;document.title=TITLE[pg]+' · Mingoose Chess';if(!ROUTING&&location.pathname!=ROUTE[pg])history[location.pathname=='/'?'replaceState':'pushState'](null,'',ROUTE[pg]);for(const k in NAV)$(NAV[k]).setAttribute('aria-pressed',k==pg);document.querySelectorAll('[data-on]').forEach(e=>e.hidden=!e.dataset.on.includes(pg))}
+function setPage(pg){document.body.dataset.pg=pg;document.title=TITLE[pg]+' · Mingoose Chess';if(!ROUTING&&rel()!=ROUTE[pg])history[rel()=='/'?'replaceState':'pushState'](null,'',BASE+ROUTE[pg]);for(const k in NAV)$(NAV[k]).setAttribute('aria-pressed',k==pg);document.querySelectorAll('[data-on]').forEach(e=>e.hidden=!e.dataset.on.includes(pg))}
 function linesOf(id){if(LINES[id])return LINES[id];const Q=D.openings[id].positions,seen=new Set(),out=[],onp=new Set();
  const add=(tag,k,p,t)=>{if(!seen.has(tag+k)){seen.add(tag+k);out.push({p,t,q:p.join(' ')})}};
  const go=(k,p,t)=>{if(onp.has(k))return;onp.add(k);const c=Object.entries(Q[k].moves);
@@ -326,7 +329,7 @@ $('lq').oninput=e=>{LF.q=e.target.value.trim().toLowerCase();listRender()};$('lk
 // The line is the game's moves up to a cut-off, except that the first inaccuracy-or-worse by you is replaced by the engine's move
 // and the line stops there. If the line is not in the database yet, the local server (serve.py) expands it with discover.py.
 let pov='w',SRV=false,sel2=null;try{pov=localStorage.getItem('pov')||'w'}catch(e){}
-fetch('/api/ping',{headers:{'X-Mingoose':'1'}}).then(r=>r.ok&&r.json()).then(j=>{SRV=!!(j&&j.ok);R&&R.fin&&rBook()}).catch(()=>{});
+fetch(BASE+'/api/ping',{headers:{'X-Mingoose':'1'}}).then(r=>r.ok&&r.json()).then(j=>{SRV=!!(j&&j.ok);R&&R.fin&&rBook()}).catch(()=>{});
 const nk=k=>k.split(' ').slice(0,3).join(' '),BADC=['inacc','mist','blun'];
 function povUI(){document.querySelectorAll('#pov button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==pov))}
 $('pov').onclick=e=>{const b=e.target.closest('button');if(!b)return;pov=b.dataset.c;try{localStorage.setItem('pov',pov)}catch(x){}flip=pov=='b';povUI();draw();R&&R.fin&&rBook()};
@@ -359,8 +362,8 @@ function rBook(){if(!R||!R.n||mode!='r')return;const r=R;r.fin=true;if(!r.cutMov
 function rSelect(id,rel){const ls=prefixLines(id,rel);ls.forEach(l=>SEL[id].add(l.q));saveSel();$('radd').disabled=true;
  $('rjob').innerHTML=`Selected ${ls.length} line${ls.length==1?'':'s'}. <button class="lk" id="rgo2">Practise now</button> <button class="lk" id="rls">See them in the Repertoire</button>`;$('rgo2').onclick=goPractice;$('rls').onclick=showList}
 async function rExpand(side,moves,opening,depth){const out=$('rjob'),btn=$('radd');btn.disabled=true;out.className='st';out.textContent='Starting…';
- try{const r=await fetch('/api/extend',{method:'POST',headers:{'X-Mingoose':'1','Content-Type':'application/json'},body:JSON.stringify({side,moves,opening,depth})});const j=await r.json();if(!r.ok)throw Error(j.error||r.status);
-  for(;;){await new Promise(x=>setTimeout(x,1500));const s=await (await fetch('/api/job?id='+j.id,{headers:{'X-Mingoose':'1'}})).json();
+ try{const r=await fetch(BASE+'/api/extend',{method:'POST',headers:{'X-Mingoose':'1','Content-Type':'application/json'},body:JSON.stringify({side,moves,opening,depth})});const j=await r.json();if(!r.ok)throw Error(j.error||r.status);
+  for(;;){await new Promise(x=>setTimeout(x,1500));const s=await (await fetch(BASE+'/api/job?id='+j.id,{headers:{'X-Mingoose':'1'}})).json();
    if(s.state=='error')throw Error(s.error);
    if(s.state=='done'){try{localStorage.setItem('pend',JSON.stringify({id:s.result.opening,rel:s.result.rel}))}catch(e){}out.innerHTML=`Added ${s.result.added} line${s.result.added==1?'':'s'} to <strong>${esc(s.result.name)}</strong>.${s.result.checks.length?` ${s.result.checks.length} move${s.result.checks.length==1?'':'s'} flagged by the engine check (see AGENTS.md, CHECK).`:''} Reloading…`;setTimeout(()=>location.reload(),1200);return}
    out.textContent=s.stage+` · ${s.secs}s`}}
