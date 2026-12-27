@@ -1,6 +1,8 @@
 # Mingoose Chess
 
-Mingoose Chess is a static site in `dist/` (generated). Run it locally with `python3 serve.py` and open http://localhost:8000.
+Live site: https://mingoose.github.io/mingoose-chess-app/
+
+Mingoose Chess is a static site in `dist/` (generated; GitHub Actions builds and publishes it on every push to `main`). Run it locally with `python3 serve.py` and open http://localhost:8000.
 
 Edit the UI in `src/` and rebuild with `python3 bundle.py`; after editing lines (`openings/`), install Stockfish, then:
 

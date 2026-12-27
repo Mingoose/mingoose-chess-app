@@ -329,7 +329,7 @@ $('lq').oninput=e=>{LF.q=e.target.value.trim().toLowerCase();listRender()};$('lk
 // The line is the game's moves up to a cut-off, except that the first inaccuracy-or-worse by you is replaced by the engine's move
 // and the line stops there. If the line is not in the database yet, the local server (serve.py) expands it with discover.py.
 let pov='w',SRV=false,sel2=null;try{pov=localStorage.getItem('pov')||'w'}catch(e){}
-fetch(BASE+'/api/ping',{headers:{'X-Mingoose':'1'}}).then(r=>r.ok&&r.json()).then(j=>{SRV=!!(j&&j.ok);R&&R.fin&&rBook()}).catch(()=>{});
+(['localhost','127.0.0.1'].includes(location.hostname)?fetch(BASE+'/api/ping',{headers:{'X-Mingoose':'1'}}):Promise.reject()).then(r=>r.ok&&r.json()).then(j=>{SRV=!!(j&&j.ok);R&&R.fin&&rBook()}).catch(()=>{});
 const nk=k=>k.split(' ').slice(0,3).join(' '),BADC=['inacc','mist','blun'];
 function povUI(){document.querySelectorAll('#pov button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==pov))}
 $('pov').onclick=e=>{const b=e.target.closest('button');if(!b)return;pov=b.dataset.c;try{localStorage.setItem('pov',pov)}catch(x){}flip=pov=='b';povUI();draw();R&&R.fin&&rBook()};
