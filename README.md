@@ -9,4 +9,6 @@ Edit the UI in `src/` and rebuild with `python3 bundle.py`; after editing lines 
     python3 build.py
     python3 serve.py
 
-Piece art and Stockfish have their own open-source licenses (chessground is GPL-3.0); check them before distributing.
+## Licence
+
+Mingoose Chess is free software under the GNU General Public License v3.0 or later (`LICENSE`). It ships Stockfish (GPL-3.0), chess.js (BSD-2-Clause) and piece art from chessground; see `THIRD_PARTY_NOTICES.md`. `bundle.py` copies the licence texts into `dist/licenses/`, which the footer links to.

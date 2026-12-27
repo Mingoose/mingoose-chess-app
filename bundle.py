@@ -11,6 +11,9 @@ def main():
     shutil.copy("node_modules/chessground/assets/chessground.cburnett.css", f"{D}/pieces.css")
     for f in ("node_modules/stockfish/bin/stockfish-19-lite-single.js", "node_modules/stockfish/bin/stockfish-19-lite-single.wasm", "node_modules/chess.js/dist/esm/chess.js"):
         shutil.copy(f, f"{D}/engine/" + os.path.basename(f))
+    os.makedirs(f"{D}/licenses", exist_ok=True)  # licence texts and notices, linked from the footer (GPL asks for them to travel with the files)
+    for src, name in (("LICENSE", "LICENSE.txt"), ("THIRD_PARTY_NOTICES.md", "THIRD_PARTY_NOTICES.txt"), ("node_modules/stockfish/Copying.txt", "stockfish-COPYING.txt"), ("node_modules/chess.js/LICENSE", "chess.js-LICENSE.txt")):
+        shutil.copy(src, f"{D}/licenses/{name}")
     order = json.load(open(f"{D}/data/order.json"))
     tags = "\n".join(f'<script src="/data/{i}.js?v={h(f"{D}/data/{i}.js")}"></script>' for i in order)
     html = open("src/index.html").read().replace("<!--DATA-->", tags)

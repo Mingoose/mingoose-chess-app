@@ -1,3 +1,4 @@
+// Mingoose Chess, GPL-3.0-or-later (see LICENSE)
 const D={openings:window.MG||{}},$=i=>document.getElementById(i),N={k:'king',q:'queen',r:'rook',b:'bishop',n:'knight',p:'pawn'},F='abcdefgh';
 let O,P,S,mist=false;try{mist=localStorage.getItem('mistakes')=='1'}catch(e){}
 let LV={};const LV_reset=()=>LV={};
