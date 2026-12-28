@@ -133,7 +133,7 @@ async function openAnalysis(note){
  ch=new CH();aFut=[];try{for(const m of sans)ch.move(m)}catch(e){ch=new CH(key+' 0 1')}aSync()}
 function aSync(){
  key=ch.fen().split(' ').slice(0,4).join(' ');aleg={};
- for(const m of ch.moves({verbose:true})){const k=m.from+m.to;if(!aleg[k]||m.promotion=='q')aleg[k]=[m.san,0,m.promotion]}
+ for(const m of ch.moves({verbose:true}))aleg[m.from+m.to+(m.promotion||'')]=[m.san,0,m.promotion]
  sel=hint=null;arrows=[];reds.clear();aLines=[];
  $('ctl').innerHTML='';btn('Back to line',aExit);btn('◀ Back',aUndo).disabled=!ch.history().length;btn('Forward ▶',aFwd).disabled=!aFut.length;
  const over=ch.isGameOver();
@@ -150,9 +150,9 @@ function aMsg(t){
  aRaf=aRaf||requestAnimationFrame(()=>{aRaf=0;aPanel()})}
 function aPanel(){if(mode!='a')return;const L=aLines.filter(Boolean);
  $('an').innerHTML=`<div class="ah">Stockfish 19 · depth ${L.length?L[0].depth:'…'}${busy?' · thinking':''} (White's view)</div>`+L.map(l=>`<div class="pv" data-u="${l.u}" title="Play ${l.sv[0]}"><span class="sc${l.sc<0?' neg':''}">${l.txt}</span> ${pvText(l.sv,sans.length)}</div>`).join('')+`<a target="_blank" rel="noopener" href="https://lichess.org/analysis/${ch.fen().replace(/ /g,'_')}">Open on Lichess ↗</a>`;
- $('an').querySelectorAll('.pv').forEach(d=>d.onclick=()=>amove(d.dataset.u.slice(0,2),d.dataset.u.slice(2,4)));
+ $('an').querySelectorAll('.pv').forEach(d=>d.onclick=()=>amove(d.dataset.u.slice(0,2),d.dataset.u.slice(2,4),false,d.dataset.u[4]));
  evShow()}
-function amove(f,t,drag){sel=null;const h=aleg[f+t];if(!h){draw();return}
+function amove(f,t,drag,pr){sel=null;const h=aleg[f+t+(pr||'')];if(!h){draw();return}
  ch.move({from:f,to:t,promotion:h[2]});aFut=aFut.at(-1)==h[0]?aFut.slice(0,-1):[];sans.push(h[0]);last=[f,t];anim=drag?null:last;beep(h[0].includes('x')?220:330);aSync()}
 function aUndo(){const u=ch.undo();if(!u)return;aFut.push(u.san);sans.pop();const h=ch.history({verbose:true});last=h.length?[h.at(-1).from,h.at(-1).to]:snap.last;anim=null;aSync()}
 function aFwd(){const m=aFut.pop();if(!m)return;const v=ch.move(m);sans.push(m);last=[v.from,v.to];anim=null;aSync()}
@@ -160,9 +160,20 @@ function aStop(){if(busy&&eng)eng.postMessage('stop')}
 function aExit(){aStop();mode=snap.mode;key=snap.key;last=snap.last;sans=snap.sans;sel=hint=null;arrows=[];$('an').innerHTML='';
  step(snap.note)}
 function miss(){if(!failed){failed=true;S.tried++;S.misses[key]=(S.misses[key]||0)+1;save()}}
-function move(from,to,drag){
- if(mode=='a')return amove(from,to,drag);
- const hit=mine()&&P[key].legal[from+to];sel=null;if(!hit){draw();return}
+// A pawn reaching the last rank asks which piece to promote to; legal moves are keyed from+to+piece (e7e8q).
+function promoAsk(from,to,drag){const pc=pieces()[from];if(!pc||pc.toLowerCase()!='p'||(to[1]!='8'&&to[1]!='1'))return false;
+ const ok=mode=='a'?['q','r','b','n'].some(p=>aleg[from+to+p]):mine()&&['q','r','b','n'].some(p=>P[key].legal[from+to+p]);if(!ok)return false;
+ const w=white(),[x,y]=xy(to),Bx=$('board'),cs=Bx.offsetWidth/8,top=y==0,el=document.createElement('div');el.id='pr';el.className='cg-wrap';
+ el.style.cssText=`left:${Bx.offsetLeft+x*cs}px;top:${Bx.offsetTop+(top?0:7*cs-0)}px;width:${cs}px`;
+ el.innerHTML=(top?['q','n','r','b']:['b','r','n','q']).map(p=>`<button data-p="${p}" aria-label="Promote to ${N[p]}" style="height:${cs}px"><piece class="${N[p]} ${w?'white':'black'}"></piece></button>`).join('');
+ if(!top)el.style.top=Bx.offsetTop+(8*cs-4*cs)+'px';
+ const close=()=>{el.remove();removeEventListener('pointerdown',out,true);sel=null;draw()},out=e=>{if(!el.contains(e.target)){e.stopPropagation();close()}};
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;el.remove();removeEventListener('pointerdown',out,true);move(from,to,drag,b.dataset.p)};
+ $('left').append(el);setTimeout(()=>addEventListener('pointerdown',out,true));return true}
+function move(from,to,drag,pr){
+ if(!pr&&promoAsk(from,to,drag))return;
+ if(mode=='a')return amove(from,to,drag,pr);
+ const hit=mine()&&P[key].legal[from+to+(pr||'')];sel=null;if(!hit){draw();return}
  const[san,loss]=hit,l=ms(),x=l.find(m=>m[0]==san);
  if(x&&x[0]==san){if(mode=='p'&&!failed){S.tried++;S.right++;if(S.misses[key])S.misses[key]--;save()}future=[];go(x,drag);step({san})}
  else{if(mode=='p'&&loss>.3)miss();beep(130);draw();mode=='e'?say(sn(san)+tag('Not in these lines'),loss<=.3?`The engine rates it about as good (loses ${loss}).`:`It gives up ${loss} pawns against the engine’s best.`,loss<=.3?'good':'bad')
