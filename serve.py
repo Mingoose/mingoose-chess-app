@@ -133,7 +133,7 @@ def worker():
 
 # ---------- HTTP
 PAGES = {"/", "/practice", "/repertoire", "/explore", "/review"}  # all answered with index.html; app.js routes on the path
-STATIC = re.compile(r"/(?:style\.css|pieces\.css|app\.js)|/data/[\w\-]+\.js|/engine/[\w.\-]+|/licenses/[\w.\-]+")
+STATIC = re.compile(r"/(?:style\.css|pieces\.css|app\.js|mine\.js|cloud\.js|supabase\.js)|/data/[\w\-]+\.js|/engine/[\w.\-]+|/licenses/[\w.\-]+")
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *a, **k): super().__init__(*a, directory=os.path.join(ROOT, "dist"), **k)
     def end_headers(self): self.send_header("Cache-Control", "no-cache"); super().end_headers()

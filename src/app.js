@@ -2,6 +2,7 @@
 // BASE is '' at a domain root, or e.g. '/mingoose-chess-app' for a GitHub project site (set by bundle.py from the BASE env var).
 const BASE=window.MG_BASE||'';
 const D={openings:window.MG||{}},$=i=>document.getElementById(i),N={k:'king',q:'queen',r:'rook',b:'bishop',n:'knight',p:'pawn'},F='abcdefgh';
+if(window.MINE)MINE.boot(D);
 let O,P,S,mist=false;try{mist=localStorage.getItem('mistakes')=='1'}catch(e){}
 let LV={};const LV_reset=()=>LV={};
 // Lines under a position, so each line is equally likely. Replaces the estimated m.w for now.
@@ -246,9 +247,9 @@ const OIDS=Object.keys(D.openings),LINES={},SEL={},NAV={l:'tl',p:'tp',e:'te',r:'
 const ROUTE={l:'/repertoire',p:'/practice',e:'/explore',r:'/review'},TITLE={l:'Repertoire',p:'Practice',e:'Explore',r:'Game review'};let ROUTING=false;
 const rel=()=>location.pathname.slice(BASE.length).replace(/\/+$/,'')||'/';
 function route(){const p=rel(),pg=Object.keys(ROUTE).find(k=>ROUTE[k]==p);ROUTING=true;
- try{pg=='l'?showList():pg=='e'?goExplore():pg=='r'?openReview():pg=='p'?goPractice():(selCount()?goPractice():showList());if(!pg)history.replaceState(null,'',BASE+ROUTE[document.body.dataset.pg])}finally{ROUTING=false}}
+ try{pg=='l'?showList():pg=='e'?goExplore():pg=='r'?openReview():pg=='p'?goPractice():(selCount()?goPractice():showList());if(!pg)history.replaceState(null,'',BASE+ROUTE[document.body.dataset.pg]+location.search+location.hash)}finally{ROUTING=false}}
 addEventListener('popstate',route);
-function setPage(pg){document.body.dataset.pg=pg;document.title=TITLE[pg]+' · Mingoose Chess';if(!ROUTING&&rel()!=ROUTE[pg])history[rel()=='/'?'replaceState':'pushState'](null,'',BASE+ROUTE[pg]);for(const k in NAV)$(NAV[k]).setAttribute('aria-pressed',k==pg);document.querySelectorAll('[data-on]').forEach(e=>e.hidden=!e.dataset.on.includes(pg))}
+function setPage(pg){document.body.dataset.pg=pg;document.title=TITLE[pg]+' · Mingoose Chess';if(!ROUTING&&rel()!=ROUTE[pg])history[rel()=='/'?'replaceState':'pushState'](null,'',BASE+ROUTE[pg]+(rel()=='/'?location.search+location.hash:''));for(const k in NAV)$(NAV[k]).setAttribute('aria-pressed',k==pg);document.querySelectorAll('[data-on]').forEach(e=>e.hidden=!e.dataset.on.includes(pg))}
 function linesOf(id){if(LINES[id])return LINES[id];const Q=D.openings[id].positions,seen=new Set(),out=[],onp=new Set();
  const add=(tag,k,p,t)=>{if(!seen.has(tag+k)){seen.add(tag+k);out.push({p,t,q:p.join(' ')})}};
  const go=(k,p,t)=>{if(onp.has(k))return;onp.add(k);const c=Object.entries(Q[k].moves);
@@ -260,6 +261,15 @@ function loadSel(){let v=null;try{v=JSON.parse(localStorage.getItem('sel'))}catc
  for(const id of OIDS){const ls=linesOf(id),ok=new Set(ls.map(l=>l.q));SEL[id]=new Set(v?(v[id]||[]).filter(q=>ok.has(q)):ls.filter(l=>!l.t).map(l=>l.q))}
  try{const pd=JSON.parse(localStorage.getItem('pend'));localStorage.removeItem('pend');if(pd&&SEL[pd.id]){prefixLines(pd.id,pd.rel).forEach(l=>SEL[pd.id].add(l.q));saveSel()}}catch(e){}}
 const saveSel=()=>{try{const o={};for(const id of OIDS)o[id]=[...SEL[id]];localStorage.setItem('sel',JSON.stringify(o))}catch(e){}};
+// Openings the user made (mine.js) are added to and removed from the running page without a reload.
+const opLabel=o=>o.name+(o.side=='black'?' (as Black)':'');
+function registerOpening(o){const id=o.id,old=new Set((LINES[id]||[]).map(l=>l.q)),isNew=!D.openings[id];D.openings[id]=o;delete LINES[id];
+ if(isNew){OIDS.push(id);OPENO.add(id);SEL[id]=new Set();$('op').add(new Option(opLabel(o),id))}else{const x=[...$('op').options].find(x=>x.value==id);if(x)x.text=opLabel(o)}
+ const ls=linesOf(id),ok=new Set(ls.map(l=>l.q));for(const q of [...SEL[id]])if(!ok.has(q))SEL[id].delete(q);
+ ls.forEach(l=>{if(!old.has(l.q))SEL[id].add(l.q)});saveSel();if(O&&O.id==id){O=o;P=o.positions}
+ mineFill();if(document.body.dataset.pg=='l')listRender()}
+function unregisterOpening(id){delete D.openings[id];delete LINES[id];delete SEL[id];OPENO.delete(id);const i=OIDS.indexOf(id);if(i>=0)OIDS.splice(i,1);
+ [...$('op').options].forEach(x=>x.value==id&&x.remove());try{localStorage.removeItem(id)}catch(e){}saveSel();if(O&&O.id==id)load(OIDS[0]);mineFill();if(document.body.dataset.pg=='l')listRender()}
 const selCount=()=>OIDS.reduce((n,id)=>n+SEL[id].size,0);
 const sessPaths=()=>{const set=SEL[O.id];return set?linesOf(O.id).filter(l=>set.has(l.q)).map(l=>l.p):[]};
 const inSel=s=>preSet.has(sans.slice(O.base.length).concat(s).join(' '));
@@ -299,7 +309,7 @@ function listRows(id,node,depth,auto,out,nm){const o=D.openings[id],L=linesOf(id
 function listRender(){const auto=!!LF.q||LF.k!='all',y=scrollY;let h='';NODES={};NID=0;lastPrev='';
  for(const id of OIDS){const sh=shown(id);if(!sh.length)continue;const o=D.openings[id],L=linesOf(id),set=SEL[id],idx=sh.map(x=>x[1]),n=idx.filter(i=>set.has(L[i].q)).length,open=auto||OPENO.has(id),rows=[];
   NODES['o'+id]={o:id,idx,pk:o.start,uci:null,q:'',name:''};if(open)listRows(id,buildTrie(id,sh),0,auto,rows,'');
-  h+=`<div class="og"><div class="oh"><button class="tx${open?' o':''}" data-a="o" data-o="${id}" aria-label="${open?'Collapse':'Expand'}">▸</button><input type="checkbox" class="tc" data-n="o${id}"${n==idx.length?' checked':n?' data-ind="1"':''} aria-label="Select the whole opening"><h3 data-a="o" data-o="${id}">${esc(o.name)}${o.side=='black'?' <span class="sd">Black</span>':''}</h3><span class="oc">${pctBar(n,idx.length)}${n} of ${idx.length} selected</span><span class="ob"><button data-a="all" data-o="${id}">Select all</button><button data-a="none" data-o="${id}">Clear</button><button data-a="main" data-o="${id}">Add main lines</button></span></div>${open?`<div class="ob2">Starts after ${o.base.length?fmtH(o.base,0):'the initial position'}</div>`+rows.join(''):''}</div>`}
+  h+=`<div class="og"><div class="oh"><button class="tx${open?' o':''}" data-a="o" data-o="${id}" aria-label="${open?'Collapse':'Expand'}">▸</button><input type="checkbox" class="tc" data-n="o${id}"${n==idx.length?' checked':n?' data-ind="1"':''} aria-label="Select the whole opening"><h3 data-a="o" data-o="${id}">${esc(o.name)}${o.side=='black'?' <span class="sd">Black</span>':''}${o.mine?' <span class="sd mi">Mine</span>':''}</h3><span class="oc">${pctBar(n,idx.length)}${n} of ${idx.length} selected</span><span class="ob"><button data-a="all" data-o="${id}">Select all</button><button data-a="none" data-o="${id}">Clear</button><button data-a="main" data-o="${id}">Add main lines</button>${o.mine?`<button data-a="ren" data-o="${id}">Rename</button><button data-a="del" data-o="${id}">Delete</button>`:''}</span></div>${open?`<div class="ob2">Starts after ${o.base.length?fmtH(o.base,0):'the initial position'}</div>`+rows.join(''):''}</div>`}
  $('ll').innerHTML=h||'<p class="empty">No lines match.</p>';$('ll').querySelectorAll('input[data-ind]').forEach(c=>c.indeterminate=true);
  const n=selCount(),m=OIDS.filter(id=>SEL[id].size).length;$('lc').textContent=`${n} line${n==1?'':'s'}${m?` · ${m} opening${m==1?'':'s'}`:''} selected`;$('lgo').disabled=!n;{let t=0,c=0;OIDS.forEach(id=>shown(id).forEach(([l])=>{t++;if(SEL[id].has(l.q))c++}));const m=$('lma');m.checked=t>0&&c==t;m.indeterminate=c>0&&c<t}$('lgo').disabled=!n;scrollTo(0,y);if(!$('lpb').firstChild){const k=Object.keys(NODES)[0];k&&setPrev(k)}}
 const listSync=listRender;
@@ -320,11 +330,23 @@ $('ll').onclick=e=>{const t=e.target.closest('[data-a]');if(!t)return;const a=t.
  if(a=='x'){const x=NODES[t.dataset.n];if(!x)return;OPENR.has(x.key)?OPENR.delete(x.key):OPENR.add(x.key);return listRender()}
  if(a=='o'){const id=t.dataset.o;OPENO.has(id)?OPENO.delete(id):OPENO.add(id);return listRender()}
  if(a=='all'||a=='none'){const id=t.dataset.o;shown(id).forEach(([l])=>a=='all'?SEL[id].add(l.q):SEL[id].delete(l.q));saveSel();return listRender()}
+ if(a=='ren'){const id=t.dataset.o,n=prompt('Name of this opening',D.openings[id].name);if(n&&n.trim())MINE.rename(id,n);return}
+ if(a=='del'){const id=t.dataset.o;if(confirm(`Delete "${D.openings[id].name}" and its ${linesOf(id).length} lines? Your progress in it is deleted too.`))MINE.remove(id);return}
  if(a=='main'){const id=t.dataset.o;linesOf(id).filter(l=>!l.t).forEach(l=>SEL[id].add(l.q));saveSel();listRender()}};
 $('lma').onchange=e=>{const on=e.target.checked;OIDS.forEach(id=>shown(id).forEach(([l])=>on?SEL[id].add(l.q):SEL[id].delete(l.q)));saveSel();listSync()};
 $('lsa').onclick=()=>{OIDS.forEach(id=>shown(id).forEach(([l])=>SEL[id].add(l.q)));saveSel();listSync()};
 $('lca').onclick=()=>{OIDS.forEach(id=>shown(id).forEach(([l])=>SEL[id].delete(l.q)));saveSel();listSync()};
 $('lq').oninput=e=>{LF.q=e.target.value.trim().toLowerCase();listRender()};$('lk').onchange=e=>{LF.k=e.target.value;listRender()};$('lgo').onclick=goPractice;
+// ---- Add your own lines (mine.js)
+function mineFill(){const s=$('mside').value,v=$('mto').value,o=['<option value="">A new opening</option>'];for(const id of OIDS){const x=D.openings[id];if(x.mine&&x.side==s)o.push(`<option value="${id}">${esc(x.name)}</option>`)}
+ $('mto').innerHTML=o.join('');$('mto').value=[...$('mto').options].some(x=>x.value==v)?v:'';$('mname').hidden=!!$('mto').value}
+$('mside').onchange=$('mto').onchange=mineFill;mineFill();
+$('madd').onclick=async()=>{const st=$('mst'),b=$('madd');st.className='st';b.disabled=true;$('mcx').hidden=false;st.textContent='Reading the moves…';
+ try{const r=await MINE.addText({id:$('mto').value||null,name:$('mname').value,side:$('mside').value,text:$('mtxt').value,progress:(a,n)=>st.textContent=`Analysing position ${a} of ${n}…`});
+  if(r.same)st.textContent='Those lines are already there.';
+  else{const c=r.checks,sd=r.rec.side;st.innerHTML=`Added ${r.added.length} line${r.added.length==1?'':'s'} to <strong>${esc(r.rec.name)}</strong>, selected for practice.`+(c.length?`<br>The engine thinks ${c.length==1?'one of your moves is':c.length+' of your moves are'} weak (more than 0.3 of a pawn worse than the best move): `+esc(c.slice(0,3).map(x=>`${fmtMoves(x.path.concat(x.san),0).split(' ').slice(-2).join(' ')} (${x.best} is better, −${x.loss.toFixed(1)})`).join('; '))+(c.length>3?'…':'')+'.':'');$('mtxt').value='';$('mname').value=''}}
+ catch(e){st.className='st er';st.textContent=e.message}finally{b.disabled=false;$('mcx').hidden=true}};
+$('mcx').onclick=()=>MINE.cancel();
 // ---- Add the reviewed game's opening line to the repertoire ----
 // The line is the game's moves up to a cut-off, except that the first inaccuracy-or-worse by you is replaced by the engine's move
 // and the line stops there. If the line is not in the database yet, the local server (serve.py) expands it with discover.py.
@@ -356,9 +378,14 @@ function rBook(){if(!R||!R.n||mode!='r')return;const r=R;r.fin=true;if(!r.cutMov
  if(pl.fix)st+=`<p class="st">Your ${esc(pl.fix.played)} at move ${Math.floor((pl.fix.i-1)/2)+1} was ${pl.fix.cls=='inacc'?'an':'a'} ${RC[pl.fix.cls][0].toLowerCase()}, so the line uses <em style="background:var(--go);color:#1b1020;border-radius:4px;padding:0 4px;font-style:normal">${esc(pl.moves.at(-1))}</em> instead and continues from there.</p>`;
  const covered=m&&m.full&&m.rel.length>0,need=!covered;
  box.innerHTML=`<div class="rrep"><p class="eb">Add to my repertoire</p>${st}<div class="ln2">${esc(txt)}</div><p><label>Line length <input type="number" id="rcut" min="2" max="${Math.ceil(r.n/2)}" value="${r.cutMoves}"> moves</label> <label title="Moves the script adds beyond the end of the line. Each extra move multiplies the time.">then expand <input type="number" id="rdep" min="1" max="6" value="${r.depth2||4}"> more</label></p>
-  <button class="pri" id="radd"${need&&!SRV?' disabled':''}>${covered?`Select ${prefixLines(m.id,m.rel).length} line${prefixLines(m.id,m.rel).length==1?'':'s'} to practise`:'Add to my lines'}</button>${need&&!SRV?'<p class="st">Expanding the database needs the local server: stop <code>http.server</code> and run <code>python3 serve.py</code>.</p>':''}<div id="rjob" class="st"></div></div>`;
+  <button class="pri" id="radd">${covered?`Select ${prefixLines(m.id,m.rel).length} line${prefixLines(m.id,m.rel).length==1?'':'s'} to practise`:SRV?'Add to my lines':'Save to My lines'}</button>${need&&!SRV?'<p class="st">Saved as one line in your own openings and analysed in this browser. Expanding it with more replies needs the local server (<code>python3 serve.py</code>).</p>':''}<div id="rjob" class="st"></div></div>`;
  $('rdep').onchange=e=>{r.depth2=Math.max(1,Math.min(6,+e.target.value||4))};$('rcut').onchange=e=>{r.cutMoves=Math.max(1,Math.min(Math.ceil(r.n/2),+e.target.value||1));rBook()};
- $('radd').onclick=()=>covered?rSelect(m.id,m.rel):rExpand(side,pl.moves,m&&m.id,Math.max(1,Math.min(6,+$('rdep').value||4)))}
+ $('radd').onclick=()=>covered?rSelect(m.id,m.rel):SRV?rExpand(side,pl.moves,m&&m.id,Math.max(1,Math.min(6,+$('rdep').value||4))):rMine(side,pl.moves)}
+async function rMine(side,moves){const out=$('rjob'),btn=$('radd');btn.disabled=true;out.className='st';out.textContent='Analysing…';
+ try{const t=MINE.live().filter(r=>r.side==side).sort((a,b)=>b.u-a.u)[0],r=await MINE.addRows({id:t&&t.id,side,rows:[moves],progress:(a,n)=>out.textContent=`Analysing position ${a} of ${n}…`});
+  out.innerHTML=r.same?'This line is already in your lines.':`Saved to <strong>${esc(r.rec.name)}</strong> and selected. <button class="lk" id="rgo2">Practise now</button> <button class="lk" id="rls">See it in the Repertoire</button>`;
+  if($('rgo2')){$('rgo2').onclick=goPractice;$('rls').onclick=showList}}
+ catch(e){out.className='er';out.textContent='Could not save the line: '+e.message;btn.disabled=false}}
 function rSelect(id,rel){const ls=prefixLines(id,rel);ls.forEach(l=>SEL[id].add(l.q));saveSel();$('radd').disabled=true;
  $('rjob').innerHTML=`Selected ${ls.length} line${ls.length==1?'':'s'}. <button class="lk" id="rgo2">Practise now</button> <button class="lk" id="rls">See them in the Repertoire</button>`;$('rgo2').onclick=goPractice;$('rls').onclick=showList}
 async function rExpand(side,moves,opening,depth){const out=$('rjob'),btn=$('radd');btn.disabled=true;out.className='st';out.textContent='Starting…';
@@ -385,7 +412,7 @@ B.onpointerup=e=>{if(!down)return;const d=down,t=at(e),dragged=!!ghost;drop();
  else if(t&&t!=d.s)move(d.s,t,true);else{if(!dragged&&d.was)sel=null;draw()}};
 B.onpointercancel=()=>{drop();draw()};
 onkeydown=e=>{if(['TEXTAREA','SELECT','INPUT'].includes(e.target.tagName))return;if(mode=='r'){if(R&&e.key=='ArrowLeft')rShow(R.idx-1);if(R&&e.key=='ArrowRight')rShow(R.idx+1);return}if(mode=='a'){if(e.key=='ArrowLeft')aUndo();if(e.key=='ArrowRight')aFwd();return}if(e.key=='ArrowLeft')back();if(e.key=='ArrowRight'&&mode=='e')fwd()};
-for(const id in D.openings)$('op').add(new Option(D.openings[id].name+(D.openings[id].side=='black'?' (as Black)':''),id));
+for(const id in D.openings)$('op').add(new Option(opLabel(D.openings[id]),id));
 let saved=null;try{saved=localStorage.getItem('opening')}catch(e){}
 $('op').onchange=e=>{try{localStorage.setItem('opening',e.target.value)}catch(x){}load(e.target.value);start('e')};
 $('br').onclick=openReview;$('tl').onclick=showList;$('sce').onclick=showList;$('tp').onclick=goPractice;$('te').onclick=goExplore;

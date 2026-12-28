@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="style.css?v=__style.css__">
 <header id="top"><div class="logo"><em>♞</em>Mingoose<span> Chess</span></div>
 <nav><button class="nv" id="tl" aria-pressed="false">Repertoire</button><button class="nv" id="tp" aria-pressed="true">Practice</button><button class="nv" id="te" aria-pressed="false">Explore</button><button class="nv" id="br" aria-pressed="false">Game review</button></nav>
-<div class="tools"><button class="tb" id="flip" title="Flip the board">Flip</button><button class="tb" id="snd" aria-pressed="true" title="Move sounds">Sound</button><button class="tb" id="evb" aria-pressed="true" title="Show the evaluation of each position">Eval bar</button></div></header>
+<div class="tools"><button class="tb" id="flip" title="Flip the board">Flip</button><button class="tb" id="snd" aria-pressed="true" title="Move sounds">Sound</button><button class="tb" id="evb" aria-pressed="true" title="Show the evaluation of each position">Eval bar</button><span id="acw" hidden><button class="tb" id="acct">Sign in</button><div id="am" class="am" hidden></div></span></div></header>
 <main><section id="bw" data-on="per"><div class="pl" id="pt"></div><div id="left"><div id="evc"><div id="ev" title="Evaluation from White's view, in pawns"></div><div id="bar" title="Engine evaluation"><div id="fill"></div></div></div><div id="board" class="cg-wrap" aria-label="Chessboard"></div></div><div class="pl" id="pb"></div></section>
 <aside id="side" data-on="per">
 <div class="card" data-on="e"><p class="eb">Opening</p><select id="op" aria-label="Opening" style="margin:0"></select></div>
@@ -18,8 +18,16 @@
 <small data-on="pe">Right-click to highlight, right-drag for arrows. In Explore, the left and right keys step through moves.</small>
 </aside>
 <section id="lst" data-on="l"><h2>Build your repertoire</h2><p class="sub">Tick every line you want to practise, from any opening. Practice mixes the selected lines in one session.</p>
+<details id="mn" class="card"><summary>Add your own lines</summary>
+<p class="st">Paste moves like <code>1. d4 d5 2. c4 e6</code>. Put each line on its own, separated by a blank line, or paste a PGN with several games. Comments and variations in brackets are ignored. Each new position is analysed with Stockfish in your browser, so a long line takes a little while.</p>
+<div class="mrow"><label>I play <select id="mside"><option value="white">White</option><option value="black">Black</option></select></label><label>Add to <select id="mto"></select></label><input id="mname" placeholder="Name of the new opening" maxlength="80" aria-label="Name of the new opening"></div>
+<textarea id="mtxt" rows="5" placeholder="1. d4 d5 2. c4 e6 3. Nc3 Nf6" aria-label="Moves"></textarea>
+<div class="mrow"><button class="pri" id="madd">Add lines</button><button id="mcx" hidden>Cancel</button></div><div id="mst" class="st" aria-live="polite"></div></details>
 <div class="lbar"><label class="ma"><input type="checkbox" id="lma" class="tc" aria-label="Select the entire repertoire"> Entire repertoire</label><input id="lq" type="search" placeholder="Search moves, e.g. b4 or Bxf2+" aria-label="Search lines"><select id="lk" aria-label="Filter"><option value="all">All lines</option><option value="main">Main lines</option><option value="mist">Mistake lines</option></select><button id="lsa">Select shown</button><button id="lca">Clear shown</button><span id="lc"></span><button id="lgo" class="pri go">Practise selected →</button></div>
 <div class="lw"><div id="ll"></div><aside id="lp" aria-label="Position preview"><div id="lpb" class="cg-wrap"></div><div id="lpc"></div></aside></div></section></main>
 <footer id="ft"><span>Mingoose Chess · free software under the <a href="__BASE__/licenses/LICENSE.txt" target="_blank" rel="noopener">GPL-3.0</a></span><a href="__BASE__/licenses/THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener">Licences and credits</a><a href="https://github.com/Mingoose/mingoose-chess-app" target="_blank" rel="noopener">Source code</a></footer>
 <!--DATA-->
+<script src="mine.js?v=__mine.js__"></script>
 <script src="app.js?v=__app.js__"></script>
+<!--SB-->
+<script src="cloud.js?v=__cloud.js__"></script>
