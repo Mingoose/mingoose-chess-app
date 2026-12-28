@@ -90,7 +90,7 @@ function fwd(){const f=future.pop();if(f)go(ms().find(x=>x[0]==f[1])),step()}
 function step(note){
  $('ctl').innerHTML=$('an').innerHTML='';draw();weakUI();if(mode=='e')followTree();treeRender();const l=ms();
  if(mode=='e'){const e=P[key].eval;say(`${white()?'White':'Black'} to move`,`Eval ${e>0?'+':''}${e}${l.length?'':' · End of this line'}`);
-  l.forEach(x=>btn(x[0],()=>{future=[];go(x);step()}));if(hist.length){btn('Back',back)}if(!l.length)btn('Analysis',()=>openAnalysis());else btn('Practise from here',practiseHere);btn('Restart',()=>start('e'));return}
+  moveTable(l);if(hist.length){btn('Back',back)}if(!l.length)btn('Analysis',()=>openAnalysis());else btn('Practise from here',practiseHere);btn('Restart',()=>start('e'));return}
  if(!l.length){const d=done();d[sans.slice(O.base.length).join(' ')]=1;save();if(sess)return sessFinish(note);const ap=allPaths(),n=ap.filter(q=>d[q.join(' ')]).length,all=n==ap.length;
   say(all?`🎉 All ${ap.length} lines completed${scope()}`:'Line complete',(note?`${sn(note.san)} was right. `:'')+(all?'Nice work. Start over to drill them again.':`${n} of ${ap.length} lines done${scope()}.`),'win');beep(660);btn(all?'Start over':'Next line',()=>{if(all){if(focus||weak)ap.forEach(q=>delete d[q.join(' ')]);else S.done={};save()}start('p')});btn('Analysis',()=>openAnalysis(note));if(focus||weak)btn('All lines',allLines);treeRender();draw();return}
  if(!userTurn()){note&&note.san?say(sn(note.san)+tag('Right move'),OPP()+' is thinking…','ok'):say(OPP()+' is thinking…');timer=setTimeout(()=>{const r=l.map(([s])=>rem(s)),u=r.some(Boolean),w=l.map(([s,m],i)=>(u?r[i]:leaves(m.next))*(1+(S.misses[m.next]||0)));let x=Math.random()*w.reduce((a,b)=>a+b),i=0;while((x-=w[i])>0)i++;go(l[i]);step({...note,b:l[i][0],bt:l[i][1].t})},600);return}
@@ -98,6 +98,20 @@ function step(note){
  btn('Hint',()=>{miss();const t=target(l),u=t[1].uci;if(hint){arrows=[u.slice(0,4)];say('Hint',`The line plays ${sn(t[0])}.`)}else{hint=u.slice(0,2);say('Hint','Move the highlighted piece.')}draw()});
  btn('Restart',()=>start('p'));if(focus||weak)btn('All lines',allLines);
 }
+// Explore: the moves at this position with the engine's verdict and how often players choose them (Lichess, 1600+ rated; P[key].f / .ft from build.py).
+const fe=e=>Math.abs(e)>=50?(e>0?'+':'−')+'M':(Math.abs(e).toFixed(1)=='0.0'?'':e>0?'+':'−')+Math.abs(e).toFixed(1),fg=n=>n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?Math.round(n/1e3)+'k':''+n;
+function moveTable(l){const p=P[key],w=white(),f=p.f||{},tot=p.ft||0,seen=new Set(),pov=O.side=='black'?-1:1;
+ const mk=(san,uci,m)=>{const lo=p.legal[uci]?p.legal[uci][1]:null;return{san,uci,m,lo,e:m&&P[m.next]?P[m.next].eval:p.eval+(w?-1:1)*(lo||0),g:f[san]||0}};
+ const rep=l.map(([s,m])=>(seen.add(s),mk(s,m.uci,m))).sort((a,b)=>b.g-a.g||(a.lo??9)-(b.lo??9)),oth=[];
+ Object.entries(f).filter(([s])=>!seen.has(s)).sort((a,b)=>b[1]-a[1]).slice(0,3).forEach(([s])=>{const u=Object.entries(p.legal).find(([,v])=>v[0]==s);if(u){seen.add(s);oth.push(mk(s,u[0],null))}});
+ const bs=Object.entries(p.legal).sort((a,b)=>a[1][1]-b[1][1])[0];if(bs&&!seen.has(bs[1][0]))oth.push({...mk(bs[1][0],bs[0],null),top:1});
+ if(!rep.length&&!oth.length)return;
+ const mx=Math.max(1,...rep.concat(oth).map(r=>r.g)),row=(r,i,isRep)=>{const q=r.e*pov,c=q>=.6?'pos':q<=-.6?'neg':'eq',lc=r.lo==null?'':r.lo<=.05?'bst':r.lo<=.3?'':r.lo<1?'mid':'bad',pc=tot?r.g/tot*100:0;
+  return`<div class="mr${isRep?' rep':' oth'}"${isRep?` tabindex="0" role="button" data-i="${i}"`:''} data-u="${r.uci}" title="${isRep?'Play '+r.san:r.san+' is not in your lines'}"><span class="mv">${esc(r.san)}</span><span class="me ${c}" title="Evaluation after the move, White's view">${fe(r.e)}</span><span class="ml ${lc}" title="Evaluation lost against the engine's best move">${r.lo==null?'':r.lo<=.05?'best':'−'+r.lo.toFixed(1)}</span><span class="mf" title="${tot?`${fg(r.g)} of ${fg(tot)} games`:'No game data for this position'}"><i style="width:${r.g/mx*100}%"></i><b>${tot?(pc<1&&r.g?'<1':Math.round(pc))+'%':'–'}</b></span>${r.m&&r.m.t?'<em class="tg2">mistake</em>':r.top?'<em class="tg2 t">engine’s top</em>':''}</div>`};
+ $('an').innerHTML=`<div class="mt"><div class="mh"><span>Move</span><span>Eval</span><span title="Evaluation lost against the engine best move">Loss</span><span>Played</span></div>${rep.length?`<div class="m0">In your lines</div>`+rep.map((r,i)=>row(r,i,true)).join(''):''}${oth.length?`<div class="m0">Not in your lines</div>`+oth.map(r=>row(r,0,false)).join(''):''}${tot?`<div class="mn">Played: share of ${fg(tot)} Lichess games at 1600+ rating. Eval: White's view, after the move.</div>`:`<div class="mn">Eval: White's view, after the move.</div>`}</div>`;
+ const saved=arrows.slice(),hv=el=>{arrows=el?[el.dataset.u.slice(0,4)]:saved.slice();draw()};
+ $('an').querySelectorAll('.mr').forEach(el=>{el.onmouseenter=el.onfocus=()=>hv(el);el.onmouseleave=el.onblur=()=>hv(null);
+  if(el.classList.contains('rep')){const x=rep[+el.dataset.i],go1=()=>{const t=l.find(y=>y[0]==x.san);arrows=[];future=[];go(t);step()};el.onclick=go1;el.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go1()}}}})}
 // Opening name: the latest named position along the current line (names come from names.py)
 function opName(){let k=O.start,nm=P[k].n||'';for(const s of sans.slice(O.base.length)){const m=P[k].moves[s];if(!m)break;k=m.next;nm=P[k].n||nm}return nm||O.name}
 // Weak spots: positions where you missed your move (S.misses). The drill is every line through one of them.

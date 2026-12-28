@@ -1,5 +1,6 @@
 import chess, glob, json, os, shutil
 from evals import evaluate, prefetch, key, best_san, close
+from explorer import cache as XC  # Lichess play counts (explorer.py cache; read only here, never fetched at build time)
 # openings/<id>.txt: "name:" and "base:" headers, "---", then one line per row.
 # Black moves may carry an estimated weight after ':' (unused for now: replies are weighted by line count).
 def parse(path):
@@ -35,6 +36,10 @@ for o in sorted(map(parse,glob.glob("openings/*.txt")),key=lambda o:o["name"]):
         b=chess.Board(k+" 0 1")
         e=evaluate(b)
         n["legal"]=e["legal"]; n["eval"]=e["eval"]
+        x=XC.get(k)
+        if x and n["moves"]:  # f: games per move (top 8 plus every repertoire move), ft: games at the position; used by Explore's move table
+            top=set(sorted(x,key=x.get,reverse=True)[:8])|set(n["moves"])
+            n["f"]={m:g for m,g in x.items() if m in top}; n["ft"]=sum(x.values())
         if b.turn==(o["side"]=="white"):  # the user's move: must be sound
             for san,m in n["moves"].items():
                 l=n["legal"][m["uci"]][1]
