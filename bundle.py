@@ -8,7 +8,8 @@ BASE = os.environ.get("BASE", "").rstrip("/")  # "" at a domain root; "/mingoose
 def h(path): return hashlib.sha1(open(path, "rb").read()).hexdigest()[:8]
 def main():
     os.makedirs(f"{D}/data", exist_ok=True); os.makedirs(f"{D}/engine", exist_ok=True)
-    for f in ("style.css", "app.js", "mine.js", "cloud.js"): shutil.copy(f"src/{f}", f"{D}/{f}")
+    for f in ("style.css", "app.js", "mine.js", "cloud.js", "favicon.svg", "favicon-32.png", "apple-touch-icon.png"):
+        if os.path.exists(f"src/{f}"): shutil.copy(f"src/{f}", f"{D}/{f}")
     cfg = json.load(open("config.json")) if os.path.exists("config.json") else None  # {"url","key"}: the public Supabase URL and publishable key; absent = no accounts
     if cfg: shutil.copy("node_modules/@supabase/supabase-js/dist/umd/supabase.js", f"{D}/supabase.js")
     elif os.path.exists(f"{D}/supabase.js"): os.remove(f"{D}/supabase.js")
@@ -25,6 +26,8 @@ def main():
     html = open("src/index.html").read().replace("<!--DATA-->", tags)
     html = re.sub(r'href="(pieces|style)\.css\?v=__[\w.]+__"', lambda m: f'href="{BASE}/{m[1]}.css?v={h(f"{D}/{m[1]}.css")}"', html)
     for f in ("app.js", "mine.js", "cloud.js"): html = html.replace(f'src="{f}?v=__{f}__"', f'src="{BASE}/{f}?v={h(f"{D}/{f}")}"')
+    for f in ("favicon.svg", "favicon-32.png", "apple-touch-icon.png"):
+        html = html.replace(f'href="{f}?v=__{f}__"', f'href="{BASE}/{f}?v={h(f"{D}/{f}")}"' if os.path.exists(f"{D}/{f}") else 'data-none')
     html = html.replace("<!--SB-->", f'<script src="{BASE}/supabase.js?v={h(f"{D}/supabase.js")}"></script>' if cfg else "")
     html = html.replace("__BASE__", BASE)
     open(f"{D}/index.html", "w").write(html)
