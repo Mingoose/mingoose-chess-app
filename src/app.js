@@ -297,22 +297,31 @@ function registerOpening(o){const id=o.id,old=new Set((LINES[id]||[]).map(l=>l.q
 function unregisterOpening(id){delete D.openings[id];delete LINES[id];delete SEL[id];OPENO.delete(id);const i=OIDS.indexOf(id);if(i>=0)OIDS.splice(i,1);
  [...$('op').options].forEach(x=>x.value==id&&x.remove());try{localStorage.removeItem(id)}catch(e){}saveSel();if(O&&O.id==id)load(OIDS[0]);mineFill();if(document.body.dataset.pg=='l')listRender()}
 const selCount=()=>OIDS.reduce((n,id)=>n+SEL[id].size,0);
-const sessPaths=()=>{const set=SEL[O.id];return set?linesOf(O.id).filter(l=>set.has(l.q)).map(l=>l.p):[]};
+// Practice scope: null = the whole repertoire (the saved selection SEL); otherwise a temporary override {id?, name, temp?, lines:{openingId:Set(line)}} that never touches SEL.
+let SC=null;const ss=id=>SC?SC.lines[id]:SEL[id],scIds=()=>SC?Object.keys(SC.lines):OIDS;
+const scopeSet=id=>SEL[id].size?SEL[id]:new Set(linesOf(id).filter(l=>!l.t).map(l=>l.q));
+const sessPaths=()=>{const set=ss(O.id);return set?linesOf(O.id).filter(l=>set.has(l.q)).map(l=>l.p):[]};
 const inSel=s=>preSet.has(sans.slice(O.base.length).concat(s).join(' '));
-function sessSetup(){preSet=new Set();const set=SEL[O.id];for(const l of linesOf(O.id))if(set.has(l.q))for(let i=1;i<=l.p.length;i++)preSet.add(l.p.slice(0,i).join(' '))}
-function sessTotals(){let t=0,d=0,ops=0;for(const id of OIDS){const set=SEL[id];if(!set.size)continue;ops++;const dn=prog(id).done||{};for(const l of linesOf(id))if(set.has(l.q)){t++;if(dn[l.q])d++}}return{t,d,ops}}
-function sessPick(){const c=[];for(const id of OIDS){const set=SEL[id];if(!set.size)continue;const dn=prog(id).done||{},n=linesOf(id).filter(l=>set.has(l.q)&&!dn[l.q]).length;if(n)c.push([id,n])}return c}
-function sessReset(){for(const id of OIDS){const set=SEL[id];if(!set.size)continue;const p=prog(id);if(!p.done)continue;for(const q of set)delete p.done[q];if(id==O.id)save();else try{localStorage.setItem(id,JSON.stringify(p))}catch(e){}}}
+function sessSetup(){preSet=new Set();const set=ss(O.id)||new Set;for(const l of linesOf(O.id))if(set.has(l.q))for(let i=1;i<=l.p.length;i++)preSet.add(l.p.slice(0,i).join(' '))}
+function sessTotals(){let t=0,d=0,ops=0;for(const id of scIds()){const set=ss(id);if(!set||!set.size)continue;ops++;const dn=prog(id).done||{};for(const l of linesOf(id))if(set.has(l.q)){t++;if(dn[l.q])d++}}return{t,d,ops}}
+function sessPick(){const c=[];for(const id of scIds()){const set=ss(id);if(!set||!set.size)continue;const dn=prog(id).done||{},n=linesOf(id).filter(l=>set.has(l.q)&&!dn[l.q]).length;if(n)c.push([id,n])}return c}
+function sessReset(){for(const id of scIds()){const set=ss(id);if(!set||!set.size)continue;const p=prog(id);if(!p.done)continue;for(const q of set)delete p.done[q];if(id==O.id)save();else try{localStorage.setItem(id,JSON.stringify(p))}catch(e){}}}
 // Pick the next opening in proportion to its unfinished selected lines, then start a line there.
 function sessNext(){let c=sessPick();if(!c.length){sessReset();c=sessPick()}if(!c.length)return showList();
  let x=Math.random()*c.reduce((a,b)=>a+b[1],0),i=0;while((x-=c[i][1])>0)i++;
  if(c[i][0]!=O.id)load(c[i][0]);sess=true;focus=weak=null;sessSetup();start('p')}
 function sessFinish(note){const T=sessTotals(),all=T.d==T.t;
  say(all?`🎉 All ${T.t} selected lines completed`:'Line complete',(note&&note.san?`${sn(note.san)} was right. `:'')+(all?'Nice work. Start over to drill them again.':`${T.d} of ${T.t} selected lines done.`),'win');beep(660);
- btn(all?'Start over':'Next line',()=>{if(all)sessReset();sessNext()});btn('Analysis',()=>openAnalysis(note));draw()}
-function goPractice(){sess=true;focus=weak=null;selCount()?sessNext():showList()}
+ btn(all?'Start over':'Next line',()=>{if(all)sessReset();sessNext()});btn('Analysis',()=>openAnalysis(note));if(SC)btn('Whole repertoire',()=>goPractice());draw()}
+function goPractice(keep){if(keep!==true)SC=null;sess=true;focus=weak=null;scopeUI();SC||selCount()?sessNext():showList()}
+function setScope(id){SC={id,name:D.openings[id].name,lines:{[id]:scopeSet(id)}}}
+function scopeUI(){const s=$('psc');if(!s)return;const o=[`<option value="">Whole repertoire · ${selCount()} lines</option>`];
+ for(const id of OIDS){const n=scopeSet(id).size;o.push(`<option value="${id}">${esc(D.openings[id].name)} · ${n} line${n==1?'':'s'}</option>`)}
+ if(SC&&SC.temp)o.push(`<option value="t">${esc(SC.name)} · 1 line</option>`);
+ s.innerHTML=o.join('');s.value=SC?SC.temp?'t':SC.id:''}
+$('psc').onchange=e=>{const v=e.target.value;if(v=='t')return;v?setScope(v):SC=null;goPractice(true)};
 function goExplore(){sess=false;start('e')}
-function statsHTML(){let n,t,x;if(sess){const T=sessTotals();n=T.d;t=T.t;x=` selected lines completed across ${T.ops} opening${T.ops==1?'':'s'}`}else{const ap=allPaths();t=ap.length;n=ap.filter(q=>done()[q.join(' ')]).length;x=` lines completed${scope()}`}
+function statsHTML(){let n,t,x;if(sess){const T=sessTotals();n=T.d;t=T.t;x=SC?` lines completed · ${esc(SC.name)}`:` selected lines completed across ${T.ops} opening${T.ops==1?'':'s'}`}else{const ap=allPaths();t=ap.length;n=ap.filter(q=>done()[q.join(' ')]).length;x=` lines completed${scope()}`}
  return `<div class="pbar"><span style="width:${t?n/t*100:0}%"></span></div><strong>${n} of ${t}</strong>${x}${S.tried?` · ${S.right} of ${S.tried} moves found first try`:''}`}
 // ---- Repertoire page ----
 const LF={q:'',k:'all'};
@@ -335,7 +344,7 @@ function listRows(id,node,depth,auto,out,nm){const o=D.openings[id],L=linesOf(id
 function listRender(){const auto=!!LF.q||LF.k!='all',y=scrollY;let h='';NODES={};NID=0;lastPrev='';
  for(const id of OIDS){const sh=shown(id);if(!sh.length)continue;const o=D.openings[id],L=linesOf(id),set=SEL[id],idx=sh.map(x=>x[1]),n=idx.filter(i=>set.has(L[i].q)).length,open=auto||OPENO.has(id),rows=[];
   NODES['o'+id]={o:id,idx,pk:o.start,uci:null,q:'',name:''};if(open)listRows(id,buildTrie(id,sh),0,auto,rows,'');
-  h+=`<div class="og"><div class="oh"><button class="tx${open?' o':''}" data-a="o" data-o="${id}" aria-label="${open?'Collapse':'Expand'}">▸</button><input type="checkbox" class="tc" data-n="o${id}"${n==idx.length?' checked':n?' data-ind="1"':''} aria-label="Select the whole opening"><h3 data-a="o" data-o="${id}">${esc(o.name)}${o.side=='black'?' <span class="sd">Black</span>':''}${o.mine?' <span class="sd mi">Mine</span>':''}</h3><span class="oc">${pctBar(n,idx.length)}${n} of ${idx.length} selected</span><span class="ob"><button data-a="all" data-o="${id}">Select all</button><button data-a="none" data-o="${id}">Clear</button><button data-a="main" data-o="${id}">Add main lines</button>${o.mine?`<button data-a="ren" data-o="${id}">Rename</button><button data-a="del" data-o="${id}">Delete</button>`:''}</span></div>${open?`<div class="ob2">Starts after ${o.base.length?fmtH(o.base,0):'the initial position'}</div>`+rows.join(''):''}</div>`}
+  h+=`<div class="og"><div class="oh"><button class="tx${open?' o':''}" data-a="o" data-o="${id}" aria-label="${open?'Collapse':'Expand'}">▸</button><input type="checkbox" class="tc" data-n="o${id}"${n==idx.length?' checked':n?' data-ind="1"':''} aria-label="Select the whole opening"><h3 data-a="o" data-o="${id}">${esc(o.name)}${o.side=='black'?' <span class="sd">Black</span>':''}${o.mine?' <span class="sd mi">Mine</span>':''}</h3><span class="oc">${pctBar(n,idx.length)}${n} of ${idx.length} selected</span><span class="ob"><button data-a="prac" data-o="${id}" title="Practise only this opening; your selection stays as it is">Practise</button><button data-a="all" data-o="${id}">Select all</button><button data-a="none" data-o="${id}">Clear</button><button data-a="main" data-o="${id}">Add main lines</button>${o.mine?`<button data-a="ren" data-o="${id}">Rename</button><button data-a="del" data-o="${id}">Delete</button>`:''}</span></div>${open?`<div class="ob2">Starts after ${o.base.length?fmtH(o.base,0):'the initial position'}</div>`+rows.join(''):''}</div>`}
  $('ll').innerHTML=h||'<p class="empty">No lines match.</p>';$('ll').querySelectorAll('input[data-ind]').forEach(c=>c.indeterminate=true);
  const n=selCount(),m=OIDS.filter(id=>SEL[id].size).length;$('lc').textContent=`${n} line${n==1?'':'s'}${m?` · ${m} opening${m==1?'':'s'}`:''} selected`;$('lgo').disabled=!n;{let t=0,c=0;OIDS.forEach(id=>shown(id).forEach(([l])=>{t++;if(SEL[id].has(l.q))c++}));const m=$('lma');m.checked=t>0&&c==t;m.indeterminate=c>0&&c<t}$('lgo').disabled=!n;scrollTo(0,y);if(!$('lpb').firstChild){const k=Object.keys(NODES)[0];k&&setPrev(k)}}
 const listSync=listRender;
@@ -356,6 +365,7 @@ $('ll').onclick=e=>{const t=e.target.closest('[data-a]');if(!t)return;const a=t.
  if(a=='x'){const x=NODES[t.dataset.n];if(!x)return;OPENR.has(x.key)?OPENR.delete(x.key):OPENR.add(x.key);return listRender()}
  if(a=='o'){const id=t.dataset.o;OPENO.has(id)?OPENO.delete(id):OPENO.add(id);return listRender()}
  if(a=='all'||a=='none'){const id=t.dataset.o;shown(id).forEach(([l])=>a=='all'?SEL[id].add(l.q):SEL[id].delete(l.q));saveSel();return listRender()}
+ if(a=='prac'){setScope(t.dataset.o);return goPractice(true)}
  if(a=='ren'){const id=t.dataset.o,n=prompt('Name of this opening',D.openings[id].name);if(n&&n.trim())MINE.rename(id,n);return}
  if(a=='del'){const id=t.dataset.o;if(confirm(`Delete "${D.openings[id].name}" and its ${linesOf(id).length} lines? Your progress in it is deleted too.`))MINE.remove(id);return}
  if(a=='main'){const id=t.dataset.o;linesOf(id).filter(l=>!l.t).forEach(l=>SEL[id].add(l.q));saveSel();listRender()}};
@@ -404,9 +414,15 @@ function rBook(){if(!R||!R.n||mode!='r')return;const r=R;r.fin=true;if(!r.cutMov
  if(pl.fix)st+=`<p class="st">Your ${esc(pl.fix.played)} at move ${Math.floor((pl.fix.i-1)/2)+1} was ${pl.fix.cls=='inacc'?'an':'a'} ${RC[pl.fix.cls][0].toLowerCase()}, so the line uses <em style="background:var(--go);color:#1b1020;border-radius:4px;padding:0 4px;font-style:normal">${esc(pl.moves.at(-1))}</em> instead and continues from there.</p>`;
  const covered=m&&m.full&&m.rel.length>0,need=!covered;
  box.innerHTML=`<div class="rrep"><p class="eb">Add to my repertoire</p>${st}<div class="ln2">${esc(txt)}</div><p><label>Line length <input type="number" id="rcut" min="2" max="${Math.ceil(r.n/2)}" value="${r.cutMoves}"> moves</label> <label title="Moves the script adds beyond the end of the line. Each extra move multiplies the time.">then expand <input type="number" id="rdep" min="1" max="6" value="${r.depth2||4}"> more</label></p>
-  <button class="pri" id="radd">${covered?`Select ${prefixLines(m.id,m.rel).length} line${prefixLines(m.id,m.rel).length==1?'':'s'} to practise`:SRV?'Add to my lines':'Save to My lines'}</button>${need&&!SRV?'<p class="st">Saved as one line in your own openings and analysed in this browser. Expanding it with more replies needs the local server (<code>python3 serve.py</code>).</p>':''}<div id="rjob" class="st"></div></div>`;
+  <button id="rprac" title="Practise just this line now, without adding it to your repertoire">Practise this line only</button> <button class="pri" id="radd">${covered?`Select ${prefixLines(m.id,m.rel).length} line${prefixLines(m.id,m.rel).length==1?'':'s'} to practise`:SRV?'Add to my lines':'Save to My lines'}</button>${need&&!SRV?'<p class="st">Saved as one line in your own openings and analysed in this browser. Expanding it with more replies needs the local server (<code>python3 serve.py</code>).</p>':''}<div id="rjob" class="st"></div></div>`;
  $('rdep').onchange=e=>{r.depth2=Math.max(1,Math.min(6,+e.target.value||4))};$('rcut').onchange=e=>{r.cutMoves=Math.max(1,Math.min(Math.ceil(r.n/2),+e.target.value||1));rBook()};
- $('radd').onclick=()=>covered?rSelect(m.id,m.rel):SRV?rExpand(side,pl.moves,m&&m.id,Math.max(1,Math.min(6,+$('rdep').value||4))):rMine(side,pl.moves)}
+ $('rprac').onclick=()=>rPractice(side,pl.moves);$('radd').onclick=()=>covered?rSelect(m.id,m.rel):SRV?rExpand(side,pl.moves,m&&m.id,Math.max(1,Math.min(6,+$('rdep').value||4))):rMine(side,pl.moves)}
+const seedPos=()=>Object.assign({},...Object.values(D.openings).map(o=>o.positions));
+async function rPractice(side,moves){const out=$('rjob'),b=$('rprac');b.disabled=true;out.className='st';out.textContent='Preparing the line…';
+ try{const o=await MINE.temp({side,moves,seed:seedPos(),progress:(a,n)=>out.textContent=`Analysing position ${a} of ${n}…`});
+  delete LINES['t-game'];D.openings['t-game']=o;try{localStorage.removeItem('t-game')}catch(e){}
+  SC={temp:1,name:'Game line',lines:{'t-game':new Set([moves.join(' ')])}};goPractice(true);b.disabled=false;out.textContent=''}
+ catch(e){out.className='er';out.textContent='Could not start: '+e.message;b.disabled=false}}
 async function rMine(side,moves){const out=$('rjob'),btn=$('radd');btn.disabled=true;out.className='st';out.textContent='Analysing…';
  try{const t=MINE.live().filter(r=>r.side==side).sort((a,b)=>b.u-a.u)[0],r=await MINE.addRows({id:t&&t.id,side,rows:[moves],progress:(a,n)=>out.textContent=`Analysing position ${a} of ${n}…`});
   out.innerHTML=r.same?'This line is already in your lines.':`Saved to <strong>${esc(r.rec.name)}</strong> and selected. <button class="lk" id="rgo2">Practise now</button> <button class="lk" id="rls">See it in the Repertoire</button>`;
@@ -441,7 +457,7 @@ onkeydown=e=>{if(['TEXTAREA','SELECT','INPUT'].includes(e.target.tagName))return
 for(const id in D.openings)$('op').add(new Option(opLabel(D.openings[id]),id));
 let saved=null;try{saved=localStorage.getItem('opening')}catch(e){}
 $('op').onchange=e=>{try{localStorage.setItem('opening',e.target.value)}catch(x){}load(e.target.value);start('e')};
-$('br').onclick=openReview;$('tl').onclick=showList;$('sce').onclick=showList;$('tp').onclick=goPractice;$('te').onclick=goExplore;
+$('br').onclick=openReview;$('tl').onclick=showList;$('sce').onclick=showList;$('tp').onclick=()=>goPractice(true);$('te').onclick=goExplore;
 onresize=evShow;
 $('flip').onclick=()=>{flip=!flip;draw()};
 $('mis').setAttribute('aria-pressed',mist);

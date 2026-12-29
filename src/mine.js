@@ -74,9 +74,9 @@ async function parse(text, base) {
 }
 
 // ---------- graph
-async function buildGraph(rec, progress) {
+async function buildGraph(rec, progress, seed) {
   const Chess = await chess(), b0 = new Chess(); rec.base.forEach(m => b0.move(m));
-  const user = rec.side == 'black' ? 'b' : 'w', start = K(b0.fen()), old = rec.o && rec.o.positions || {};
+  const user = rec.side == 'black' ? 'b' : 'w', start = K(b0.fen()), old = Object.assign({}, seed || {}, rec.o && rec.o.positions || {});  // seed: analysed positions the page already has, reused instead of re-analysed
   const P = {}, fen = {}, want = {}, path = {}; P[start] = { moves: {} }; fen[start] = b0.fen(); path[start] = [];
   for (const row of rec.rows) {
     const c = new Chess(b0.fen()); let k = start;
@@ -130,6 +130,12 @@ function publish(rec, added) {
   changed([rec.id]);
 }
 
+// a one-off opening for practising a single line (not saved anywhere)
+async function temp({ side, moves, seed, progress }) {
+  cancelled = false;
+  const g = await buildGraph({ id: 't-game', name: 'Game line', side, base: [], rows: [moves], o: null }, progress, seed);
+  g.o.temp = 1; return g.o;
+}
 // add lines (SAN rows from the start of the game) to an existing custom opening, or create one
 async function addRows({ id, name, side, rows, progress }) {
   const all = read(); let rec = id && all[id] && !all[id].del ? all[id] : null;
@@ -181,5 +187,5 @@ function merge(remote) {
   return ids;
 }
 
-window.MINE = { boot, parse, tokens, addRows, addText, removeLine, remove, rename, merge, all: read, live, cancel: () => { cancelled = true; }, chess, DEPTH, MPV };
+window.MINE = { temp, boot, parse, tokens, addRows, addText, removeLine, remove, rename, merge, all: read, live, cancel: () => { cancelled = true; }, chess, DEPTH, MPV };
 })();
