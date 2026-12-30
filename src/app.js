@@ -391,12 +391,13 @@ let pov='w',SRV=false,sel2=null;try{pov=localStorage.getItem('pov')||'w'}catch(e
 const nk=k=>k.split(' ').slice(0,3).join(' '),BADC=['inacc','mist','blun'];
 function povUI(){document.querySelectorAll('#pov button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==pov))}
 $('pov').onclick=e=>{const b=e.target.closest('button');if(!b)return;pov=b.dataset.c;try{localStorage.setItem('pov',pov)}catch(x){}flip=pov=='b';povUI();draw();R&&R.fin&&rBook()};
-function rPlan(){const r=R,c=new CH(),moves=[],ucis=[],keys=[c.fen().split(' ').slice(0,4).join(' ')];let fix=0;
+function rPlan(){const r=R,c=new CH(),moves=[],ucis=[],keys=[c.fen().split(' ').slice(0,4).join(' ')];let fix=0;const kept=[],side=pov=='w'?'white':'black',inRep=(k,uc)=>OIDS.some(id=>{const o=D.openings[id];if((o.side||'white')!=side)return false;const p=o.positions[k];return p&&Object.values(p.moves).some(x=>x.uci==uc)});
  if(r.fens[0].split(' ').slice(0,3).join(' ')!=c.fen().split(' ').slice(0,3).join(' '))return null;
  for(let i=1;i<=Math.min(r.n,r.cutMoves*2);i++){const m=r.h[i-1],u=r.ev[i-1].u;let san=m.san,uc=m.from+m.to+(m.promotion||'');
-  if(m.color==pov&&BADC.includes(r.cls[i])&&u){try{const mm=c.move({from:u.slice(0,2),to:u.slice(2,4),promotion:u[4]});moves.push(mm.san);ucis.push(u);keys.push(c.fen().split(' ').slice(0,4).join(' '));fix={i,played:m.san,cls:r.cls[i]};break}catch(e){}}
+  if(m.color==pov&&BADC.includes(r.cls[i])&&inRep(keys.at(-1),uc))kept.push({i,san:m.san});
+  else if(m.color==pov&&BADC.includes(r.cls[i])&&u){try{const mm=c.move({from:u.slice(0,2),to:u.slice(2,4),promotion:u[4]});moves.push(mm.san);ucis.push(u);keys.push(c.fen().split(' ').slice(0,4).join(' '));fix={i,played:m.san,cls:r.cls[i]};break}catch(e){}}
   c.move(san);moves.push(san);ucis.push(uc);keys.push(c.fen().split(' ').slice(0,4).join(' '))}
- return{moves,ucis,keys,fix}}
+ return{moves,ucis,keys,fix,kept}}
 // Which of your openings (same side) contains this line, and how far does the database follow it?
 function rMatch(pl){let best=null;const side=pov=='w'?'white':'black';
  for(const id of OIDS){const o=D.openings[id];if((o.side||'white')!=side)continue;const j=pl.keys.findIndex(k=>nk(k)==nk(o.start));if(j<0)continue;
@@ -411,6 +412,7 @@ function rBook(){if(!R||!R.n||mode!='r')return;const r=R;r.fin=true;if(!r.cutMov
  let st='';
  if(m){const dev=m.j+m.cov;st+=`<p>Opening: <strong>${esc(D.openings[m.id].name)}</strong></p>`+(m.full?'<p class="st">Every move of this line is already in your database.</p>':`<p class="st">Your database has no ${mvNo(dev)} <strong>${esc(pl.moves[dev])}</strong> (${dev%2==(pov=='w'?0:1)?'your move':'your opponent’s move'}) here. It will be generated.</p>`)}
  else st+=`<p class="st">None of your ${side} openings covers this game yet. A new opening will be created from its first moves.</p>`;
+ if(pl.kept.length)st+=`<p class="st">${pl.kept.map(k=>`Your ${esc(k.san)} at move ${Math.floor((k.i-1)/2)+1}`).join(' and ')} ${pl.kept.length>1?'were':'was'} flagged by the engine, but ${pl.kept.length>1?'are':'is'} already in your repertoire, so the line keeps ${pl.kept.length>1?'them':'it'}.</p>`;
  if(pl.fix)st+=`<p class="st">Your ${esc(pl.fix.played)} at move ${Math.floor((pl.fix.i-1)/2)+1} was ${pl.fix.cls=='inacc'?'an':'a'} ${RC[pl.fix.cls][0].toLowerCase()}, so the line uses <em style="background:var(--go);color:#1b1020;border-radius:4px;padding:0 4px;font-style:normal">${esc(pl.moves.at(-1))}</em> instead and continues from there.</p>`;
  const covered=m&&m.full&&m.rel.length>0,need=!covered;
  box.innerHTML=`<div class="rrep"><p class="eb">Add to my repertoire</p>${st}<div class="ln2">${esc(txt)}</div><p><label>Line length <input type="number" id="rcut" min="2" max="${Math.ceil(r.n/2)}" value="${r.cutMoves}"> moves</label> <label title="Moves the script adds beyond the end of the line. Each extra move multiplies the time.">then expand <input type="number" id="rdep" min="1" max="6" value="${r.depth2||4}"> more</label></p>
