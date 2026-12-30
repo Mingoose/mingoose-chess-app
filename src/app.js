@@ -474,3 +474,41 @@ const evApply=()=>{$('evc').classList.toggle('off',!evOn);$('evb').setAttribute(
 $('evb').onclick=()=>{evOn=!evOn;try{localStorage.setItem('evbar',evOn?'1':'0')}catch(e){}evApply()};
 $('snd').onclick=e=>e.target.setAttribute('aria-pressed',sound=!sound);
 loadSel();load(saved);route();
+
+// ---- Styled dropdowns. Every <select> stays in the page (hidden) and keeps working as before: value, options, onchange. The visible
+// control is a themed button plus a list that follows the colour theme; selects added later (e.g. Game review) are picked up too.
+(function(){
+ const dv=Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value');let cur=null;
+ const CH='<svg viewBox="0 0 12 8" width="11" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ function shut(focus){if(!cur)return;const c=cur;cur=null;c.ul.remove();c.b.setAttribute('aria-expanded','false');removeEventListener('pointerdown',c.out,true);removeEventListener('scroll',c.sc,true);removeEventListener('resize',c.sc);if(focus)c.b.focus()}
+ function dd(sel){
+  if(sel._dd)return;sel._dd=1;
+  const w=document.createElement('div');w.className='dd'+(sel.id=='theme'?' pill':'');const b=document.createElement('button');b.type='button';b.className='ddb';
+  b.setAttribute('aria-haspopup','listbox');b.setAttribute('aria-expanded','false');const al=sel.getAttribute('aria-label');if(al)b.setAttribute('aria-label',al);
+  b.innerHTML='<span class="ddt"></span>'+CH;w.append(b);sel.after(w);sel.classList.add('dd-native');
+  const sync=()=>{const o=sel.options[sel.selectedIndex];b.firstChild.textContent=o?o.text:'';b.disabled=sel.disabled};
+  Object.defineProperty(sel,'value',{get(){return dv.get.call(this)},set(v){dv.set.call(this,v);sync()},configurable:true});
+  new MutationObserver(sync).observe(sel,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['disabled']});sync();
+  const choose=o=>{if(o.disabled)return;const ch=sel.value!==o.value;dv.set.call(sel,o.value);sync();shut(true);if(ch)sel.dispatchEvent(new Event('change',{bubbles:true}))};
+  function openList(){
+   shut();const ul=document.createElement('ul');ul.className='ddl';ul.setAttribute('role','listbox');ul.tabIndex=-1;if(al)ul.setAttribute('aria-label',al);
+   const items=[];const add=(o,p)=>{const li=document.createElement('li');li.setAttribute('role','option');li.setAttribute('aria-selected',o.selected);li.innerHTML=`<span>${esc(o.text)}</span><i aria-hidden="true">${o.selected?'✓':''}</i>`;
+    if(o.disabled)li.classList.add('off');li.onpointerup=e=>{e.preventDefault();choose(o)};p.append(li);items.push([li,o])};
+   for(const c of sel.children){if(c.tagName=='OPTGROUP'){const h=document.createElement('li');h.className='ddg';h.setAttribute('role','presentation');h.textContent=c.label;ul.append(h);[...c.children].forEach(o=>add(o,ul))}else add(c,ul)}
+   document.body.append(ul);const r=b.getBoundingClientRect(),room=innerHeight-r.bottom-12,up=room<160&&r.top>room;
+   ul.style.minWidth=r.width+'px';ul.style.left=Math.max(8,Math.min(r.left,innerWidth-ul.offsetWidth-8))+'px';ul.style.maxHeight=Math.max(140,Math.min(320,(up?r.top:room)-8))+'px';
+   if(up)ul.style.bottom=innerHeight-r.top+4+'px';else ul.style.top=r.bottom+4+'px';
+   let ai=Math.max(0,items.findIndex(x=>x[1].selected));const mark=()=>items.forEach(([li],i)=>li.classList.toggle('act',i==ai));
+   const move=d=>{let n=ai;do{n=(n+d+items.length)%items.length}while(items[n][1].disabled&&n!=ai);ai=n;mark();items[ai][0].scrollIntoView({block:'nearest'})};mark();items[ai]&&items[ai][0].scrollIntoView({block:'nearest'});
+   ul.onkeydown=e=>{const k=e.key;if(k=='ArrowDown'){e.preventDefault();move(1)}else if(k=='ArrowUp'){e.preventDefault();move(-1)}else if(k=='Home'){e.preventDefault();ai=0;mark()}else if(k=='End'){e.preventDefault();ai=items.length-1;mark()}
+    else if(k=='Enter'||k==' '){e.preventDefault();choose(items[ai][1])}else if(k=='Escape'||k=='Tab'){e.preventDefault();shut(true)}
+    else if(k.length==1){const q=k.toLowerCase(),n=items.findIndex((x,i)=>i>ai&&x[1].text.toLowerCase().startsWith(q)),m=n>=0?n:items.findIndex(x=>x[1].text.toLowerCase().startsWith(q));if(m>=0){ai=m;mark();items[ai][0].scrollIntoView({block:'nearest'})}}};
+   ul.onmousemove=e=>{const li=e.target.closest('li[role=option]');const i=items.findIndex(x=>x[0]==li);if(i>=0&&i!=ai){ai=i;mark()}};
+   const out=e=>{if(!ul.contains(e.target)&&!b.contains(e.target))shut()},sc=e=>{if(!ul.contains(e.target))shut()};
+   addEventListener('pointerdown',out,true);addEventListener('scroll',sc,true);addEventListener('resize',sc);cur={ul,b,out,sc};b.setAttribute('aria-expanded','true');ul.focus({preventScroll:true})}
+  b.onclick=()=>cur&&cur.b==b?shut(true):openList();
+  b.onkeydown=e=>{if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();openList()}};
+ }
+ document.querySelectorAll('select').forEach(dd);
+ new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType==1)(n.matches('select')?[n]:[...n.querySelectorAll('select')]).forEach(dd)}).observe(document.body,{childList:true,subtree:true});
+})();
