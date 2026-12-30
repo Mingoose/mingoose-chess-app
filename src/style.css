@@ -188,3 +188,5 @@ html[data-theme=graphite]{--bg:#121212;--bg2:#171717;--card:#1c1c1e;--deep:#0e0e
 .tb,.dd.pill .ddb{white-space:nowrap}.tools{flex-wrap:nowrap}@media (max-width:700px){.tools{flex-wrap:wrap}}
 
 .ol{display:flex;gap:4px;flex-wrap:wrap}.ol .tg2{border:0;margin:0;cursor:pointer;font:inherit;font-size:.7em;padding:1px 8px}.ol .tg2:hover{filter:brightness(1.25);transform:none;box-shadow:none}.os{color:var(--mu);font-size:.75em;font-variant-numeric:tabular-nums}
+
+.sg{display:flex;align-items:baseline;gap:10px;margin:26px 0 0;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;color:var(--mu);border-bottom:1px solid var(--line);padding-bottom:6px}.sg em{font-style:normal;font-size:.85em;text-transform:none;letter-spacing:0}.sg+.og{margin-top:10px}.lex{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}.lex button{padding:3px 10px;font-size:.82em;margin:0}

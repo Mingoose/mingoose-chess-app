@@ -332,23 +332,26 @@ const LF={q:'',k:'all'};
 const fmtMoves=(a,off)=>a.map((s,i)=>{const ply=off+i;return ply%2==0?`${ply/2+1}. ${s}`:i==0?`${(ply+1)/2}… ${s}`:s}).join(' ');
 const labels=id=>{const o=D.openings[id],t=o.style;return(o.name+' '+(o.side=='black'?'black':'white')+' '+(t?t.b.join(' '):'')+(o.mine?' mine':'')).toLowerCase()};
 const labHit=id=>{if(!LF.q)return false;const L=labels(id);return LF.q.split(/\s+/).every(w=>L.includes(w))};
-const shown=id=>{const o=D.openings[id],lh=labHit(id);return linesOf(id).map((l,i)=>{if(!l.tx){l.b=fmtMoves(o.base,0);l.tx=fmtMoves(l.p,o.base.length);l.low=(l.b+' '+l.tx).toLowerCase()}return[l,i]}).filter(([l])=>(LF.k=='all'||(LF.k=='mist')==l.t)&&(!LF.q||lh||l.low.includes(LF.q)))};
+const shown=id=>{const o=D.openings[id],lh=labHit(id);return linesOf(id).map((l,i)=>{if(!l.tx){l.b=fmtMoves(o.base,0);l.tx=fmtMoves(l.p,o.base.length);l.low=(l.b+' '+l.tx).toLowerCase()}return[l,i]}).filter(([l])=>(LF.k=='all'||(LF.k=='sel'?SEL[id].has(l.q):(LF.k=='mist')==l.t))&&(!LF.q||lh||l.low.includes(LF.q)))};
 function showList(){clearTimeout(timer);aStop();rStop();mode='l';setPage('l');listRender()}
 // The Repertoire page is a collapsible tree per opening. A row is a stretch of moves up to the next branching point;
 // ticking a row selects every line below it (a partly ticked row shows a dash). While searching or filtering, everything is expanded.
 const fmtH=(a,off)=>a.map((s,i)=>{const ply=off+i,n=ply%2==0?`${ply/2+1}.`:i==0?`${(ply+1)/2}…`:'';return(n?`<span class="mn">${n}</span> `:'')+`<span class="ms">${esc(s)}</span>`}).join(' ');
 const pctBar=(n,t)=>`<span class="cb"><span style="width:${t?n/t*100:0}%"></span></span>`;
-const OPENO=new Set(OIDS),OPENR=new Set();let NODES={},NID=0;
+const OPENO=new Set(),OPENR=new Set();let NODES={},NID=0;
 function buildTrie(id,sh){const o=D.openings[id],Q=o.positions,root={k:new Map(),idx:[],own:0,q:'',d:0,key:o.start};
  for(const[l,i]of sh){let n=root;n.idx.push(i);l.p.forEach((s,d)=>{let c=n.k.get(s);if(!c){const m=n.key&&Q[n.key].moves[s];c={s,k:new Map(),idx:[],own:0,d:d+1,q:n.q?n.q+' '+s:s,key:m?m.next:null,uci:m?m.uci:null};n.k.set(s,c)}c.idx.push(i);n=c});n.own++}return root}
 function listRows(id,node,depth,auto,out,nm){const o=D.openings[id],L=linesOf(id),set=SEL[id],dn=prog(id).done||{};
- for(const c of node.k.values()){let e=c;const seg=[c.s];while(e.k.size==1&&!e.own){e=e.k.values().next().value;seg.push(e.s)}
+ const kids=[...node.k.values()].sort((a,b)=>(a.idx.every(i=>L[i].t)-b.idx.every(i=>L[i].t))||b.idx.length-a.idx.length);
+ for(const c of kids){let e=c;const seg=[c.s];while(e.k.size==1&&!e.own){e=e.k.values().next().value;seg.push(e.s)}
   const leaf=!e.k.size,key=id+'|'+e.q,open=auto||OPENR.has(key),n=e.idx.filter(i=>set.has(L[i].q)).length,nid='n'+NID++,
    name=(e.key&&o.positions[e.key].n)||'',allT=e.idx.every(i=>L[i].t);NODES[nid]={o:id,idx:e.idx,key,pk:e.key,uci:e.uci,q:e.q,name};
   out.push(`<div class="tn${n==e.idx.length?' sel':''}${depth?' in':''}" style="margin-left:${depth?8+depth*16:0}px"><button class="tx${open?' o':''}" data-a="x" data-n="${nid}" aria-label="${open?'Collapse':'Expand'}"${leaf?' style="visibility:hidden"':''}>▸</button><input type="checkbox" class="tc" data-n="${nid}"${n==e.idx.length?' checked':n?' data-ind="1"':''} aria-label="Select these lines"><span class="tl" data-a="${leaf?'s':'x'}" data-n="${nid}"><span class="mv">${fmtH(seg,o.base.length+c.d-1)}</span>${name&&name!=nm?`<span class="nm">${esc(name)}</span>`:''}</span>${allT?'<span class="mk">mistake</span>':''}${leaf&&dn[L[e.idx[0]].q]?'<span class="dn" title="Completed">✓</span>':''}${leaf?'':`<span class="cn">${pctBar(n,e.idx.length)}${n}/${e.idx.length}</span>`}</div>`);
   if(!leaf&&open)listRows(id,e,depth+1,auto,out,name||nm)}}
 function listRender(){const auto=!!LF.q||LF.k!='all',y=scrollY;let h='';NODES={};NID=0;lastPrev='';
- for(const id of OIDS){const sh=shown(id);if(!sh.length)continue;const o=D.openings[id],L=linesOf(id),set=SEL[id],idx=sh.map(x=>x[1]),n=idx.filter(i=>set.has(L[i].q)).length,open=auto||OPENO.has(id),rows=[];
+ let side0='';const ord=[...OIDS].sort((a,b)=>((D.openings[a].side=='black')-(D.openings[b].side=='black'))||D.openings[a].name.localeCompare(D.openings[b].name)),cnt={white:0,black:0};ord.forEach(id=>{if(shown(id).length)cnt[D.openings[id].side=='black'?'black':'white']++});
+ if(!auto&&ord.length>1)h+='<div class="lex"><button data-a="xall">Expand all openings</button><button data-a="call">Collapse all</button></div>';
+ for(const id of ord){const sh=shown(id);if(!sh.length)continue;{const sd=D.openings[id].side=='black'?'black':'white';if(sd!=side0){side0=sd;h+=`<h2 class="sg">Playing ${sd=='black'?'Black':'White'} <em>${cnt[sd]} opening${cnt[sd]==1?'':'s'}</em></h2>`}}const o=D.openings[id],L=linesOf(id),set=SEL[id],idx=sh.map(x=>x[1]),n=idx.filter(i=>set.has(L[i].q)).length,open=auto||OPENO.has(id),rows=[];
   NODES['o'+id]={o:id,idx,pk:o.start,uci:null,q:'',name:''};if(open)listRows(id,buildTrie(id,sh),0,auto,rows,'');
   h+=`<div class="og"><div class="oh"><button class="tx${open?' o':''}" data-a="o" data-o="${id}" aria-label="${open?'Collapse':'Expand'}">▸</button><input type="checkbox" class="tc" data-n="o${id}"${n==idx.length?' checked':n?' data-ind="1"':''} aria-label="Select the whole opening"><h3 data-a="o" data-o="${id}">${esc(o.name)}${o.side=='black'?' <span class="sd">Black</span>':''}${o.mine?' <span class="sd mi">Mine</span>':''}</h3>${o.style?`<span class="ol">${o.style.b.map(x=>`<button class="tg2 st" data-a="tag" data-t="${esc(x.toLowerCase())}" title="Search ${esc(x)} openings">${esc(x)}</button>`).join('')}</span><span class="os" title="Sharpness / Theory load / Soundness">${o.style.sh} · ${o.style.th} · ${o.style.sd}</span>`:''}<span class="oc">${pctBar(n,idx.length)}${n} of ${idx.length} selected</span><span class="ob"><button data-a="prac" data-o="${id}" title="Practise only this opening; your selection stays as it is">Practise</button><button data-a="all" data-o="${id}">Select all</button><button data-a="none" data-o="${id}">Clear</button><button data-a="main" data-o="${id}">Add main lines</button>${o.mine?`<button data-a="ren" data-o="${id}">Rename</button><button data-a="del" data-o="${id}">Delete</button>`:''}</span></div>${open?`<div class="ob2">Starts after ${o.base.length?fmtH(o.base,0):'the initial position'}</div>`+rows.join(''):''}</div>`}
  $('ll').innerHTML=h||'<p class="empty">No lines match.</p>';$('ll').querySelectorAll('input[data-ind]').forEach(c=>c.indeterminate=true);
@@ -368,6 +371,8 @@ function toggleNode(nid){setPrev(nid);const x=NODES[nid];if(!x)return;const L=li
 $('ll').onchange=e=>{if(e.target.classList.contains('tc'))toggleNode(e.target.dataset.n)};
 $('ll').onclick=e=>{const t=e.target.closest('[data-a]');if(!t)return;const a=t.dataset.a,pn=prevOf(e);pn&&setPrev(pn);
  if(a=='s')return toggleNode(t.dataset.n);
+ if(a=='xall'){OIDS.forEach(id=>OPENO.add(id));return listRender()}
+ if(a=='call'){OPENO.clear();OPENR.clear();return listRender()}
  if(a=='tag'){const q=t.dataset.t;LF.q=LF.q==q?'':q;$('lq').value=LF.q;return listRender()}
  if(a=='x'){const x=NODES[t.dataset.n];if(!x)return;OPENR.has(x.key)?OPENR.delete(x.key):OPENR.add(x.key);return listRender()}
  if(a=='o'){const id=t.dataset.o;OPENO.has(id)?OPENO.delete(id):OPENO.add(id);return listRender()}
