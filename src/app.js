@@ -459,6 +459,7 @@ let saved=null;try{saved=localStorage.getItem('opening')}catch(e){}
 $('op').onchange=e=>{try{localStorage.setItem('opening',e.target.value)}catch(x){}load(e.target.value);start('e')};
 $('br').onclick=openReview;$('tl').onclick=showList;$('sce').onclick=showList;$('tp').onclick=()=>goPractice(true);$('te').onclick=goExplore;
 onresize=evShow;
+$('theme').value=document.documentElement.dataset.theme||'';$('theme').onchange=e=>{const v=e.target.value;v?document.documentElement.dataset.theme=v:delete document.documentElement.dataset.theme;try{localStorage.setItem('theme',v)}catch(x){}};
 $('flip').onclick=()=>{flip=!flip;draw()};
 $('mis').setAttribute('aria-pressed',mist);
 $('mis').onclick=e=>{mist=!mist;try{localStorage.setItem('mistakes',mist?'1':'0')}catch(x){}e.target.setAttribute('aria-pressed',mist);LV_reset();mode=='p'?start('p'):(draw(),treeRender())};
