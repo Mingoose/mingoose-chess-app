@@ -50,6 +50,7 @@ for o in sorted(map(parse,glob.glob("openings/*.txt")),key=lambda o:o["name"]):
     out[o["id"]]={"id":o["id"],"name":o["name"],"side":o["side"],"start":key(base),"base":o["base"].split(),"positions":P}
     print(o["id"],len(P),"positions")
 close()
+import styles; styles.annotate(out)  # style tags: opening['style'] and move['st'] at choice points
 # static site: one data file per opening (loaded by plain <script> tags, so the page keeps its synchronous start-up), then bundle.py
 os.makedirs("dist/data",exist_ok=True)
 for f in glob.glob("dist/data/*"): os.remove(f)
