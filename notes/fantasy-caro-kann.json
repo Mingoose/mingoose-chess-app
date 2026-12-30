@@ -1,0 +1,1262 @@
+{
+ "rn1qkb1r/pp3pp1/1np1p2p/4P3/2PP3P/2NQ1N2/PP4P1/R1B1K2R b KQkq -": {
+  "line": "dxe4 fxe4 Nf6 e5 Nd5 c4 Nb6 h4 Bf5 Nc3 h6 Bd3 Bxd3 Qxd3 e6 Nf3",
+  "name": "",
+  "eval": 2.09,
+  "headline": "White is clearly better: the c4, d4 and e5 pawns take away Black's space, and Black still has undeveloped pieces on b8 and f8.",
+  "plan": [
+   "Finish development quickly: put the c1-bishop on f4, where it supports e5, then castle queenside so the rook backs up d4.",
+   "Once your king is safe on the queenside, push g4 to gain kingside space and attack, especially if Black castles short."
+  ],
+  "watch": [
+   "Expect the ...c5 break, often prepared by ...N8d7; answer with d5, keeping the centre closed to Black's pieces and gaining more space.",
+   "Black can play ...Bb4, pinning the c3-knight to your king on e1; castling queenside breaks the pin, and Qxc3 recaptures comfortably."
+  ],
+  "tip": "With a big space advantage, develop first, meet ...c5 with d5, and only then launch your kingside pawns.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "N8d7",
+    "a3",
+    "c5",
+    "d5",
+    "exd5",
+    "cxd5",
+    "c4",
+    "Qd1",
+    "g6",
+    "Be3"
+   ],
+   "second_best": {
+    "move": "Be7",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bf4",
+    "Bb4",
+    "O-O-O",
+    "Bxc3",
+    "Qxc3",
+    "N8d7",
+    "g4",
+    "O-O"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 7.0,
+   "explorer": 0.0,
+   "writeup": 6.3
+  },
+  "cost_usd": 0.0265704,
+  "model": "opus"
+ },
+ "rnbq4/pp2bkpp/2p2n2/4P3/3p4/8/PPP3PP/RNBQ1RK1 b - -": {
+  "line": "dxe4 fxe4 e5 Nf3 exd4 Bc4 Nf6 O-O Be7 Ng5 O-O Nxf7 Rxf7 Bxf7+ Kxf7 e5",
+  "name": "Caro-Kann Defense: Mar\u00f3czy Variation, Mar\u00f3czy Gambit",
+  "eval": 1.6,
+  "headline": "White is better: the knight on f6 is pinned to the king on f7 and attacked by the e5-pawn, so White regains a piece.",
+  "plan": [
+   "Capture on f6 with the e5-pawn next, regaining the piece and leaving your rooks facing a Black army with only one rook.",
+   "Then develop quickly: bring the b1-knight via d2 to f3, where it attacks the d4-pawn, and bring out the c1-bishop."
+  ],
+  "watch": [
+   "Black can build pressure on the light squares with ...Qd5, ...Bf5 and ...Be4, aiming at g2; keep a knight on f3 as a shield.",
+   "Black's d4-pawn takes c3 away from your b1-knight, and Black's bishop pair could become strong if you develop slowly."
+  ],
+  "tip": "When the enemy king is stuck on an open file, win back your material first, then develop fast before the bishop pair wakes up.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nd7",
+    "exf6",
+    "Nxf6",
+    "Nd2",
+    "Qd5",
+    "Nf3",
+    "Bf5",
+    "Nxd4",
+    "Be4",
+    "c3"
+   ],
+   "second_best": {
+    "move": "Kg8",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exf6",
+    "Bxf6",
+    "Bg5",
+    "Nd7",
+    "Qxd4",
+    "Qb6",
+    "Qxb6",
+    "axb6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 6.4,
+   "explorer": 0.0,
+   "writeup": 9.4
+  },
+  "cost_usd": 0.053433800000000004,
+  "model": "opus"
+ },
+ "rn1q1rk1/pp2bppp/1np1p3/4P3/2PPN3/3Q1N2/PP4PP/R1B2RK1 b - -": {
+  "line": "dxe4 fxe4 Nf6 e5 Nd5 c4 Nb6 Nc3 Bf5 Nf3 e6 Bd3 Bxd3 Qxd3 Be7 O-O O-O Ne4",
+  "name": "",
+  "eval": 3.4,
+  "headline": "White is clearly winning: material is level, but your centre and active pieces point at a black king with few defenders nearby.",
+  "plan": [
+   "Convert by attacking the king: play Nfg5 to team up with the queen on d3 against h7, then swing the queen to h3.",
+   "Develop the c1 bishop to g5, offering to trade the e7 bishop, which guards the dark squares d6 and f6 around Black's king.",
+   "Your rook on f1 already works on the half-open f-file, so keep it there while the attack builds."
+  ],
+  "watch": [
+   "Black's main break is ...c5, hitting d4. Consider b4 in reply, because dxc5 lets Black trade queens with ...Qxd3 and ease the pressure.",
+   "The b6 knight attacks c4 and the d8 queen eyes d4, so don't move your d3 queen without checking both pawns."
+  ],
+  "tip": "With a pawn on e5 and a knight on e4, keep queens on and bring more pieces towards the king before grabbing material.",
+  "plan_about": [
+   "future",
+   "future",
+   "now"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "c5",
+    "b4",
+    "Na6",
+    "a3",
+    "Rc8",
+    "Bg5",
+    "Bxg5",
+    "Nexg5",
+    "g6",
+    "Ne4"
+   ],
+   "second_best": {
+    "move": "N8d7",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nfg5",
+    "g6",
+    "c5",
+    "Nd5",
+    "Qh3",
+    "h5",
+    "Kh1",
+    "Nd7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 6.5,
+   "explorer": 0.0,
+   "writeup": 11.8
+  },
+  "cost_usd": 0.036378400000000005,
+  "model": "opus"
+ },
+ "r1b1kb1r/pp1n1ppp/2n1p3/q2pP3/NP1p1P2/2P1BN2/P5PP/R2QKB1R b KQkq -": {
+  "line": "e6 Nc3 Nf6 e5 Nfd7 f4 c5 Nf3 Nc6 Be3 Qb6 Na4 Qa5+ c3 cxd4 b4",
+  "name": "French Defense: Steinitz Variation, Boleslavsky Variation",
+  "eval": 0.8,
+  "headline": "White is somewhat better: the b4-pawn hits the queen on a5 and White has more space, but Black's d4-pawn makes the position sharp.",
+  "plan": [
+   "If Black sacrifices on b4, take the knight, answer the bishop check with Bd2, trade bishops, and make your extra piece count against Black's pawns.",
+   "Finish development with Bd3, then castle kingside; if the a5-queen simply retreats, win back the d4-pawn."
+  ],
+  "watch": [
+   "Expect Nxb4: after cxb4 Bxb4+, Black gets three pawns for the knight and your king is stuck in check, so don't panic.",
+   "Your a4-knight relies on the d1-queen for protection, while Black's d4-pawn attacks both the e3-bishop and the c3-pawn."
+  ],
+  "tip": "When Black gives up a piece for pawns, trade pieces, get castled, and stop the central pawns from rolling forward.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxb4",
+    "cxb4",
+    "Bxb4+",
+    "Bd2",
+    "Bxd2+",
+    "Nxd2",
+    "b6",
+    "Bd3",
+    "Nc5",
+    "Nxc5"
+   ],
+   "second_best": {
+    "move": "Qc7",
+    "worse_by_pawns": 0.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "bxa5",
+    "dxe3",
+    "f5",
+    "Ndxe5",
+    "Be2",
+    "Bd6",
+    "fxe6",
+    "Bxe6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 1.8,
+   "explorer": 0.0,
+   "writeup": 9.5
+  },
+  "cost_usd": 0.068765,
+  "model": "opus"
+ },
+ "r4rk1/ppqn1ppp/2pb1n2/4p1B1/2BPP1b1/2P2N2/PP1N2PP/R3QRK1 b - -": {
+  "line": "dxe4 fxe4 e5 Nf3 Bg4 Bc4 Nd7 O-O Ngf6 c3 Bd6 Bg5 O-O Nbd2 Qc7 Qe1",
+  "name": "",
+  "eval": 0.11,
+  "headline": "The game is roughly balanced: you have a broad pawn centre and the half-open f-file, while Black is solidly developed and ready to challenge you.",
+  "plan": [
+   "Play h3 to question the g4-bishop, then consider Kh1, taking your king off the g1-a7 diagonal before the centre opens.",
+   "Your c4-bishop and f1-rook both point towards f7, so keep the d4 and e4 pawns firmly supported and the f-file useful."
+  ],
+  "watch": [
+   "After ...h6, if your bishop retreats to e3, expect ...Bxf3 followed by ...Ng4, hitting that bishop and trying to win your bishop pair.",
+   "Black can gain queenside space with ...b5, hitting your c4-bishop; drop it back to b3 and challenge the pawn with a4."
+  ],
+  "tip": "With pawns on d4 and e4 and a half-open f-file, hold the centre first, then ask Black's bishop on g4 to make up its mind.",
+  "plan_about": [
+   "future",
+   "now"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "h6",
+    "Be3",
+    "Bxf3",
+    "Rxf3",
+    "Ng4",
+    "Kh1",
+    "Nxe3",
+    "Qxe3",
+    "exd4",
+    "cxd4"
+   ],
+   "second_best": {
+    "move": "b5",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "h3",
+    "Bh5",
+    "Bb3",
+    "b5",
+    "a4",
+    "a6",
+    "Kh1",
+    "Bg6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.1,
+   "explorer": 0.0,
+   "writeup": 9.9
+  },
+  "cost_usd": 0.067953,
+  "model": "opus"
+ },
+ "rnbq4/pp3kpp/2p2n2/2b4Q/3pP3/8/PPP3PP/RNB2RK1 b - -": {
+  "line": "dxe4 fxe4 e5 Nf3 exd4 Bc4 Nf6 O-O Bc5 Ng5 O-O Bxf7+ Rxf7 Nxf7 Kxf7 Qh5+",
+  "name": "Caro-Kann Defense: Mar\u00f3czy Variation, Mar\u00f3czy Gambit",
+  "eval": 4.64,
+  "headline": "White is clearly winning because Black's king on f7 is exposed and the queen on h5 attacks both the king and the loose bishop on c5.",
+  "plan": [
+   "Once Black answers the check, take the bishop with Qxc5; this wins back material and removes Black's bishop pair.",
+   "Then push e4-e5 to chase the f6-knight, use your f1-rook on the open f-file, and develop the b1-knight and c1-bishop."
+  ],
+  "watch": [
+   "The c5-bishop lines up with your g1-king behind the d4-pawn, so ...d3 can uncover a check if you leave that bishop alive.",
+   "After you capture on c5, expect ...b6 hitting your queen; with Black's king on g8, Qc4+ moves it to safety with check."
+  ],
+  "tip": "When a check also attacks a loose piece, collect the piece first, then finish developing and use the open f-file against the exposed king.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Kg8",
+    "Qxc5",
+    "b6",
+    "Qc4+",
+    "Kh8",
+    "e5",
+    "Ng8",
+    "Rf2",
+    "c5",
+    "Na3"
+   ],
+   "second_best": {
+    "move": "Kf8",
+    "worse_by_pawns": 1.6
+   }
+  },
+  "idea_line": null,
+  "time": {
+   "facts": 0.0,
+   "engine": 5.8,
+   "explorer": 0.0,
+   "writeup": 22.1
+  },
+  "cost_usd": 0.0633522,
+  "model": "opus"
+ },
+ "rn1qkbnr/pp3ppb/4p2p/3pP2P/3P2P1/2NB1P2/PP6/R1BQK1NR b KQkq -": {
+  "line": "Nf6 e5 Ng8 c4 Bf5 Nc3 e6 g4 Bg6 h4 h6 h5 Bh7 cxd5 cxd5 Bd3",
+  "name": "",
+  "eval": 1.09,
+  "headline": "White has a pleasant edge because the pawns on e5, g4 and h5 take space and leave Black's kingside pieces short of room.",
+  "plan": [
+   "If Black trades bishops on d3, recapture with the queen, then play Ne2 and Bd2 and castle queenside to finish development smoothly.",
+   "Keep your space: d4 firmly supports e5, and f3 supports g4. Later, f4 can strengthen the kingside pawn chain further."
+  ],
+  "watch": [
+   "Expect ...Bb4, pinning the c3 knight to your king. Answer calmly with Ne2 and Bd2, so the knight is well protected.",
+   "Black's b8 knight can travel via c6 and a5 towards c4. Be ready for b3, and remember the c-file is open if you castle queenside."
+  ],
+  "tip": "When you have more space, finish developing and get your king safe before pushing more pawns.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Bxd3",
+    "Qxd3",
+    "Bb4",
+    "Ne2",
+    "Ne7",
+    "Bd2",
+    "Nbc6",
+    "O-O-O",
+    "Na5",
+    "b3"
+   ],
+   "second_best": {
+    "move": "Bb4",
+    "worse_by_pawns": 0.3
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bxh7",
+    "Rxh7",
+    "Qd3",
+    "Rh8",
+    "a3",
+    "Qd7",
+    "f4",
+    "Nc6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.7,
+   "explorer": 0.0,
+   "writeup": 9.3
+  },
+  "cost_usd": 0.036018400000000006,
+  "model": "opus"
+ },
+ "r2qk2r/pp1nbppp/1np1p3/4P3/2PP4/2NQ1N2/PP1B2PP/R4RK1 b kq -": {
+  "line": "dxe4 fxe4 Nf6 e5 Nd5 c4 Nb6 Nc3 Bf5 Nf3 e6 Bd3 Bxd3 Qxd3 Be7 O-O N8d7 Bd2",
+  "name": "",
+  "eval": 2.67,
+  "headline": "White is clearly winning: the pawns on c4, d4 and e5 take space, your king is safe, and Black's pieces are cramped.",
+  "plan": [
+   "Convert by attacking the kingside: bring the a1-rook to e1, then play Ne4, eyeing d6 and joining your queen and f1-rook.",
+   "Support c4 with b3, so your queen is no longer tied to guarding that pawn against the b6-knight."
+  ],
+  "watch": [
+   "Black may play ...Bb4 to trade bishops and ease the cramp; answer with Ne4, keeping your knight active and recapturing on d2 with the queen.",
+   "Your d4-pawn faces Black's queen on the half-open d-file, guarded by your f3-knight and d3-queen; check it before moving either piece."
+  ],
+  "tip": "With more space, protect your central pawns first, then bring every piece towards the enemy king before you attack.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "O-O",
+    "Rae1",
+    "h6",
+    "b3",
+    "Bb4",
+    "Ne4",
+    "Bxd2",
+    "Qxd2",
+    "Qe7",
+    "Re2"
+   ],
+   "second_best": {
+    "move": "h6",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Kh1",
+    "O-O",
+    "Ne4",
+    "h6",
+    "g4",
+    "f6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.1,
+   "explorer": 0.0,
+   "writeup": 9.3
+  },
+  "cost_usd": 0.035342399999999996,
+  "model": "opus"
+ },
+ "rn1q1rk1/pp2bppp/1np1p1B1/4P3/2PP4/2N1BN2/PP4PP/R2Q1RK1 b - -": {
+  "line": "dxe4 fxe4 Nf6 e5 Nd5 c4 Nb6 Nc3 Bf5 Nf3 e6 Bd3 Bg6 O-O Be7 Be3 O-O Bxg6",
+  "name": "",
+  "eval": 3.16,
+  "headline": "White is clearly winning: the c4, d4 and e5 pawns control the centre, while Black is cramped with the b8 knight still undeveloped.",
+  "plan": [
+   "After Black recaptures on g6, play Qb3 to protect the c4 pawn and keep your centre intact.",
+   "Bring the c3 knight to e4, eyeing d6, and centralise with Rae1. Convert by building pressure before Black untangles, not by rushing."
+  ],
+  "watch": [
+   "The b6 knight attacks your c4 pawn, which has no defender now that your bishop has left d3.",
+   "Expect Black to challenge your centre with ...f6, hitting e5, and to seek activity with ...Bb4. Keep e5 and d4 well supported."
+  ],
+  "tip": "With a big space advantage, protect your centre pawns first, then bring every piece into play before you attack.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "hxg6",
+    "Qb3",
+    "N8d7",
+    "a4",
+    "a5",
+    "Ne4",
+    "f6",
+    "Rae1",
+    "Bb4",
+    "Re2"
+   ],
+   "second_best": {
+    "move": "fxg6",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bb1",
+    "g6",
+    "Ne4",
+    "Nxc4",
+    "Qc1",
+    "Nd7",
+    "Qxc4",
+    "Nb6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 5.0,
+   "explorer": 0.0,
+   "writeup": 8.5
+  },
+  "cost_usd": 0.0343224,
+  "model": "opus"
+ },
+ "rn2kb1r/pp3ppp/2p2n2/2q1P3/2B2B2/2N2Q2/PPP3PP/R3K2R b KQkq -": {
+  "line": "dxe4 fxe4 e5 Nf3 Bg4 Bc4 Bxf3 Qxf3 Nf6 dxe5 Qa5+ Nc3 Qxe5 Bf4 Qc5 e5",
+  "name": "",
+  "eval": 5.94,
+  "headline": "White is clearly winning: your pieces are active and your e5-pawn hits the f6-knight, while Black's king is stuck on e8 with b8 and f8 undeveloped.",
+  "plan": [
+   "If Black grabs your c4-bishop with the queen, calmly play exf6: you regain the piece and open lines towards the uncastled king.",
+   "Castle queenside quickly so your rook lands on the open d-file, then bring the c3-knight to e4, eyeing the d6-square."
+  ],
+  "watch": [
+   "After the pawn captures on f6, expect a queen check on e6; block with the knight on e4, which also builds your attack.",
+   "Black's c5-queen attacks your c4-bishop and controls g1, so you cannot castle kingside at the moment."
+  ],
+  "tip": "When the enemy king is stuck in the centre, open lines and bring every piece in with threats before it can escape.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxc4",
+    "exf6",
+    "Qe6+",
+    "Ne4",
+    "Nd7",
+    "O-O-O",
+    "gxf6",
+    "Nd6+",
+    "Bxd6",
+    "Rxd6"
+   ],
+   "second_best": {
+    "move": "g5",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exf6",
+    "Nd7",
+    "Qe2+",
+    "Ne5",
+    "Bxe5",
+    "O-O-O",
+    "Rd1",
+    "Rxd1+"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 7.2,
+   "explorer": 0.0,
+   "writeup": 7.8
+  },
+  "cost_usd": 0.0328064,
+  "model": "opus"
+ },
+ "rn2kb1r/pp3ppp/2p2n2/4P3/2Bq1B2/2N2Q2/PPP3PP/R3K2R b KQkq -": {
+  "line": "dxe4 fxe4 e5 Nf3 Bg4 Bc4 Bxf3 Qxf3 Nf6 dxe5 Qa5+ Nc3 Qxe5 Bf4 Qd4 e5",
+  "name": "",
+  "eval": 5.97,
+  "headline": "White is clearly winning: your pieces are active and the e5-pawn hits the f6-knight, while Black's king is stuck on e8 with b8 and f8 undeveloped.",
+  "plan": [
+   "If Black grabs the c4-bishop, calmly capture the f6-knight with your e5-pawn, then use the open e-file to check the king on e8.",
+   "Castle quickly and bring the rooks to the d- and f-files; if queens come off, your lead in development still carries the attack."
+  ],
+  "watch": [
+   "Black's queen on d4 attacks both bishops, on c4 and f4; from c4 it would also cover f1 and stop you castling kingside.",
+   "Expect ...g5, kicking the f4-bishop; drop it back to g3, where it stays safe and still protects the e5-pawn."
+  ],
+  "tip": "When you are ahead in development and the enemy king is still in the centre, open lines and make threats before counting material.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "g5",
+    "Bg3",
+    "Qxc4",
+    "exf6",
+    "Bh6",
+    "Qe3+",
+    "Qe6",
+    "Qxe6+",
+    "fxe6",
+    "O-O"
+   ],
+   "second_best": {
+    "move": "Qxc4",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exf6",
+    "gxf6",
+    "Qe2+",
+    "Be7",
+    "Rf1",
+    "Nd7",
+    "Rd1",
+    "Qb6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 11.5,
+   "explorer": 0.0,
+   "writeup": 8.2
+  },
+  "cost_usd": 0.0348104,
+  "model": "opus"
+ },
+ "r2qk2r/pp1nbppp/1np1p1b1/4P3/2PP4/1PNBBN2/P5PP/R2Q1RK1 b kq -": {
+  "line": "dxe4 fxe4 Nf6 e5 Nd5 c4 Nb6 Nc3 Bf5 Nf3 e6 Bd3 Bg6 O-O Be7 Be3 N8d7 b3",
+  "name": "",
+  "eval": 2.85,
+  "headline": "White is clearly winning: the pawns on c4, d4 and e5 cramp Black, and your pieces are ready to attack the kingside.",
+  "plan": [
+   "Bring the c3-knight to e4, where it eyes the d6 hole and joins the attack; recapture with the queen if Black trades bishops on d3.",
+   "If Black castles kingside, convert with a direct attack: push the g-pawn to g4 and g5, backed by your f1-rook on the half-open f-file."
+  ],
+  "watch": [
+   "Black's main freeing break is ...f6, hitting your e5-pawn; be ready to capture on f6 and keep attacking rather than drift.",
+   "Your c3-knight has no defender, so ...Bb4 would attack it; moving it to e4 is a natural, active reply."
+  ],
+  "tip": "When your pawns take away the opponent's space, put a knight on e4 and attack the king before they can break with ...f6.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Bxd3",
+    "Qxd3",
+    "O-O",
+    "Ne4",
+    "h6",
+    "g4",
+    "f6",
+    "exf6",
+    "Nxf6",
+    "g5"
+   ],
+   "second_best": {
+    "move": "Nf8",
+    "worse_by_pawns": 0.4
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Bxg6",
+    "hxg6",
+    "Ne4",
+    "f5",
+    "Nd6+",
+    "Bxd6",
+    "exd6",
+    "Nf6"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 2.6,
+   "explorer": 0.0,
+   "writeup": 7.6
+  },
+  "cost_usd": 0.0327544,
+  "model": "opus"
+ },
+ "r2qkb1r/pp1n1pp1/1np1p1p1/4P1N1/2PP4/2N5/PP4PP/R1BQ1RK1 b kq -": {
+  "line": "dxe4 fxe4 Nf6 e5 Nd5 c4 Nb6 Nc3 Bf5 Nf3 e6 Bd3 Bg6 O-O N8d7 Bxg6 hxg6 Ng5",
+  "name": "",
+  "eval": 4.75,
+  "headline": "White is clearly winning: the knight on g5 and rook on f1 both hit f7 while Black's king is still on e8.",
+  "plan": [
+   "Your main threat is Nxf7, when the knight forks the queen on d8 and the rook on h8, backed up by the rook on f1.",
+   "If Black gives up a knight for pawns, take it, bring the g5-knight back to f3, and welcome a queen trade to convert the extra piece."
+  ],
+  "watch": [
+   "Expect Black to sacrifice a knight on e5: recapturing with the d4-pawn opens the d-file and leaves c4 hanging to the b6-knight.",
+   "Once the d4-pawn leaves its square, ...Bc5+ comes with check on g1, so be ready to tuck your king into h1."
+  ],
+  "tip": "When the enemy king is stuck in the center, attack f7 first, then trade pieces once you are ahead in material.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Nxe5",
+    "dxe5",
+    "Nxc4",
+    "Nf3",
+    "Bc5+",
+    "Kh1",
+    "Qxd1",
+    "Rxd1",
+    "Be7",
+    "Ne4"
+   ],
+   "second_best": {
+    "move": "Rh5",
+    "worse_by_pawns": 1.0
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nxf7",
+    "Qh4",
+    "Nxh8",
+    "Qxh8",
+    "Qg4",
+    "Kd8",
+    "Qxg6",
+    "Nxc4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.0,
+   "explorer": 0.0,
+   "writeup": 8.6
+  },
+  "cost_usd": 0.0359784,
+  "model": "opus"
+ },
+ "rn1qk2r/pp3pp1/1np1p1p1/4P1N1/1bPP4/2N5/PP4PP/R1BQ1RK1 b kq -": {
+  "line": "dxe4 fxe4 Nf6 e5 Nd5 c4 Nb6 Nc3 Bf5 Nf3 e6 Bd3 Bg6 O-O Bb4 Bxg6 hxg6 Ng5",
+  "name": "",
+  "eval": 6.47,
+  "headline": "White is clearly winning: the knight on g5 and rook on f1 both hit f7 while Black's king is still on e8.",
+  "plan": [
+   "Look to play Nxf7 if Black allows it: the knight would fork the queen on d8 and the rook on h8.",
+   "If Black guards f7 with Rf8, push c5 to hit the b6 knight; winning a piece is worth allowing a queen trade."
+  ],
+  "watch": [
+   "After Nxf7, expect Qh4, when queen and h8 rook both aim at h2; calmly take the rook with Nxh8.",
+   "Your c4 pawn is attacked by the b6 knight and has no defender, so be ready for Nxc4."
+  ],
+  "tip": "When your knight and rook both attack f7 and the enemy king is uncastled, look for forcing moves before quiet ones.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "now"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Rf8",
+    "c5",
+    "Bxc5",
+    "dxc5",
+    "Qxd1",
+    "Rxd1",
+    "Nd5",
+    "Nge4",
+    "Ke7",
+    "Bg5+"
+   ],
+   "second_best": {
+    "move": "Rh4",
+    "worse_by_pawns": 0.6
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Nxf7",
+    "Qh4",
+    "Nxh8",
+    "Qxh8",
+    "Qg4",
+    "Be7",
+    "Qxe6",
+    "N8d7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 3.3,
+   "explorer": 0.0,
+   "writeup": 9.1
+  },
+  "cost_usd": 0.0353904,
+  "model": "opus"
+ },
+ "r1b1k2r/pp1n1ppp/1qn1p3/3pP3/1b1P1P2/2N2N2/PPB3PP/R1BQK2R b KQkq -": {
+  "line": "Nf6 e5 Nfd7 f4 e6 Nf3 c5 c3 Nc6 Bd3 Qb6 Bc2 cxd4 cxd4 Bb4+ Nc3",
+  "name": "",
+  "eval": 1.62,
+  "headline": "White is better: the e5 pawn gives you more space and cramps Black, whose bishop on c8 is stuck behind the e6 pawn.",
+  "plan": [
+   "Castle kingside soon, then consider Kh1, so the king leaves the centre and avoids tricks on the g1-a7 diagonal.",
+   "Finish developing with Bd2, then play a3 to challenge the b4 bishop and b3 to keep a black knight out of c4."
+  ],
+  "watch": [
+   "Your d4 pawn is attacked by the queen on b6 and knight on c6, so keep your f3 knight and d1 queen guarding it.",
+   "Expect Black to challenge your centre and blunt the c2 bishop with ...f5 or ...f6, so be ready to respond on the e-file and kingside."
+  ],
+  "tip": "With a space advantage, secure your king and the d4 pawn first, then use your extra room to build up play.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "f5",
+    "O-O",
+    "Qd8",
+    "Bd2",
+    "Nb6",
+    "a3",
+    "Be7",
+    "b3",
+    "a5",
+    "Kh1"
+   ],
+   "second_best": {
+    "move": "Qd8",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "O-O",
+    "f5",
+    "Kh1",
+    "Nf8",
+    "Na4",
+    "Qd8",
+    "Rg1",
+    "Be7"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.7,
+   "explorer": 0.0,
+   "writeup": 9.1
+  },
+  "cost_usd": 0.0360944,
+  "model": "opus"
+ },
+ "rn2kb1r/pp2npp1/1qp1p1b1/2PpP2p/3P1NPP/2N2P2/PP6/R1BQKB1R b KQkq -": {
+  "line": "Nf6 e5 Ng8 c4 Bf5 Nc3 e6 g4 Bg6 h4 h5 Nh3 Qb6 Nf4 Ne7 c5",
+  "name": "",
+  "eval": 1.72,
+  "headline": "White is clearly better: your pawns on c5, d4 and e5 take away space, and Black's queen on b6 must move right away.",
+  "plan": [
+   "Trade your f4-knight for the g6-bishop with Nxg6, which gives you the bishop pair against a bishop and knight.",
+   "Develop with Be3 to support d4, then Bd3 and Qc2, and castle queenside, since your kingside pawns have already advanced."
+  ],
+  "watch": [
+   "Black wants ...a5 to gain queenside space and ...Nd7 to pressure c5 and e5, so keep your pawn chain well supported.",
+   "After Nxg6 Nxg6, Black's knight attacks both h4 and e5, so keep them protected and challenge it with Bd3."
+  ],
+  "tip": "With more space, support your pawn chain first, finish developing, and only then open the position for your bishops.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qc7",
+    "Be3",
+    "a5",
+    "Nxg6",
+    "Nxg6",
+    "Bd3",
+    "Ne7",
+    "Qc2",
+    "Nd7",
+    "O-O-O"
+   ],
+   "second_best": {
+    "move": "Qd8",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "cxb6",
+    "a5",
+    "Qe2",
+    "Bh7",
+    "Qh2",
+    "Na6",
+    "Bh3",
+    "Nb4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.4,
+   "explorer": 0.0,
+   "writeup": 11.1
+  },
+  "cost_usd": 0.0362304,
+  "model": "opus"
+ },
+ "rn2kb1r/pp4pp/1qp1N3/3nP3/3p4/8/PPP3PP/RNBQ1RK1 b kq -": {
+  "line": "dxe4 fxe4 e5 Nf3 exd4 Bc4 Be6 Bxe6 fxe6 O-O Nf6 e5 Nd5 Ng5 Qb6 Nxe6",
+  "name": "Caro-Kann Defense: Mar\u00f3czy Variation, Mar\u00f3czy Gambit",
+  "eval": 6.4,
+  "headline": "White is clearly winning because the knight on e6 and rook on f1 trap Black's king on e8 in the centre.",
+  "plan": [
+   "Bring the b1-knight to a3 and then c4, where it can jump to d6 with check and join the attack on the king.",
+   "Develop the queen to g4, supporting the e6-knight and adding pressure on g7, where Nxg7+ can become a strong blow."
+  ],
+  "watch": [
+   "The b6-queen lines up with your g1-king behind the d4-pawn, so ...d3+ is a discovered check; be ready with Kh1.",
+   "Watch for ...Ne3, forking your d1-queen and f1-rook; your c1-bishop can capture on e3, so don't move it carelessly."
+  ],
+  "tip": "When the enemy king is stuck in the centre, keep your strong e6-knight and bring new pieces into the attack before hunting pawns.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Na6",
+    "Na3",
+    "Nac7",
+    "Nc4",
+    "Qb4",
+    "Nd6+",
+    "Bxd6",
+    "Nxg7+",
+    "Kd8",
+    "exd6"
+   ],
+   "second_best": {
+    "move": "d3+",
+    "worse_by_pawns": 0.1
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "Na3",
+    "Na6",
+    "Qg4",
+    "Qb4",
+    "Qf5",
+    "Be7",
+    "Nxg7+",
+    "Kd8"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 12.1,
+   "explorer": 0.0,
+   "writeup": 9.7
+  },
+  "cost_usd": 0.0386824,
+  "model": "opus"
+ },
+ "rn1qk2r/pp3ppp/1np1p3/4PP2/2PP3b/2N5/PP2K3/R1BQ1BNR b kq -": {
+  "line": "dxe4 fxe4 Nf6 e5 Nd5 c4 Nb6 h4 Bf5 Nc3 e6 g4 Be7 gxf5 Bxh4+ Ke2",
+  "name": "",
+  "eval": 6.49,
+  "headline": "White is clearly winning with an extra bishop for a pawn, but the king on e2 is exposed and most pieces still need developing.",
+  "plan": [
+   "Push c4-c5 to kick the knight from b6; if it lands on d5, trade it with Nxd5, because exchanges favour the side with extra material.",
+   "Develop with Nf3, adding pressure on the h4-bishop alongside your h1-rook, then bring out the c1-bishop and find your king a safer square."
+  ],
+  "watch": [
+   "The c4-pawn is loose: the b6-knight attacks it, and your king on e2 blocks the f1-bishop's defence.",
+   "Black's queen eyes d4 down the half-open d-file, so don't move your queen from d1 carelessly while it is that pawn's only defender."
+  ],
+  "tip": "When you are a piece up with an exposed king, develop with threats, trade pieces, and don't chase extra pawns.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "now",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "exf5",
+    "c5",
+    "Nd5",
+    "Nxd5",
+    "cxd5",
+    "Qd3",
+    "Be7",
+    "Qxf5",
+    "Nc6",
+    "Nf3"
+   ],
+   "second_best": {
+    "move": "Be7",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "f6",
+    "g5",
+    "c5",
+    "Na6",
+    "Bg2",
+    "Bg3",
+    "Ne4"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 7.9,
+   "explorer": 0.0,
+   "writeup": 11.2
+  },
+  "cost_usd": 0.0386464,
+  "model": "opus"
+ },
+ "r2k1bnr/pp1n1Bpp/2pq4/4P3/4P3/7Q/PPP3PP/RNB1KR2 b Q -": {
+  "line": "dxe4 fxe4 e5 Nf3 Bg4 Bc4 Bxf3 Qxf3 Qf6 Qh3 Nd7 Rf1 Qd6 Bxf7+ Kd8 dxe5",
+  "name": "",
+  "eval": 6.76,
+  "headline": "White is clearly winning: Black's king is stuck on d8, while White has extra pawns, the bishop pair and a rook on the open f-file.",
+  "plan": [
+   "Develop quickly with Nc3 and Bd2, then castle queenside so your rook lands on the open d-file facing Black's king.",
+   "Keep the f7 bishop active; Be6 can add pressure on the d7 knight, which your h3 queen already eyes."
+  ],
+  "watch": [
+   "Black's queen can escape the e5 pawn's attack with Qb4+, checking your king and also hitting the loose e4 pawn.",
+   "Expect a capture on e5: Nxe5 attacks your f7 bishop, while Qxe5 puts pressure on e4, which Nc3 defends."
+  ],
+  "tip": "When the enemy king is stuck in the centre, develop fast and bring rooks to open files instead of hunting extra pawns.",
+  "plan_about": [
+   "future",
+   "future"
+  ],
+  "watch_about": [
+   "future",
+   "future"
+  ],
+  "flags": [],
+  "draft_flags": [],
+  "retried": false,
+  "dropped": [],
+  "best_line": {
+   "side": "Black",
+   "line": [
+    "Qxe5",
+    "Nc3",
+    "Bb4",
+    "Bd2",
+    "Ngf6",
+    "O-O-O",
+    "Qe7",
+    "Be6",
+    "Ke8",
+    "Bg5"
+   ],
+   "second_best": {
+    "move": "Nxe5",
+    "worse_by_pawns": 0.2
+   }
+  },
+  "idea_line": {
+   "side": "White",
+   "line": [
+    "exd6",
+    "Bxd6",
+    "Na3",
+    "Ngf6",
+    "Bd2",
+    "Rf8",
+    "Bc4",
+    "Bxa3"
+   ]
+  },
+  "time": {
+   "facts": 0.0,
+   "engine": 4.3,
+   "explorer": 0.0,
+   "writeup": 10.3
+  },
+  "cost_usd": 0.0389424,
+  "model": "opus"
+ }
+}
