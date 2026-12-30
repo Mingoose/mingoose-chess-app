@@ -186,3 +186,5 @@ html[data-theme=graphite]{--bg:#121212;--bg2:#171717;--card:#1c1c1e;--deep:#0e0e
 .ddl li.act{background:color-mix(in srgb,var(--vi) 16%,transparent)}.ddl li[aria-selected=true]{color:var(--co);font-weight:600}.ddl li.off{opacity:.45;cursor:default}.ddl li.ddg{cursor:default;color:var(--mu);font-size:.72em;text-transform:uppercase;letter-spacing:.08em;padding:8px 10px 3px}
 .nv{white-space:nowrap}
 .tb,.dd.pill .ddb{white-space:nowrap}.tools{flex-wrap:nowrap}@media (max-width:700px){.tools{flex-wrap:wrap}}
+
+.ol{display:flex;gap:4px;flex-wrap:wrap}.ol .tg2{border:0;margin:0;cursor:pointer;font:inherit;font-size:.7em;padding:1px 8px}.ol .tg2:hover{filter:brightness(1.25);transform:none;box-shadow:none}.os{color:var(--mu);font-size:.75em;font-variant-numeric:tabular-nums}
